@@ -19,6 +19,8 @@ APPS = {
  "restructure": dict(name="Time to Renovate", slug="renovate", aliases=["restructure"], ios=None, android=None, bg="#151027", fg="#fff", fg2="#CFC8E8", accent="#F5C451", on_accent="#241C42", action="#4B3BA6", letter="R"),
  "event": dict(name="Time to Event", ios=None, android=None, bg="#1B2A4A", fg="#fff", fg2="#C5CEE6", accent="#F26B5B", on_accent="#1B2A4A", action="#C8412F", letter="E"),
  # My Pizza Assistant: only its legal pages (reachable by URL), no card in the home page nor app page.
+ # RankNRate: only its privacy page (reachable by URL), no card in the home page nor app page, no terms yet.
+ "ranknrate": dict(name="RankNRate", listed=False, docs=("privacy",), ios=None, android=None, bg="#1E4D58", fg="#fff", fg2="#C5D6DB", accent="#F5A622", on_accent="#1A1A1A", action="#1E4D58", letter="R"),
  "pizza": dict(name="my pizza assistant", slug="my-pizza-assistant", listed=False, ios=None, android=None, bg="#1F3A2C", fg="#fff", fg2="#C9D9CF", accent="#2E8B57", on_accent="#FFFFFF", action="#C8321E", letter="M"),
 }
 E = html.escape
@@ -161,15 +163,18 @@ def legal_page(lang, k, doc):
             note = '<p class="note">%s <a href="../../../en/%s/%s/" hreflang="en">%s</a></p>' % (E(u["tr_missing"]), S(k), doc, E(u["view_en"]))
     cp = ' aria-current="page"' if doc == "privacy" else ""
     ct = ' aria-current="page"' if doc == "terms" else ""
+    # The privacy/terms tabs only appear for apps that have both documents.
+    tabs = ('<div class="tabs"><a href="../privacy/"%s>%s</a><a href="../terms/"%s>%s</a></div>' % (cp, E(u["privacy"]), ct, E(u["terms"]))
+            if len(a.get("docs", ("privacy", "terms"))) > 1 else "")
     body = """<main class="legalpage">
 <p class="back"><a href="%s">&larr; %s</a></p>
-<div class="tabs"><a href="../privacy/"%s>%s</a><a href="../terms/"%s>%s</a></div>
+%s
 <header class="hero"><h1>%s</h1><p>%s &middot; %s: %s</p></header>
 %s
 <article class="card">
 %s
 </article>
-</main>""" % ("../" if a.get("listed", True) else "../../", a["name"], cp, E(u["privacy"]), ct, E(u["terms"]), E(title), a["name"], E(u["last_updated"]), fmt_date(date_en, lang), note, text)
+</main>""" % ("../" if a.get("listed", True) else "../../", a["name"], tabs, E(title), a["name"], E(u["last_updated"]), fmt_date(date_en, lang), note, text)
     return page(lang, "%s/%s/" % (S(k), doc), 3, "%s — %s" % (title, a["name"]), body, theme=k)
 
 def write(path, content):
@@ -188,7 +193,7 @@ def main():
             for folder in [S(k)] + APPS[k].get("aliases", []):
                 if APPS[k].get("listed", True):
                     write(OUT / lang / folder / "index.html", app_page(lang, k)); n += 1
-                for doc in ("privacy", "terms"):
+                for doc in APPS[k].get("docs", ("privacy", "terms")):
                     write(OUT / lang / folder / doc / "index.html", legal_page(lang, k, doc)); n += 1
     langs_js = str(LANGS).replace("'", '"')
     write(OUT / "index.html", f'''<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
