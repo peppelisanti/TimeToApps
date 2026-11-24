@@ -94,6 +94,7 @@ def store_buttons(lang, key):
     out = []
     if a["ios"]: out.append(f'<a class="btn solid" href="{a["ios"]}">{E(u["app_store"])}</a>')
     if a["android"]: out.append(f'<a class="btn ghost" href="{a["android"]}">{E(u["google_play"])}</a>')
+    if a["ios"] and not a["android"]: out.append(f'<span class="btn ghost soon">{E(u["android_soon"])}</span>')
     if not out: out.append(f'<span class="btn ghost soon">{E(u["soon"])}</span>')
     return "".join(out)
 
