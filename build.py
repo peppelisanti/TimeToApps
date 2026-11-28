@@ -104,11 +104,15 @@ def home(lang):
     for k, a in APPS.items():
         if not a.get("listed", True): continue
         tag, desc, _ = APPCOPY[k][lang]
-        cards += f'''<a class="appcard" href="{S(k)}/" style="--bg:{a["bg"]};--fg:{a["fg"]};--fg2:{a["fg2"]}">
-  <div class="apphead"><img src="{r}assets/img/{k}-icon.png" alt="" width="64" height="64"><div><div class="appname">{a["name"]}</div><div class="apptag">{E(tag)}</div></div></div>
+        # The whole card links to the app page (stretched link); the App Store button sits above it.
+        store = (f'<a class="btn solid cardstore" href="{a["ios"]}">{E(u["app_store"])}</a>' if a["ios"]
+                 else f'<span class="cardsoon">{E(u["soon"])}</span>')
+        cards += f'''<div class="appcard" style="--bg:{a["bg"]};--fg:{a["fg"]};--fg2:{a["fg2"]}">
+  <div class="apphead"><img src="{r}assets/img/{k}-icon.png" alt="" width="64" height="64"><div><a class="appname cardlink" href="{S(k)}/">{a["name"]}</a><div class="apptag">{E(tag)}</div></div></div>
   <p>{E(desc)}</p>
+  <div class="cardcta">{store}</div>
   <img class="shot" src="{r}assets/img/{lang}/{k}-s01.jpg" alt="" loading="lazy">
-</a>'''
+</div>'''
     legal = ""
     for k, a in APPS.items():
         if not a.get("listed", True): continue

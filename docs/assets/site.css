@@ -48,7 +48,14 @@ html[data-app] .langs > div a:hover { background: var(--background); }
 .legalgrid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .appcard { text-decoration: none; border-radius: 28px; background: var(--bg); color: var(--fg); padding: 28px 28px 0; display: flex; flex-direction: column; gap: 14px; overflow: hidden; transition: transform .15s; }
 .appcard:hover { transform: translateY(-3px); }
-.appcard:focus-visible { outline: 3px solid var(--s-ink); outline-offset: 3px; }
+.appcard { position: relative; }
+.appcard:has(.cardlink:focus-visible) { outline: 3px solid var(--s-ink); outline-offset: 3px; }
+.cardlink { display: block; color: inherit; text-decoration: none; outline: none; }
+.cardlink::after { content: ""; position: absolute; inset: 0; border-radius: 28px; }
+.cardcta { position: relative; z-index: 1; display: flex; }
+.appcard .btn.solid { background: var(--fg); color: var(--bg); padding: 10px 18px; font-size: 14px; }
+.appcard .btn.solid:focus-visible { outline: 3px solid var(--fg); outline-offset: 3px; }
+.cardsoon { display: inline-block; padding: 6px 14px; border-radius: 999px; border: 1.5px solid var(--fg2); color: var(--fg); font-size: 13px; font-weight: 600; letter-spacing: .02em; opacity: .9; }
 .apphead { display: flex; align-items: center; gap: 14px; }
 .apphead img { border-radius: 15px; flex: none; }
 .appname { font-size: 21px; font-weight: 600; }
