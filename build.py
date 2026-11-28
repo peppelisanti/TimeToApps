@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Time to Apps – static site generator. Usage: python3 build.py  → writes docs/ (GitHub Pages)."""
-import html, os, re, shutil
+import hashlib, html, os, re, shutil
 from pathlib import Path
 from strings import *
 
@@ -10,6 +10,8 @@ DOMAIN = os.environ.get("SITE_URL", "https://timetoapps.app").rstrip("/")   # e.
 EMAIL = "support.timetoapps@gmail.com"
 INSTAGRAM = "https://www.instagram.com/timetoapps.app/"
 # Cloudflare Web Analytics (cookieless). JS snippet: the domain is DNS-only, so Cloudflare cannot inject it.
+# Cache busting: the CSS URLs change whenever the file changes, so browsers never mix new pages with old CSS.
+def V(name): return hashlib.md5((ROOT / "assets" / name).read_bytes()).hexdigest()[:8]
 CF_BEACON = """<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "945b2dc9ff8a4fd398c6f74aa1a7d47d"}'></script>"""
 
 # Store links: fill in when the apps are live. None → "coming soon" badge.
@@ -60,8 +62,8 @@ def page(lang, tail, depth, title, body, theme=None, desc=None):
 {alts}
 <link rel="icon" href="{r}assets/img/logo.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{r}assets/img/logo-180.png">
-<link rel="stylesheet" href="{r}assets/legal.css">
-<link rel="stylesheet" href="{r}assets/site.css">
+<link rel="stylesheet" href="{r}assets/legal.css?v={V('legal.css')}">
+<link rel="stylesheet" href="{r}assets/site.css?v={V('site.css')}">
 {CF_BEACON}
 </head>
 <body>
