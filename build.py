@@ -113,7 +113,7 @@ def home(lang):
   <div class="apphead"><img src="{r}assets/img/{k}-icon.png" alt="" width="64" height="64"><div><a class="appname cardlink" href="{S(k)}/">{a["name"]}</a><div class="apptag">{E(tag)}</div></div></div>
   <p>{E(desc)}</p>
   <div class="cardcta">{store}</div>
-  <img class="shot" src="{r}assets/img/{lang}/{k}-s01.jpg" alt="" loading="lazy">
+  <div class="device shot"><img src="{r}assets/img/{lang}/{k}-h1.jpg" alt="" loading="lazy"></div>
 </div>'''
     legal = ""
     for k, a in APPS.items():
@@ -146,7 +146,7 @@ def app_page(lang, k):
     store = info.get(lang) if info else None
     count = info["slides"].get(lang, 0) if info else 0
     theme = f'--bg:{a["bg"]};--fg:{a["fg"]};--fg2:{a["fg2"]};--accent:{a["accent"]};--on-accent:{a["on_accent"]};--action:{a["action"]};--on-action:#fff;--link:{a["action"]}'
-    hero_shots = "".join(f'<img src="{r}assets/img/{lang}/{k}-s{n:02d}.jpg" alt="" width="240" height="522">' for n in (1, 2))
+    hero_shots = "".join(f'<div class="device"><img src="{r}assets/img/{lang}/{k}-h{n}.jpg" alt="" width="250" height="543"></div>' for n in (1, 2))
     sections = []
     steps = APPSTEPS.get(k, {}).get(lang)
     if steps:

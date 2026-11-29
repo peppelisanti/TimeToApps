@@ -166,11 +166,14 @@ html[data-app] .foot { border-color: var(--border); color: var(--text-secondary)
 /* «Coming soon» / «Android coming soon»: a label, not a button. */
 .apphero .btn.soon { border-color: transparent; padding-left: 4px; padding-right: 4px; opacity: .8; }
 
-/* App page opening on wide screens: whole slides (not cut by the card edge) and the icon outlined on its own colour. */
+/* A real screen in a drawn phone frame (home cards and the app page opening). */
+.device { background: #0C0D10; padding: 7px; border-radius: 40px; box-shadow: 0 0 0 1.5px rgba(255,255,255,.16), 0 24px 50px rgba(0,0,0,.35); }
+.device img { display: block; width: 100%; height: auto; border-radius: 33px; box-shadow: none; margin: 0; }
+/* App page opening on wide screens: two whole phones, staggered, and the icon outlined on its own colour. */
 .apppage .apphero-text img { box-shadow: 0 0 0 1.5px rgba(255,255,255,.22); }
 .apppage .shots { align-items: center; }
-.apppage .shots img { width: 44%; max-width: 250px; margin-bottom: 0; }
-.apppage .shots img + img { margin-top: 64px; }
+.apppage .shots .device { width: 44%; max-width: 250px; }
+.apppage .shots .device + .device { margin-top: 64px; }
 
 /* Phones: a compact opening (the slides follow right after it, in the gallery), then the steps. */
 @media (max-width: 600px) {

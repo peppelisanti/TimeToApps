@@ -5,6 +5,7 @@ Reads, from the sibling iOS repos (../iOS/<repo>/docs/app-store):
 - <lang>.md, section "## Descrizione": the free feature list (first CAPS heading), the PRO list, the notes about limits
   and price, and the privacy sentence (with its footnote, if any). The subscription legalese and the links are left out.
 - final/iphone-1206x2622/<lang>/NN.png: every store slide, saved as assets/img/<lang>/<key>-sNN.jpg (720 px, JPEG).
+- screenshots/iphone-6.9/<lang>/NN.png: two raw captures per app (SCREENS), saved as <key>-h1.jpg / -h2.jpg (750 px).
 Writes content/apps/<key>.json. Usage: python3 scripts/sync_store.py   (then python3 build.py)
 """
 import json
@@ -18,6 +19,10 @@ IOS = ROOT.parent / "iOS"
 LANGS = ["en", "it", "de", "fr", "es", "pt-BR", "pt-PT"]
 REPOS = {"payday": "TimeToPayday", "sub": "TimeToSub", "restructure": "TimeToRestructure", "event": "TimeToEvent"}
 SLIDE_WIDTH = 720  # sharp at 240 CSS px on 3x screens
+# Raw app captures (no store title or background) shown in a CSS phone frame: the opening of the app page (both)
+# and the home card (the first). From docs/app-store/screenshots/iphone-6.9/<lang>/NN.png.
+SCREENS = {"payday": ("01", "03"), "sub": ("01", "02"), "restructure": ("01", "05"), "event": ("01", "03")}
+SCREEN_WIDTH = 750
 
 
 def description(md: str) -> list[str]:
@@ -71,6 +76,10 @@ def slides(key: str, repo: str) -> dict:
             subprocess.run(["sips", "-s", "format", "jpeg", "-s", "formatOptions", "68", "--resampleWidth", str(SLIDE_WIDTH),
                             str(png), "--out", str(dst)], check=True, capture_output=True)
         counts[lang] = len(files)
+        raw = IOS / repo / "docs/app-store/screenshots/iphone-6.9" / lang
+        for n, capture in enumerate(SCREENS[key], 1):
+            subprocess.run(["sips", "-s", "format", "jpeg", "-s", "formatOptions", "70", "--resampleWidth", str(SCREEN_WIDTH),
+                            str(raw / f"{capture}.png"), "--out", str(out / f"{key}-h{n}.jpg")], check=True, capture_output=True)
     return counts
 
 
