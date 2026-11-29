@@ -4,7 +4,7 @@
 Reads, from the sibling iOS repos (../iOS/<repo>/docs/app-store):
 - <lang>.md, section "## Descrizione": the free feature list (first CAPS heading), the PRO list, the notes about limits
   and price, and the privacy sentence (with its footnote, if any). The subscription legalese and the links are left out.
-- final/iphone-1206x2622/<lang>/NN.png: every store slide, saved as assets/img/<lang>/<key>-sNN.jpg (480 px, JPEG).
+- final/iphone-1206x2622/<lang>/NN.png: every store slide, saved as assets/img/<lang>/<key>-sNN.jpg (720 px, JPEG).
 Writes content/apps/<key>.json. Usage: python3 scripts/sync_store.py   (then python3 build.py)
 """
 import json
@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parent.parent
 IOS = ROOT.parent / "iOS"
 LANGS = ["en", "it", "de", "fr", "es", "pt-BR", "pt-PT"]
 REPOS = {"payday": "TimeToPayday", "sub": "TimeToSub", "restructure": "TimeToRestructure", "event": "TimeToEvent"}
-SLIDE_WIDTH = 480
+SLIDE_WIDTH = 720  # sharp at 240 CSS px on 3x screens
 
 
 def description(md: str) -> list[str]:
@@ -68,7 +68,7 @@ def slides(key: str, repo: str) -> dict:
             old.unlink()
         for n, png in enumerate(files, 1):
             dst = out / f"{key}-s{n:02d}.jpg"
-            subprocess.run(["sips", "-s", "format", "jpeg", "-s", "formatOptions", "72", "--resampleWidth", str(SLIDE_WIDTH),
+            subprocess.run(["sips", "-s", "format", "jpeg", "-s", "formatOptions", "68", "--resampleWidth", str(SLIDE_WIDTH),
                             str(png), "--out", str(dst)], check=True, capture_output=True)
         counts[lang] = len(files)
     return counts

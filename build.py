@@ -154,7 +154,7 @@ def app_page(lang, k):
         sections.append(f'<section class="appsec"><h2>{E(u["steps_h"])}</h2><ol class="steps">{items}</ol></section>')
     if count > 2:
         imgs = "".join(f'<img src="{r}assets/img/{lang}/{k}-s{n:02d}.jpg" alt="" width="240" height="522" loading="lazy">' for n in range(1, count + 1))
-        sections.append(f'<section class="appsec"><h2>{E(u["shots_h"])}</h2><div class="gallery" tabindex="0">{imgs}</div></section>')
+        sections.append(f'<section class="appsec gallerysec"><h2>{E(u["shots_h"])}</h2><div class="gallery" tabindex="0">{imgs}</div></section>')
     if store:
         free = "".join(f"<li>{CHECK}<span>{E(x)}</span></li>" for x in store["free"])
         pro = "".join(f"<li>{CHECK}<span>{E(x)}</span></li>" for x in store["pro"])
