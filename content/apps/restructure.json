@@ -1,0 +1,235 @@
+{
+ "en": {
+  "free_title": "HOW IT WORKS",
+  "free": [
+   "Committed, paid and still to pay, always up to date; a budget is optional",
+   "One list for the whole job: an expense goes from quote to to-pay to paid",
+   "Compare the suppliers' quotes and accept one: it becomes the agreement",
+   "Suppliers with what you agreed, what you paid and what is left; call or write in one tap",
+   "Rooms with their own budget, expenses and specs (paint codes, models, finishes) with photos",
+   "Photos and PDFs of receipts and quotes, kept with each expense",
+   "Unplanned extras flagged, so you see what puts your budget at risk",
+   "A reminder on the day a payment is due",
+   "Home Screen widget with your next payment",
+   "Close a finished renovation and keep it as an archive",
+   "Syncs between your devices through your iCloud"
+  ],
+  "pro": [
+   "Share a renovation with your partner or family through iCloud: everyone adds expenses and sees who added what. Your Pro covers the people you invite in that renovation; you can also invite someone to view only. Needs an iPhone or iPad with iCloud.",
+   "Documents: every invoice, quote, contract, receipt and photo in one place, filterable by type",
+   "Insights: payments by month, a spending timeline against your budget, rooms and suppliers at a glance, split by type of expense",
+   "CSV report of every expense",
+   "Unlimited renovations and expenses",
+   "Reminders 1 to 7 days before a payment",
+   "No ads"
+  ],
+  "notes": [
+   "The free version has limits on renovations, expenses and quotes, and may show ads; Pro removes both.",
+   "Pro is available as a monthly or yearly subscription, or as a one-time lifetime purchase."
+  ],
+  "privacy": [
+   "Your data stays on your device and in your iCloud, and a shared renovation is visible only to the people you invite. No account, no bank connection."
+  ]
+ },
+ "it": {
+  "free_title": "COME FUNZIONA",
+  "free": [
+   "Impegnato, pagato e ancora da pagare, sempre aggiornati; il budget è facoltativo",
+   "Un'unica lista per tutto il lavoro: una spesa passa da preventivo a da pagare a pagato",
+   "Confronta i preventivi dei fornitori e accettane uno: diventa l'accordo",
+   "I fornitori con quanto avete pattuito, quanto hai versato e quanto resta; chiami o scrivi con un tocco",
+   "Le stanze con il loro budget, le spese e le specifiche tecniche (codici colore, modelli, finiture) con le foto",
+   "Foto e PDF di scontrini e preventivi, conservati con ogni spesa",
+   "Gli extra non previsti segnalati, per vedere cosa mette a rischio il budget",
+   "Un promemoria nel giorno della scadenza di un pagamento",
+   "Widget nella Home con il tuo prossimo pagamento",
+   "Chiudi una ristrutturazione finita e conservala in archivio",
+   "Si sincronizza tra i tuoi dispositivi con iCloud"
+  ],
+  "pro": [
+   "Condividi un cantiere con il partner o la famiglia tramite iCloud: tutti aggiungono spese e vedono chi ha aggiunto cosa. Il tuo Pro copre le persone che inviti, in quel cantiere; puoi anche invitare qualcuno in sola lettura. Serve un iPhone o un iPad con iCloud.",
+   "Documenti: fatture, preventivi, contratti, scontrini e foto in un posto solo, filtrabili per tipo",
+   "Analisi: pagamenti mese per mese, timeline della spesa rispetto al budget, stanze e fornitori a colpo d'occhio, spese per tipologia",
+   "Report CSV di tutte le spese",
+   "Ristrutturazioni e spese illimitate",
+   "Promemoria da 1 a 7 giorni prima di un pagamento",
+   "Nessuna pubblicità"
+  ],
+  "notes": [
+   "La versione gratuita ha dei limiti su ristrutturazioni, spese e preventivi e può mostrare pubblicità; Pro toglie entrambi.",
+   "Pro è disponibile come abbonamento mensile o annuale, oppure come acquisto una tantum a vita."
+  ],
+  "privacy": [
+   "I tuoi dati restano sul tuo dispositivo e nel tuo iCloud, e un cantiere condiviso lo vedono solo le persone che inviti. Nessun account, nessun collegamento alla banca."
+  ]
+ },
+ "de": {
+  "free_title": "SO FUNKTIONIERT'S",
+  "free": [
+   "Zugesagt, bezahlt und noch offen, immer aktuell; ein Budget ist optional",
+   "Eine Liste für die ganze Baustelle: Eine Ausgabe wandert vom Angebot über „zu zahlen“ zu „bezahlt“",
+   "Vergleiche die Angebote der Anbieter und nimm eines an: Es wird zur Vereinbarung",
+   "Anbieter mit Vereinbartem, Bezahltem und Rest; anrufen oder schreiben mit einem Tipp",
+   "Räume mit eigenem Budget, Ausgaben und Details (Farbcodes, Modelle, Oberflächen) samt Fotos",
+   "Fotos und PDFs von Belegen und Angeboten, bei jeder Ausgabe gespeichert",
+   "Ungeplante Extras markiert, damit du siehst, was dein Budget gefährdet",
+   "Eine Erinnerung am Tag der Fälligkeit einer Zahlung",
+   "Widget für den Home-Bildschirm mit deiner nächsten Zahlung",
+   "Schließe eine fertige Renovierung ab und behalte sie im Archiv",
+   "Synchronisiert zwischen deinen Geräten über iCloud"
+  ],
+  "pro": [
+   "Teile ein Projekt über iCloud mit Partner oder Familie: Alle tragen Ausgaben ein und sehen, wer was hinzugefügt hat. Dein Pro gilt für die Eingeladenen in diesem Projekt; du kannst auch jemanden nur zum Ansehen einladen. Erfordert ein iPhone oder iPad mit iCloud.",
+   "Dokumente: Rechnungen, Angebote, Verträge, Belege und Fotos an einem Ort, nach Art filterbar",
+   "Auswertung: Zahlungen Monat für Monat, Ausgaben-Zeitleiste gegen dein Budget, Räume und Anbieter auf einen Blick, Ausgaben nach Art",
+   "CSV-Bericht aller Ausgaben",
+   "Unbegrenzt viele Renovierungen und Ausgaben",
+   "Erinnerungen 1 bis 7 Tage vor einer Zahlung",
+   "Keine Werbung"
+  ],
+  "notes": [
+   "Die kostenlose Version begrenzt Renovierungen, Ausgaben und Angebote und kann Werbung zeigen; Pro entfernt beides.",
+   "Pro gibt es als Monats- oder Jahresabo oder als einmaligen Kauf für immer."
+  ],
+  "privacy": [
+   "Deine Daten bleiben auf deinem Gerät und in deiner iCloud, und ein geteiltes Projekt sehen nur die Personen, die du einlädst. Kein Konto, keine Bankverbindung."
+  ]
+ },
+ "fr": {
+  "free_title": "COMMENT ÇA MARCHE",
+  "free": [
+   "Engagé, payé et reste à payer, toujours à jour ; le budget est facultatif",
+   "Une seule liste pour tout le chantier : une dépense passe de devis à à payer puis payée",
+   "Comparez les devis des prestataires et acceptez-en un : il devient l'accord",
+   "Les prestataires avec ce qui est convenu, ce que vous avez payé et ce qui reste ; appelez ou écrivez d'un toucher",
+   "Les pièces avec leur budget, leurs dépenses et leurs fiches (références de peinture, modèles, finitions) avec photos",
+   "Photos et PDF de tickets et de devis, gardés avec chaque dépense",
+   "Les imprévus signalés, pour voir ce qui met votre budget en danger",
+   "Un rappel le jour de l'échéance d'un paiement",
+   "Widget sur l'écran d'accueil avec votre prochain paiement",
+   "Clôturez des travaux terminés et gardez-les en archive",
+   "Synchronisé entre vos appareils grâce à votre iCloud"
+  ],
+  "pro": [
+   "Partagez un chantier avec votre conjoint ou votre famille via iCloud : chacun ajoute des dépenses et voit qui a ajouté quoi. Votre Pro couvre les personnes invitées sur ce chantier ; vous pouvez aussi inviter quelqu'un en lecture seule. Nécessite un iPhone ou un iPad avec iCloud.",
+   "Documents : factures, devis, contrats, tickets et photos au même endroit, filtrables par type",
+   "Analyses : paiements mois par mois, chronologie des dépenses face au budget, pièces et prestataires en un coup d'œil, dépenses par type",
+   "Rapport CSV de toutes les dépenses",
+   "Chantiers et dépenses illimités",
+   "Rappels de 1 à 7 jours avant un paiement",
+   "Aucune publicité"
+  ],
+  "notes": [
+   "La version gratuite limite les chantiers, les dépenses et les devis, et peut afficher des publicités ; Pro supprime les deux.",
+   "Pro est disponible en abonnement mensuel ou annuel, ou en achat unique à vie."
+  ],
+  "privacy": [
+   "Vos données restent sur votre appareil et dans votre iCloud, et un chantier partagé n'est visible que par les personnes que vous invitez. Aucun compte, aucune connexion bancaire."
+  ]
+ },
+ "es": {
+  "free_title": "CÓMO FUNCIONA",
+  "free": [
+   "Comprometido, pagado y por pagar, siempre al día; el presupuesto es opcional",
+   "Una sola lista para toda la obra: un gasto pasa de presupuesto a por pagar y a pagado",
+   "Compara los presupuestos de los proveedores y acepta uno: se convierte en el acuerdo",
+   "Proveedores con lo acordado, lo pagado y lo que queda; llama o escribe con un toque",
+   "Estancias con su propio presupuesto, gastos y fichas (códigos de pintura, modelos, acabados) con fotos",
+   "Fotos y PDF de tickets y presupuestos, guardados con cada gasto",
+   "Los extras imprevistos señalados, para ver qué pone en riesgo tu presupuesto",
+   "Un recordatorio el día de vencimiento de un pago",
+   "Widget en la pantalla de inicio con tu próximo pago",
+   "Cierra una reforma terminada y consérvala en el archivo",
+   "Se sincroniza entre tus dispositivos con tu iCloud"
+  ],
+  "pro": [
+   "Comparte una reforma con tu pareja o tu familia a través de iCloud: todos añaden gastos y ven quién ha añadido qué. Tu Pro cubre a las personas que invitas en esa reforma; también puedes invitar a alguien solo para ver. Necesita un iPhone o un iPad con iCloud.",
+   "Documentos: facturas, presupuestos, contratos, tickets y fotos en un solo lugar, filtrables por tipo",
+   "Análisis: pagos mes a mes, cronología del gasto frente al presupuesto, estancias y proveedores de un vistazo, gastos por tipo",
+   "Informe CSV de todos los gastos",
+   "Reformas y gastos ilimitados",
+   "Recordatorios de 1 a 7 días antes de un pago",
+   "Sin anuncios"
+  ],
+  "notes": [
+   "La versión gratuita tiene límites en reformas, gastos y presupuestos y puede mostrar anuncios; Pro quita ambos.",
+   "Pro está disponible como suscripción mensual o anual, o como compra única de por vida."
+  ],
+  "privacy": [
+   "Tus datos se quedan en tu dispositivo y en tu iCloud, y una reforma compartida solo la ven las personas que invitas. Sin cuenta, sin conexión con el banco."
+  ]
+ },
+ "pt-BR": {
+  "free_title": "COMO FUNCIONA",
+  "free": [
+   "Comprometido, pago e a pagar, sempre atualizados; o orçamento é opcional",
+   "Uma só lista para a obra toda: uma despesa passa de cotação a a pagar e a paga",
+   "Compare as cotações dos fornecedores e aceite uma: ela vira o acordo",
+   "Fornecedores com o que foi combinado, o que você pagou e o que falta; ligue ou escreva com um toque",
+   "Cômodos com orçamento próprio, despesas e fichas (códigos de tinta, modelos, acabamentos) com fotos",
+   "Fotos e PDFs de recibos e cotações, guardados com cada despesa",
+   "Extras imprevistos sinalizados, para ver o que coloca o orçamento em risco",
+   "Um lembrete no dia do vencimento de um pagamento",
+   "Widget na tela de início com o seu próximo pagamento",
+   "Encerre uma reforma concluída e guarde-a no arquivo",
+   "Sincroniza entre os seus dispositivos pelo iCloud"
+  ],
+  "pro": [
+   "Compartilhe uma obra pelo iCloud com sua família ou com quem mora com você: todos adicionam despesas e veem quem adicionou o quê. Seu Pro cobre as pessoas que você convida, nessa obra; você também pode convidar alguém somente para ver. Requer um iPhone ou iPad com iCloud.",
+   "Documentos: faturas, cotações, contratos, recibos e fotos em um só lugar, com filtro por tipo",
+   "Análises: pagamentos mês a mês, cronologia da despesa em relação ao orçamento, cômodos e fornecedores num relance, despesas por tipo",
+   "Relatório CSV de todas as despesas",
+   "Reformas e despesas ilimitadas",
+   "Lembretes de 1 a 7 dias antes de um pagamento",
+   "Sem anúncios"
+  ],
+  "notes": [
+   "A versão gratuita tem limites de reformas, despesas e cotações e pode mostrar anúncios; o Pro remove os dois.",
+   "O Pro está disponível como assinatura mensal ou anual, ou como compra única vitalícia."
+  ],
+  "privacy": [
+   "Seus dados ficam no seu dispositivo e no seu iCloud, e uma obra compartilhada só é vista pelas pessoas que você convida. Sem conta, sem conexão com o banco."
+  ]
+ },
+ "pt-PT": {
+  "free_title": "COMO FUNCIONA",
+  "free": [
+   "Comprometido, pago e a pagar, sempre atualizados; o orçamento é opcional",
+   "Uma só lista para a obra toda: uma despesa passa de orçamento a a pagar e a paga",
+   "Compara os orçamentos dos fornecedores e aceita um: passa a ser o acordo",
+   "Fornecedores com o que foi combinado, o que pagaste e o que falta; liga ou escreve com um toque",
+   "Divisões com orçamento próprio, despesas e fichas (códigos de tinta, modelos, acabamentos) com fotos",
+   "Fotos e PDF de talões e orçamentos, guardados com cada despesa",
+   "Extras imprevistos assinalados, para veres o que põe o orçamento em risco",
+   "Um lembrete no dia do vencimento de um pagamento",
+   "Widget no ecrã principal com o teu próximo pagamento",
+   "Encerra uma obra concluída e guarda-a no arquivo",
+   "Sincroniza entre os teus dispositivos através do iCloud"
+  ],
+  "pro": [
+   "Partilha uma obra através do iCloud com a tua família ou com quem vive contigo: todos adicionam despesas e veem quem adicionou o quê. O teu Pro cobre as pessoas que convidas, nessa obra; também podes convidar alguém só para ver. Requer um iPhone ou iPad com iCloud.",
+   "Documentos: faturas, orçamentos, contratos, talões e fotos num só lugar, com filtro por tipo",
+   "Análises: pagamentos mês a mês, cronologia da despesa face ao orçamento, divisões e fornecedores num relance, despesas por tipo",
+   "Relatório CSV de todas as despesas",
+   "Obras e despesas ilimitadas",
+   "Lembretes de 1 a 7 dias antes de um pagamento",
+   "Sem anúncios"
+  ],
+  "notes": [
+   "A versão gratuita tem limites de obras, despesas e orçamentos e pode mostrar anúncios; o Pro remove ambos.",
+   "O Pro está disponível como subscrição mensal ou anual, ou como compra única vitalícia."
+  ],
+  "privacy": [
+   "Os teus dados ficam no teu dispositivo e no teu iCloud, e uma obra partilhada só é vista pelas pessoas que convidas. Sem conta, sem ligação ao banco."
+  ]
+ },
+ "slides": {
+  "en": 7,
+  "it": 7,
+  "de": 7,
+  "fr": 7,
+  "es": 7,
+  "pt-BR": 7,
+  "pt-PT": 7
+ }
+}

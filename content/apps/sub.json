@@ -1,0 +1,235 @@
+{
+ "en": {
+  "free_title": "HOW IT WORKS",
+  "free": [
+   "This month's total, with what is already charged and what is still to come",
+   "Upcoming charges at a glance, by date, by category or on a calendar",
+   "A reminder on the charge day, so no renewal takes you by surprise",
+   "Free trials: see when they end, or mark \"cancel before it ends\"",
+   "Weekly, monthly, quarterly, yearly or custom billing intervals",
+   "Price changes: schedule a rise or a drop from a given date",
+   "Spending by category with each category's share",
+   "\"How did it go?\": rate how much you used each subscription after every renewal",
+   "Any currency, with your own exchange rates",
+   "Choose the day your month starts",
+   "Home Screen widgets with your next charges"
+  ],
+  "pro": [
+   "No ads",
+   "Yearly forecast and month-by-month trend",
+   "Advanced statistics: custom periods and category detail",
+   "Usage recap: how much you paid for what you barely used",
+   "Extra reminders 1 to 7 days before the charge",
+   "Promotional prices: \"19.99 for 6 months, then 29.99\""
+  ],
+  "notes": [
+   "The free version may show ads; Pro removes them.",
+   "Pro is available as an annual subscription with a 1-week free trial, or as a one-time lifetime purchase."
+  ],
+  "privacy": [
+   "Your subscriptions stay on your device.* No account, no bank connection.",
+   "* Only if you track subscriptions in a currency other than your main one, the app downloads the official European Central Bank exchange rates. Nothing about you or your subscriptions is sent."
+  ]
+ },
+ "it": {
+  "free_title": "COME FUNZIONA",
+  "free": [
+   "Totale del mese, con quanto è già stato addebitato e quanto manca",
+   "Prossimi addebiti a colpo d'occhio: per data, per categoria o in un calendario",
+   "Un avviso il giorno dell'addebito, così nessun rinnovo ti prende di sorpresa",
+   "Prove gratuite: vedi quando finiscono, o segna \"disdici prima della fine\"",
+   "Fatturazione settimanale, mensile, trimestrale, annuale o a intervallo personalizzato",
+   "Variazioni di prezzo: programma un rincaro o un ribasso da una certa data",
+   "Spese per categoria con la quota di ciascuna",
+   "\"Com'è andata?\": dopo ogni rinnovo valuta quanto hai usato l'abbonamento",
+   "Qualsiasi valuta, con i tuoi tassi di cambio",
+   "Scegli il giorno in cui inizia il tuo mese",
+   "Widget per la schermata Home con i prossimi addebiti"
+  ],
+  "pro": [
+   "Nessuna pubblicità",
+   "Previsione dell'anno e andamento mese per mese",
+   "Statistiche avanzate: periodi personalizzati e dettaglio per categoria",
+   "Recap utilizzo: quanto hai pagato per ciò che usi poco",
+   "Avvisi extra da 1 a 7 giorni prima dell'addebito",
+   "Prezzi promozionali: \"19,99 per 6 mesi, poi 29,99\""
+  ],
+  "notes": [
+   "La versione gratuita potrebbe mostrare pubblicità; Pro la rimuove.",
+   "Pro è disponibile come abbonamento annuale con 1 settimana di prova gratuita, oppure come acquisto unico a vita."
+  ],
+  "privacy": [
+   "I tuoi abbonamenti restano sul tuo dispositivo.* Nessun account, nessun collegamento alla banca.",
+   "* Solo se hai abbonamenti in una valuta diversa da quella principale, l'app scarica i tassi di cambio ufficiali della Banca Centrale Europea. Non viene inviato nulla su di te o sui tuoi abbonamenti."
+  ]
+ },
+ "de": {
+  "free_title": "SO FUNKTIONIERT'S",
+  "free": [
+   "Monatssumme, mit dem, was schon abgebucht ist, und dem, was noch kommt",
+   "Nächste Abbuchungen auf einen Blick: nach Datum, nach Kategorie oder im Kalender",
+   "Eine Erinnerung am Abbuchungstag, damit dich keine Verlängerung überrascht",
+   "Kostenlose Testphasen: sieh, wann sie enden, oder markiere „vor Ablauf kündigen“",
+   "Wöchentliche, monatliche, vierteljährliche, jährliche oder eigene Abrechnungsintervalle",
+   "Preisänderungen: plane eine Erhöhung oder Senkung ab einem bestimmten Datum",
+   "Ausgaben nach Kategorie mit dem Anteil jeder Kategorie",
+   "„Wie war's?“: bewerte nach jeder Verlängerung, wie viel du ein Abo genutzt hast",
+   "Jede Währung, mit deinen eigenen Wechselkursen",
+   "Lege fest, an welchem Tag dein Monat beginnt",
+   "Widgets für den Home-Bildschirm mit deinen nächsten Abbuchungen"
+  ],
+  "pro": [
+   "Keine Werbung",
+   "Jahresprognose und Verlauf Monat für Monat",
+   "Erweiterte Statistiken: eigene Zeiträume und Kategoriedetails",
+   "Nutzungsrückblick: wie viel du für kaum Genutztes gezahlt hast",
+   "Zusätzliche Erinnerungen 1 bis 7 Tage vor der Abbuchung",
+   "Aktionspreise: „19,99 für 6 Monate, danach 29,99“"
+  ],
+  "notes": [
+   "Die kostenlose Version kann Werbung anzeigen; Pro entfernt sie.",
+   "Pro gibt es als Jahresabo mit 1 Woche kostenlosem Test oder als einmaligen Kauf auf Lebenszeit."
+  ],
+  "privacy": [
+   "Deine Abos bleiben auf deinem Gerät.* Kein Konto, keine Bankverbindung.",
+   "* Nur wenn du Abos in einer anderen Währung als deiner Hauptwährung hast, lädt die App die offiziellen Wechselkurse der Europäischen Zentralbank. Über dich oder deine Abos wird nichts gesendet."
+  ]
+ },
+ "fr": {
+  "free_title": "COMMENT ÇA MARCHE",
+  "free": [
+   "Total du mois, avec ce qui est déjà prélevé et ce qu'il reste à venir",
+   "Prochains prélèvements d'un coup d'œil : par date, par catégorie ou dans un calendrier",
+   "Un rappel le jour du prélèvement, pour qu'aucun renouvellement ne vous surprenne",
+   "Essais gratuits : voyez quand ils se terminent, ou notez « résilier avant la fin »",
+   "Facturation hebdomadaire, mensuelle, trimestrielle, annuelle ou à intervalle personnalisé",
+   "Changements de prix : programmez une hausse ou une baisse à partir d'une date",
+   "Dépenses par catégorie, avec la part de chacune",
+   "« Alors, ça a servi ? » : après chaque renouvellement, indiquez combien vous avez utilisé l'abonnement",
+   "Toutes les devises, avec vos propres taux de change",
+   "Choisissez le jour où commence votre mois",
+   "Widgets pour l'écran d'accueil avec vos prochains prélèvements"
+  ],
+  "pro": [
+   "Aucune publicité",
+   "Prévision de l'année et évolution mois par mois",
+   "Statistiques avancées : périodes personnalisées et détail par catégorie",
+   "Récap d'utilisation : combien vous avez payé pour ce que vous utilisez peu",
+   "Rappels supplémentaires de 1 à 7 jours avant le prélèvement",
+   "Prix promotionnels : « 19,99 pendant 6 mois, puis 29,99 »"
+  ],
+  "notes": [
+   "La version gratuite peut afficher des publicités ; Pro les supprime.",
+   "Pro est disponible en abonnement annuel avec 1 semaine d'essai gratuit, ou en achat unique à vie."
+  ],
+  "privacy": [
+   "Vos abonnements restent sur votre appareil.* Pas de compte, pas de connexion bancaire.",
+   "* Uniquement si vous suivez des abonnements dans une autre devise que la principale, l'app télécharge les taux de change officiels de la Banque centrale européenne. Rien sur vous ou vos abonnements n'est envoyé."
+  ]
+ },
+ "es": {
+  "free_title": "CÓMO FUNCIONA",
+  "free": [
+   "Total del mes, con lo que ya se ha cobrado y lo que falta",
+   "Próximos cobros de un vistazo: por fecha, por categoría o en un calendario",
+   "Un aviso el día del cobro, para que ninguna renovación te pille por sorpresa",
+   "Pruebas gratuitas: mira cuándo terminan, o marca «cancelar antes del final»",
+   "Facturación semanal, mensual, trimestral, anual o con intervalo personalizado",
+   "Cambios de precio: programa una subida o una bajada desde una fecha",
+   "Gastos por categoría, con la parte de cada una",
+   "«¿Qué tal?»: tras cada renovación, valora cuánto has usado la suscripción",
+   "Cualquier moneda, con tus propios tipos de cambio",
+   "Elige el día en que empieza tu mes",
+   "Widgets para la pantalla de inicio con tus próximos cobros"
+  ],
+  "pro": [
+   "Sin anuncios",
+   "Previsión del año y evolución mes a mes",
+   "Estadísticas avanzadas: periodos personalizados y detalle por categoría",
+   "Resumen de uso: cuánto pagaste por lo que apenas usas",
+   "Avisos adicionales de 1 a 7 días antes del cobro",
+   "Precios promocionales: «19,99 durante 6 meses, luego 29,99»"
+  ],
+  "notes": [
+   "La versión gratuita puede mostrar anuncios; Pro los elimina.",
+   "Pro está disponible con suscripción anual con 1 semana de prueba gratis, o con compra única de por vida."
+  ],
+  "privacy": [
+   "Tus suscripciones se quedan en tu dispositivo.* Sin cuenta y sin conexión al banco.",
+   "* Solo si tienes suscripciones en una moneda distinta de la principal, la app descarga los tipos de cambio oficiales del Banco Central Europeo. No se envía nada sobre ti ni sobre tus suscripciones."
+  ]
+ },
+ "pt-BR": {
+  "free_title": "COMO FUNCIONA",
+  "free": [
+   "Total do mês, com o que já foi cobrado e o que ainda vem",
+   "Próximas cobranças num relance: por data, por categoria ou em um calendário",
+   "Um lembrete no dia da cobrança, para nenhuma renovação pegar você de surpresa",
+   "Testes grátis: veja quando terminam, ou marque \"cancelar antes do fim\"",
+   "Cobrança semanal, mensal, trimestral, anual ou em intervalo personalizado",
+   "Mudanças de preço: programe um aumento ou uma redução a partir de uma data",
+   "Gastos por categoria, com a parte de cada uma",
+   "\"Como foi?\": depois de cada renovação, avalie quanto você usou a assinatura",
+   "Qualquer moeda, com suas próprias taxas de câmbio",
+   "Escolha o dia em que seu mês começa",
+   "Widgets para a tela inicial com suas próximas cobranças"
+  ],
+  "pro": [
+   "Sem anúncios",
+   "Previsão do ano e evolução mês a mês",
+   "Estatísticas avançadas: períodos personalizados e detalhe por categoria",
+   "Resumo de uso: quanto você pagou pelo que quase não usa",
+   "Lembretes extras de 1 a 7 dias antes da cobrança",
+   "Preços promocionais: \"19,99 por 6 meses, depois 29,99\""
+  ],
+  "notes": [
+   "A versão gratuita pode exibir anúncios; o Pro os remove.",
+   "O Pro está disponível como assinatura anual com 1 semana de teste grátis, ou como compra única vitalícia."
+  ],
+  "privacy": [
+   "Suas assinaturas ficam no seu aparelho.* Sem conta e sem conexão com o banco.",
+   "* Só se você tiver assinaturas em uma moeda diferente da principal, o app baixa as taxas de câmbio oficiais do Banco Central Europeu. Nada sobre você ou suas assinaturas é enviado."
+  ]
+ },
+ "pt-PT": {
+  "free_title": "COMO FUNCIONA",
+  "free": [
+   "Total do mês, com o que já foi cobrado e o que ainda falta",
+   "Próximas cobranças num relance: por data, por categoria ou num calendário",
+   "Um lembrete no dia da cobrança, para nenhuma renovação te apanhar de surpresa",
+   "Testes grátis: vê quando terminam, ou marca «cancelar antes do fim»",
+   "Cobrança semanal, mensal, trimestral, anual ou com intervalo personalizado",
+   "Alterações de preço: programa um aumento ou uma redução a partir de uma data",
+   "Despesas por categoria, com a parte de cada uma",
+   "«Como correu?»: depois de cada renovação, avalia quanto usaste a subscrição",
+   "Qualquer moeda, com as tuas próprias taxas de câmbio",
+   "Escolhe o dia em que começa o teu mês",
+   "Widgets para o ecrã principal com as tuas próximas cobranças"
+  ],
+  "pro": [
+   "Sem anúncios",
+   "Previsão do ano e evolução mês a mês",
+   "Estatísticas avançadas: períodos personalizados e detalhe por categoria",
+   "Resumo de utilização: quanto pagaste pelo que quase não usas",
+   "Lembretes extra de 1 a 7 dias antes da cobrança",
+   "Preços promocionais: «19,99 durante 6 meses, depois 29,99»"
+  ],
+  "notes": [
+   "A versão gratuita pode mostrar anúncios; o Pro remove-os.",
+   "O Pro está disponível em subscrição anual com 1 semana de teste grátis, ou em compra única vitalícia."
+  ],
+  "privacy": [
+   "As tuas subscrições ficam no teu dispositivo.* Sem conta e sem ligação ao banco.",
+   "* Só se tiveres subscrições numa moeda diferente da principal, a app descarrega as taxas de câmbio oficiais do Banco Central Europeu. Nada sobre ti ou sobre as tuas subscrições é enviado."
+  ]
+ },
+ "slides": {
+  "en": 6,
+  "it": 6,
+  "de": 6,
+  "fr": 6,
+  "es": 6,
+  "pt-BR": 6,
+  "pt-PT": 6
+ }
+}

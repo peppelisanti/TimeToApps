@@ -19,8 +19,9 @@ DATEFMT = {"en": "{d} {m} {y}", "it": "{d} {m} {y}", "de": "{d}. {m} {y}", "fr":
 
 UI = {
  "en": dict(
+  steps_h="In three steps", shots_h="Inside the app", free_h="Included for free", pro_h="With Pro", privacy_h="Privacy at a glance", privacy_more="Read the full policy",
   nav_apps="Apps", nav_legal="Legal", nav_contact="Contact", back_all="← All apps",
-  eyebrow="Time to Renovate is now on the App Store. The others are coming soon.",
+  eyebrow="Time to Renovate and Time to Sub are now on the App Store. The others are coming soon.",
   h1="Small apps for everyday money.",
   lead="Four simple apps, no account and no clutter: how long until payday, what your subscriptions cost, how your home renovation is going, how your big event is shaping up.",
   cta_apps="Discover the apps", cta_contact="Get in touch",
@@ -40,8 +41,9 @@ UI = {
   desc_meta="Time to Apps: simple apps for iOS and Android by Giuseppe Lisanti.",
  ),
  "it": dict(
+  steps_h="In tre passi", shots_h="Dentro l'app", free_h="Incluso gratis", pro_h="Con Pro", privacy_h="Privacy in breve", privacy_more="Leggi l'informativa completa",
   nav_apps="App", nav_legal="Legale", nav_contact="Contatti", back_all="← Tutte le app",
-  eyebrow="Time to Renovate è su App Store. Le altre arrivano presto.",
+  eyebrow="Time to Renovate e Time to Sub sono su App Store. Le altre arrivano presto.",
   h1="Piccole app per i conti di ogni giorno.",
   lead="Quattro app semplici, senza account e senza fronzoli: quanto manca allo stipendio, quanto costano gli abbonamenti, come procede la ristrutturazione di casa, come va l'organizzazione del tuo grande evento.",
   cta_apps="Scopri le app", cta_contact="Scrivimi",
@@ -61,8 +63,9 @@ UI = {
   desc_meta="Time to Apps: app semplici per iOS e Android di Giuseppe Lisanti.",
  ),
  "de": dict(
+  steps_h="In drei Schritten", shots_h="Ein Blick in die App", free_h="Kostenlos enthalten", pro_h="Mit Pro", privacy_h="Datenschutz in Kürze", privacy_more="Vollständige Datenschutzerklärung",
   nav_apps="Apps", nav_legal="Rechtliches", nav_contact="Kontakt", back_all="← Alle Apps",
-  eyebrow="Time to Renovate ist im App Store. Die anderen folgen bald.",
+  eyebrow="Time to Renovate und Time to Sub sind im App Store. Die anderen folgen bald.",
   h1="Kleine Apps für den Alltag mit Geld.",
   lead="Vier einfache Apps, ohne Konto und ohne Schnickschnack: wie lange bis zum Zahltag, was deine Abos kosten, wie dein Umbau vorankommt, wie die Planung deines großen Tages läuft.",
   cta_apps="Apps entdecken", cta_contact="Kontakt aufnehmen",
@@ -82,8 +85,9 @@ UI = {
   desc_meta="Time to Apps: einfache Apps für iOS und Android von Giuseppe Lisanti.",
  ),
  "fr": dict(
+  steps_h="En trois étapes", shots_h="Aperçu de l'app", free_h="Inclus gratuitement", pro_h="Avec Pro", privacy_h="Confidentialité en bref", privacy_more="Lire la politique complète",
   nav_apps="Apps", nav_legal="Mentions légales", nav_contact="Contact", back_all="← Toutes les apps",
-  eyebrow="Time to Renovate est sur l'App Store. Les autres arrivent bientôt.",
+  eyebrow="Time to Renovate et Time to Sub sont sur l'App Store. Les autres arrivent bientôt.",
   h1="De petites apps pour les comptes de tous les jours.",
   lead="Quatre apps simples, sans compte et sans superflu : combien de temps avant la paie, ce que coûtent vos abonnements, où en sont vos travaux, comment avance l'organisation de votre grand jour.",
   cta_apps="Découvrir les apps", cta_contact="Me contacter",
@@ -103,8 +107,9 @@ UI = {
   desc_meta="Time to Apps : des apps simples pour iOS et Android par Giuseppe Lisanti.",
  ),
  "es": dict(
+  steps_h="En tres pasos", shots_h="Así es la app", free_h="Incluido gratis", pro_h="Con Pro", privacy_h="Privacidad en breve", privacy_more="Leer la política completa",
   nav_apps="Apps", nav_legal="Legal", nav_contact="Contacto", back_all="← Todas las apps",
-  eyebrow="Time to Renovate ya está en la App Store. Las demás llegan pronto.",
+  eyebrow="Time to Renovate y Time to Sub ya están en la App Store. Las demás llegan pronto.",
   h1="Pequeñas apps para el dinero de cada día.",
   lead="Cuatro apps sencillas, sin cuenta y sin florituras: cuánto falta para cobrar, cuánto cuestan tus suscripciones, cómo va la reforma de tu casa, cómo va la organización de tu gran día.",
   cta_apps="Descubrir las apps", cta_contact="Escríbeme",
@@ -124,8 +129,9 @@ UI = {
   desc_meta="Time to Apps: apps sencillas para iOS y Android de Giuseppe Lisanti.",
  ),
  "pt-BR": dict(
+  steps_h="Em três passos", shots_h="Por dentro do app", free_h="Incluído grátis", pro_h="Com o Pro", privacy_h="Privacidade em resumo", privacy_more="Leia a política completa",
   nav_apps="Apps", nav_legal="Legal", nav_contact="Contato", back_all="← Todos os apps",
-  eyebrow="O Time to Renovate já está na App Store. Os outros chegam em breve.",
+  eyebrow="O Time to Renovate e o Time to Sub já estão na App Store. Os outros chegam em breve.",
   h1="Pequenos apps para o dinheiro do dia a dia.",
   lead="Quatro apps simples, sem conta e sem complicação: quanto falta para o pagamento, quanto custam suas assinaturas, como anda a reforma da sua casa, como vai a organização do seu grande dia.",
   cta_apps="Conhecer os apps", cta_contact="Fale comigo",
@@ -145,8 +151,9 @@ UI = {
   desc_meta="Time to Apps: apps simples para iOS e Android de Giuseppe Lisanti.",
  ),
  "pt-PT": dict(
+  steps_h="Em três passos", shots_h="Por dentro da app", free_h="Incluído gratuitamente", pro_h="Com o Pro", privacy_h="Privacidade em resumo", privacy_more="Ler a política completa",
   nav_apps="Apps", nav_legal="Legal", nav_contact="Contacto", back_all="← Todas as apps",
-  eyebrow="O Time to Renovate já está na App Store. Os outros chegam brevemente.",
+  eyebrow="O Time to Renovate e o Time to Sub já estão na App Store. Os outros chegam brevemente.",
   h1="Pequenas apps para o dinheiro do dia a dia.",
   lead="Quatro apps simples, sem conta e sem complicações: quanto falta para o ordenado, quanto custam as suas subscrições, como vai a obra em casa, como vai a organização do seu grande dia.",
   cta_apps="Descobrir as apps", cta_contact="Fale comigo",
@@ -344,3 +351,43 @@ DATA_LINE = {
 }
 for _l, _t in DATA_LINE.items():
     UI[_l]["f1d"] = _t
+
+# «In tre passi» on each app page: (title, text) × 3 per language. Written by Claude, to be read by a native speaker.
+APPSTEPS = {
+ "payday": {
+  "en": [("Set up your pay", "How often you're paid, the day and the net amount: you do it once."), ("Spend with peace of mind", "The app counts the days and tells you what you can spend today; every expense updates it."), ("See how it went", "On payday you see how much you saved against your goal.")],
+  "it": [("Imposta lo stipendio", "Frequenza, giorno e importo netto: lo fai una volta sola."), ("Spendi con tranquillità", "L'app conta i giorni e ti dice quanto puoi spendere oggi; ogni spesa lo aggiorna."), ("Guarda com'è andata", "Allo stipendio vedi quanto hai risparmiato rispetto al tuo obiettivo.")],
+  "de": [("Gehalt einrichten", "Rhythmus, Tag und Nettobetrag: Das machst du nur einmal."), ("Entspannt ausgeben", "Die App zählt die Tage und sagt dir, was du heute ausgeben kannst; jede Ausgabe aktualisiert es."), ("Sehen, wie es lief", "Am Zahltag siehst du, wie viel du im Vergleich zu deinem Ziel gespart hast.")],
+  "fr": [("Configurez votre paie", "Fréquence, jour et montant net : vous le faites une seule fois."), ("Dépensez sereinement", "L'app compte les jours et vous dit combien vous pouvez dépenser aujourd'hui ; chaque dépense le met à jour."), ("Voyez le résultat", "Le jour de paie, vous voyez combien vous avez épargné par rapport à votre objectif.")],
+  "es": [("Configura tu sueldo", "Frecuencia, día e importe neto: lo haces una sola vez."), ("Gasta con tranquilidad", "La app cuenta los días y te dice cuánto puedes gastar hoy; cada gasto lo actualiza."), ("Mira cómo te fue", "El día de cobro ves cuánto has ahorrado frente a tu objetivo.")],
+  "pt-BR": [("Configure seu salário", "Frequência, dia e valor líquido: você faz isso uma vez só."), ("Gaste com tranquilidade", "O app conta os dias e diz quanto você pode gastar hoje; cada despesa atualiza o valor."), ("Veja como foi", "No dia do pagamento você vê quanto economizou em relação à sua meta.")],
+  "pt-PT": [("Configura o ordenado", "Frequência, dia e valor líquido: fazes isto uma única vez."), ("Gasta com tranquilidade", "A app conta os dias e diz-te quanto podes gastar hoje; cada despesa atualiza o valor."), ("Vê como correu", "No dia do ordenado vês quanto poupaste face ao teu objetivo.")],
+ },
+ "sub": {
+  "en": [("Add your subscriptions", "Pick from the catalog of common services or add your own, with price and renewal."), ("See what you pay", "This month's total, what has already been charged and the next renewals."), ("No surprises", "A reminder on the day of the charge and before a free trial ends.")],
+  "it": [("Aggiungi i tuoi abbonamenti", "Scegli dal catalogo dei servizi più comuni o inseriscine uno tuo, con prezzo e rinnovo."), ("Vedi quanto paghi", "Il totale del mese, cosa è già stato addebitato e i prossimi rinnovi."), ("Niente sorprese", "Un avviso il giorno dell'addebito e prima che finisca una prova gratuita.")],
+  "de": [("Abos hinzufügen", "Wähle aus dem Katalog bekannter Dienste oder lege eigene an, mit Preis und Verlängerung."), ("Sehen, was du zahlst", "Die Summe des Monats, was schon abgebucht wurde und die nächsten Verlängerungen."), ("Keine Überraschungen", "Eine Erinnerung am Tag der Abbuchung und bevor eine Testphase endet.")],
+  "fr": [("Ajoutez vos abonnements", "Choisissez dans le catalogue des services courants ou ajoutez le vôtre, avec prix et renouvellement."), ("Voyez ce que vous payez", "Le total du mois, ce qui a déjà été prélevé et les prochains renouvellements."), ("Pas de surprises", "Un rappel le jour du prélèvement et avant la fin d'un essai gratuit.")],
+  "es": [("Añade tus suscripciones", "Elige del catálogo de servicios habituales o añade la tuya, con precio y renovación."), ("Mira cuánto pagas", "El total del mes, lo que ya se ha cobrado y las próximas renovaciones."), ("Sin sorpresas", "Un aviso el día del cobro y antes de que termine una prueba gratuita.")],
+  "pt-BR": [("Adicione suas assinaturas", "Escolha no catálogo de serviços mais comuns ou crie a sua, com preço e renovação."), ("Veja quanto você paga", "O total do mês, o que já foi cobrado e as próximas renovações."), ("Sem surpresas", "Um aviso no dia da cobrança e antes do fim de um teste grátis.")],
+  "pt-PT": [("Adiciona as tuas subscrições", "Escolhe no catálogo dos serviços mais comuns ou cria a tua, com preço e renovação."), ("Vê quanto pagas", "O total do mês, o que já foi cobrado e as próximas renovações."), ("Sem surpresas", "Um aviso no dia da cobrança e antes de terminar um período experimental.")],
+ },
+ "restructure": {
+  "en": [("Create your project", "Give the renovation a name and, if you like, a budget and the rooms."), ("Log quotes and costs", "Every cost moves from quote to due to paid, with suppliers, photos and receipts."), ("Keep the budget in sight", "Committed, paid and still to pay, always up to date, with extras flagged.")],
+  "it": [("Crea il cantiere", "Dai un nome alla ristrutturazione e, se vuoi, un budget e le stanze."), ("Registra preventivi e spese", "Ogni spesa passa da preventivo a da pagare a pagata, con fornitori, foto e scontrini."), ("Tieni d'occhio il budget", "Impegnato, pagato e da pagare sempre aggiornati, con gli extra segnalati.")],
+  "de": [("Projekt anlegen", "Gib der Renovierung einen Namen und, wenn du willst, ein Budget und die Räume."), ("Angebote und Kosten erfassen", "Jede Ausgabe geht vom Angebot über offen zu bezahlt, mit Handwerkern, Fotos und Belegen."), ("Das Budget im Blick", "Vereinbart, bezahlt und noch offen, immer aktuell, Extras markiert.")],
+  "fr": [("Créez votre chantier", "Donnez un nom à la rénovation et, si vous voulez, un budget et les pièces."), ("Notez devis et dépenses", "Chaque dépense passe de devis à payer à payée, avec artisans, photos et reçus."), ("Gardez un œil sur le budget", "Engagé, payé et reste à payer toujours à jour, avec les imprévus signalés.")],
+  "es": [("Crea tu obra", "Ponle nombre a la reforma y, si quieres, un presupuesto y las estancias."), ("Registra presupuestos y gastos", "Cada gasto pasa de presupuesto a pendiente a pagado, con proveedores, fotos y recibos."), ("Vigila el presupuesto", "Comprometido, pagado y pendiente siempre al día, con los extras señalados.")],
+  "pt-BR": [("Crie sua obra", "Dê um nome à reforma e, se quiser, um orçamento e os cômodos."), ("Registre orçamentos e gastos", "Cada gasto vai de orçamento a pagar a pago, com fornecedores, fotos e recibos."), ("Fique de olho no orçamento", "Comprometido, pago e a pagar sempre atualizados, com os extras sinalizados.")],
+  "pt-PT": [("Cria a tua obra", "Dá um nome à remodelação e, se quiseres, um orçamento e as divisões."), ("Regista orçamentos e despesas", "Cada despesa passa de orçamento a pagar a paga, com fornecedores, fotos e recibos."), ("De olho no orçamento", "Comprometido, pago e por pagar sempre atualizados, com os extras assinalados.")],
+ },
+ "event": {
+  "en": [("Create your event", "Wedding, graduation, trip or party: date and budget are optional."), ("Organize costs and people", "Quotes, payments, vendors and guests in one place."), ("Get to the big day", "The countdown and the budget always under control, with a reminder for every due date.")],
+  "it": [("Crea l'evento", "Matrimonio, laurea, viaggio o festa: data e budget sono facoltativi."), ("Organizza spese e persone", "Preventivi, pagamenti, fornitori e ospiti in un posto solo."), ("Arriva al grande giorno", "Il countdown e il budget sempre sotto controllo, con un promemoria per ogni scadenza.")],
+  "de": [("Event anlegen", "Hochzeit, Abschluss, Reise oder Party: Datum und Budget sind optional."), ("Kosten und Leute organisieren", "Angebote, Zahlungen, Dienstleister und Gäste an einem Ort."), ("Ab zum großen Tag", "Countdown und Budget immer im Griff, mit einer Erinnerung für jede Fälligkeit.")],
+  "fr": [("Créez votre événement", "Mariage, diplôme, voyage ou fête : la date et le budget sont facultatifs."), ("Organisez dépenses et invités", "Devis, paiements, prestataires et invités au même endroit."), ("Jusqu'au grand jour", "Le compte à rebours et le budget toujours sous contrôle, avec un rappel pour chaque échéance.")],
+  "es": [("Crea tu evento", "Boda, graduación, viaje o fiesta: la fecha y el presupuesto son opcionales."), ("Organiza gastos y personas", "Presupuestos, pagos, proveedores e invitados en un solo lugar."), ("Llega al gran día", "La cuenta atrás y el presupuesto siempre bajo control, con un aviso para cada vencimiento.")],
+  "pt-BR": [("Crie seu evento", "Casamento, formatura, viagem ou festa: data e orçamento são opcionais."), ("Organize gastos e pessoas", "Orçamentos, pagamentos, fornecedores e convidados em um só lugar."), ("Chegue ao grande dia", "A contagem regressiva e o orçamento sempre sob controle, com um lembrete para cada vencimento.")],
+  "pt-PT": [("Cria o teu evento", "Casamento, formatura, viagem ou festa: a data e o orçamento são opcionais."), ("Organiza despesas e pessoas", "Orçamentos, pagamentos, fornecedores e convidados num só sítio."), ("Chega ao grande dia", "A contagem decrescente e o orçamento sempre sob controlo, com um lembrete para cada prazo.")],
+ },
+}

@@ -1,0 +1,221 @@
+{
+ "en": {
+  "free_title": "HOW IT WORKS",
+  "free": [
+   "A countdown to the big day and how your budget is holding up; date and budget are both optional",
+   "One list of expenses: an expense goes from quote to to-pay to paid, and accepting a quote makes it the agreement",
+   "Team: the people and companies you work with, what you agreed, what you paid and what is left; call or write in one tap",
+   "Categories with their own budget (venue, catering, flowers…)",
+   "Guests: invitations, replies, dishes and food notes; import from Contacts",
+   "Unplanned extras flagged, so you see what puts your budget at risk",
+   "A reminder on the day a payment is due",
+   "Home Screen and Lock Screen countdown widget",
+   "Syncs between your devices through your iCloud"
+  ],
+  "pro": [
+   "Seating tables: each family together, free seats at a glance",
+   "Documents: every contract, invoice and receipt in one place, filterable by type",
+   "Analysis: payments by month, a spending timeline against your budget, categories and team, plus a summary for the caterer",
+   "CSV export of expenses, guest list and catering summary",
+   "More events, unlimited expenses and guests",
+   "Reminders 1 to 7 days before a payment",
+   "No ads"
+  ],
+  "notes": [
+   "The free version has limits (one active event, a number of expenses, quotes and guests) and may show ads; Pro removes both.",
+   "Pro is available as a monthly or yearly subscription, or as a one-time lifetime purchase."
+  ],
+  "privacy": [
+   "Your data stays on your device and in your iCloud. No account, no bank connection."
+  ]
+ },
+ "it": {
+  "free_title": "COME FUNZIONA",
+  "free": [
+   "Un countdown verso il grande giorno e come regge il budget; data e budget sono facoltativi",
+   "Una sola lista di spese: una spesa passa da preventivo a da pagare a pagata, e accettare un preventivo lo trasforma nell'accordo",
+   "Team: le persone e le aziende con cui lavori, cosa avete pattuito, cosa hai pagato e cosa resta; chiama o scrivi con un tocco",
+   "Categorie con il loro budget (location, catering, fiori…)",
+   "Ospiti: inviti, risposte, piatti e note alimentari; importa dai Contatti",
+   "Gli extra non previsti segnalati, così vedi cosa mette a rischio il budget",
+   "Un promemoria il giorno della scadenza di un pagamento",
+   "Widget countdown per la schermata Home e la schermata di blocco",
+   "Si sincronizza tra i tuoi dispositivi tramite iCloud"
+  ],
+  "pro": [
+   "Tavoli: ogni famiglia insieme, posti liberi a colpo d'occhio",
+   "Documenti: ogni contratto, fattura e scontrino in un posto solo, filtrabili per tipo",
+   "Analisi: pagamenti per mese, timeline della spesa contro il budget, categorie e team, più il riepilogo per il catering",
+   "Esportazione CSV di spese, lista ospiti e riepilogo catering",
+   "Più eventi, spese e ospiti illimitati",
+   "Promemoria da 1 a 7 giorni prima di un pagamento",
+   "Niente pubblicità"
+  ],
+  "notes": [
+   "La versione gratuita ha dei limiti (un evento attivo, un certo numero di spese, preventivi e ospiti) e può mostrare pubblicità; il Pro toglie entrambi.",
+   "Il Pro è disponibile come abbonamento mensile o annuale, oppure come acquisto unico a vita."
+  ],
+  "privacy": [
+   "I tuoi dati restano sul tuo dispositivo e nel tuo iCloud. Nessun account, nessun collegamento con la banca."
+  ]
+ },
+ "de": {
+  "free_title": "SO FUNKTIONIERT'S",
+  "free": [
+   "Ein Countdown bis zum großen Tag und wie dein Budget dasteht; Datum und Budget sind optional",
+   "Eine Liste für alle Ausgaben: von Angebot über zu zahlen zu bezahlt – ein angenommenes Angebot wird zur Vereinbarung",
+   "Team: die Personen und Firmen, mit denen du arbeitest, was vereinbart, bezahlt und offen ist; mit einem Tipp anrufen oder schreiben",
+   "Kategorien mit eigenem Budget (Location, Catering, Blumen …)",
+   "Gäste: Einladungen, Antworten, Gerichte und Hinweise zum Essen; Import aus Kontakten",
+   "Ungeplante Extras markiert, damit du siehst, was dein Budget gefährdet",
+   "Eine Erinnerung am Tag, an dem eine Zahlung fällig ist",
+   "Countdown-Widget für Home- und Sperrbildschirm",
+   "Synchronisiert zwischen deinen Geräten über iCloud"
+  ],
+  "pro": [
+   "Tische: jede Familie zusammen, freie Plätze auf einen Blick",
+   "Dokumente: jeder Vertrag, jede Rechnung und jeder Beleg an einem Ort, nach Typ filterbar",
+   "Auswertung: Zahlungen pro Monat, Ausgabenverlauf gegen das Budget, Kategorien und Team, dazu eine Übersicht fürs Catering",
+   "CSV-Export von Ausgaben, Gästeliste und Catering-Übersicht",
+   "Mehr Events, unbegrenzte Ausgaben und Gäste",
+   "Erinnerungen 1 bis 7 Tage vor einer Zahlung",
+   "Keine Werbung"
+  ],
+  "notes": [
+   "Die kostenlose Version hat Grenzen (ein aktives Event, eine Anzahl Ausgaben, Angebote und Gäste) und kann Werbung zeigen; Pro entfernt beides.",
+   "Pro gibt es als Monats- oder Jahresabonnement oder als einmaligen Kauf auf Lebenszeit."
+  ],
+  "privacy": [
+   "Deine Daten bleiben auf deinem Gerät und in deiner iCloud. Kein Account, keine Bankverbindung."
+  ]
+ },
+ "fr": {
+  "free_title": "COMMENT ÇA MARCHE",
+  "free": [
+   "Un compte à rebours jusqu'au grand jour et la tenue de votre budget ; date et budget sont facultatifs",
+   "Une seule liste de dépenses : une dépense passe de devis à à payer à payée, et accepter un devis en fait l'accord",
+   "Équipe : les personnes et entreprises avec qui vous travaillez, ce que vous avez convenu, payé et ce qui reste ; appelez ou écrivez d'un geste",
+   "Des catégories avec leur propre budget (lieu, traiteur, fleurs…)",
+   "Invités : invitations, réponses, plats et notes alimentaires ; import depuis les Contacts",
+   "Les extras non prévus signalés, pour voir ce qui menace votre budget",
+   "Un rappel le jour de l'échéance d'un paiement",
+   "Widget compte à rebours pour l'écran d'accueil et l'écran verrouillé",
+   "Synchronisation entre vos appareils via iCloud"
+  ],
+  "pro": [
+   "Tables : chaque famille ensemble, places libres d'un coup d'œil",
+   "Documents : chaque contrat, facture et reçu au même endroit, filtrables par type",
+   "Analyse : paiements par mois, courbe des dépenses face au budget, catégories et équipe, plus un récapitulatif pour le traiteur",
+   "Export CSV des dépenses, de la liste d'invités et du récapitulatif traiteur",
+   "Plus d'événements, dépenses et invités illimités",
+   "Rappels de 1 à 7 jours avant un paiement",
+   "Sans publicité"
+  ],
+  "notes": [
+   "La version gratuite a des limites (un événement actif, un certain nombre de dépenses, devis et invités) et peut afficher des publicités ; Pro supprime les deux.",
+   "Pro est disponible en abonnement mensuel ou annuel, ou en achat unique à vie."
+  ],
+  "privacy": [
+   "Vos données restent sur votre appareil et dans votre iCloud. Pas de compte, pas de connexion bancaire."
+  ]
+ },
+ "es": {
+  "free_title": "CÓMO FUNCIONA",
+  "free": [
+   "Una cuenta atrás hasta el gran día y cómo aguanta tu presupuesto; fecha y presupuesto son opcionales",
+   "Una sola lista de gastos: un gasto pasa de presupuesto a por pagar a pagado, y aceptar un presupuesto lo convierte en el acuerdo",
+   "Equipo: las personas y empresas con las que trabajas, lo acordado, lo pagado y lo que queda; llama o escribe con un toque",
+   "Categorías con su propio presupuesto (lugar, catering, flores…)",
+   "Invitados: invitaciones, respuestas, platos y notas de comida; importa desde Contactos",
+   "Los extras no previstos marcados, para ver qué pone en riesgo tu presupuesto",
+   "Un recordatorio el día en que vence un pago",
+   "Widget de cuenta atrás para la pantalla de inicio y la de bloqueo",
+   "Se sincroniza entre tus dispositivos mediante iCloud"
+  ],
+  "pro": [
+   "Mesas: cada familia junta, sitios libres de un vistazo",
+   "Documentos: cada contrato, factura y recibo en un solo lugar, filtrables por tipo",
+   "Análisis: pagos por mes, línea de gasto frente al presupuesto, categorías y equipo, más un resumen para el catering",
+   "Exportación CSV de gastos, lista de invitados y resumen de catering",
+   "Más eventos, gastos e invitados ilimitados",
+   "Recordatorios de 1 a 7 días antes de un pago",
+   "Sin anuncios"
+  ],
+  "notes": [
+   "La versión gratuita tiene límites (un evento activo, un número de gastos, presupuestos e invitados) y puede mostrar anuncios; Pro quita ambos.",
+   "Pro está disponible como suscripción mensual o anual, o como compra única de por vida."
+  ],
+  "privacy": [
+   "Tus datos se quedan en tu dispositivo y en tu iCloud. Sin cuenta, sin conexión con el banco."
+  ]
+ },
+ "pt-BR": {
+  "free_title": "COMO FUNCIONA",
+  "free": [
+   "Uma contagem regressiva até o grande dia e como está o orçamento; data e orçamento são opcionais",
+   "Uma só lista de despesas: a despesa passa de orçamento a «a pagar» e a «paga», e aceitar um orçamento o transforma no acordo",
+   "Equipe: as pessoas e empresas com quem você trabalha, o que foi combinado, o que você pagou e o que falta; ligue ou escreva com um toque",
+   "Categorias com orçamento próprio (local, buffet, flores…)",
+   "Convidados: convites, respostas, pratos e observações de comida; importe dos Contatos",
+   "Extras não previstos sinalizados, para ver o que ameaça o orçamento",
+   "Um lembrete no dia do vencimento de um pagamento",
+   "Widget de contagem regressiva para a Tela de Início e a Tela Bloqueada",
+   "Sincroniza entre seus dispositivos pelo iCloud"
+  ],
+  "pro": [
+   "Mesas: cada família junta, lugares livres de relance",
+   "Documentos: cada contrato, nota e recibo em um só lugar, filtráveis por tipo",
+   "Análise: pagamentos por mês, linha de gastos contra o orçamento, categorias e equipe, mais um resumo para o buffet",
+   "Exportação CSV de despesas, lista de convidados e resumo do buffet",
+   "Mais eventos, despesas e convidados ilimitados",
+   "Lembretes de 1 a 7 dias antes de um pagamento",
+   "Sem anúncios"
+  ],
+  "notes": [
+   "A versão gratuita tem limites (um evento ativo, um número de despesas, orçamentos e convidados) e pode mostrar anúncios; o Pro remove os dois.",
+   "O Pro está disponível como assinatura mensal ou anual, ou como compra única vitalícia."
+  ],
+  "privacy": [
+   "Seus dados ficam no seu dispositivo e no seu iCloud. Sem conta, sem conexão com o banco."
+  ]
+ },
+ "pt-PT": {
+  "free_title": "COMO FUNCIONA",
+  "free": [
+   "Uma contagem decrescente até ao grande dia e como está o orçamento; data e orçamento são opcionais",
+   "Uma só lista de despesas: a despesa passa de orçamento a «a pagar» e a «paga», e aceitar um orçamento transforma-o no acordo",
+   "Equipa: as pessoas e empresas com quem trabalha, o que foi acordado, o que pagou e o que falta; ligue ou escreva com um toque",
+   "Categorias com orçamento próprio (local, catering, flores…)",
+   "Convidados: convites, respostas, pratos e notas alimentares; importe dos Contactos",
+   "Extras não previstos assinalados, para ver o que ameaça o orçamento",
+   "Um lembrete no dia do vencimento de um pagamento",
+   "Widget de contagem decrescente para o ecrã principal e o ecrã bloqueado",
+   "Sincroniza entre os seus dispositivos através do iCloud"
+  ],
+  "pro": [
+   "Mesas: cada família junta, lugares livres de relance",
+   "Documentos: cada contrato, fatura e recibo num só sítio, filtráveis por tipo",
+   "Análise: pagamentos por mês, linha de gastos contra o orçamento, categorias e equipa, mais um resumo para o catering",
+   "Exportação CSV de despesas, lista de convidados e resumo do catering",
+   "Mais eventos, despesas e convidados ilimitados",
+   "Lembretes de 1 a 7 dias antes de um pagamento",
+   "Sem anúncios"
+  ],
+  "notes": [
+   "A versão gratuita tem limites (um evento ativo, um número de despesas, orçamentos e convidados) e pode mostrar anúncios; o Pro remove ambos.",
+   "O Pro está disponível como subscrição mensal ou anual, ou como compra única vitalícia."
+  ],
+  "privacy": [
+   "Os seus dados ficam no seu dispositivo e no seu iCloud. Sem conta, sem ligação ao banco."
+  ]
+ },
+ "slides": {
+  "en": 7,
+  "it": 7,
+  "de": 7,
+  "fr": 7,
+  "es": 7,
+  "pt-BR": 7,
+  "pt-PT": 7
+ }
+}

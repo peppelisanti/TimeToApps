@@ -1,0 +1,249 @@
+{
+ "en": {
+  "free_title": "HOW IT WORKS",
+  "free": [
+   "Countdown in days to your next payday",
+   "Today's budget: fixed for the day, minus what you've spent today",
+   "Add an expense in two taps, right from the Home screen",
+   "Weekly, bi-weekly, semi-monthly and monthly pay cycles — all free",
+   "Weekend rule: payday moves to Friday or Monday when it falls on a weekend",
+   "Recurring and one-time expenses and extra income",
+   "Spending by category for the current cycle",
+   "Savings goal for each cycle: set it aside from your daily budget, then see how it went on payday",
+   "Any currency, plus expenses and income in another currency with their own exchange rate",
+   "Savings simulator: what setting money aside every paycheck could grow into over the years",
+   "Payday reminders the day before and on the morning of payday",
+   "Home Screen and Lock Screen widgets",
+   "iCloud backup and restore"
+  ],
+  "pro": [
+   "Savings Recap: chart of every past cycle and key stats",
+   "Categories over time: see where you spent more than usual",
+   "Full history: browse and edit past cycles, add old ones",
+   "Unlimited expenses and income per cycle",
+   "Custom pay cycles (every N days)",
+   "Your savings year: progress against your goals since January and a year recap to share",
+   "Advanced simulator: starting amount, scenarios, tax, inflation and fees, starting from your average or your goal",
+   "No ads"
+  ],
+  "notes": [
+   "Pro is available as an annual subscription with a 1-week free trial, or as a one-time lifetime purchase."
+  ],
+  "privacy": [
+   "Your data stays on your device (and in your own iCloud if you choose to back it up). No account, no bank connection."
+  ]
+ },
+ "it": {
+  "free_title": "COME FUNZIONA",
+  "free": [
+   "Conto alla rovescia in giorni fino allo stipendio",
+   "Budget di oggi: fisso per tutta la giornata, meno quello che hai già speso",
+   "Aggiungi una spesa in due tocchi, direttamente dalla Home",
+   "Cicli settimanali, bi-settimanali, semi-mensili e mensili: tutti gratis",
+   "Regola weekend: se lo stipendio cade di sabato o domenica, lo sposta al venerdì o al lunedì",
+   "Spese ed entrate ricorrenti o una tantum",
+   "Spese per categoria nel ciclo in corso",
+   "Obiettivo di risparmio per ogni ciclo: lo togli dal budget giornaliero e allo stipendio vedi com'è andata",
+   "Qualsiasi valuta, e spese ed entrate in un'altra valuta con il loro tasso di cambio",
+   "Simula i risparmi: quanto diventa negli anni ciò che metti da parte a ogni stipendio",
+   "Promemoria il giorno prima e la mattina del giorno di paga",
+   "Widget per la schermata Home e di blocco",
+   "Backup e ripristino su iCloud"
+  ],
+  "pro": [
+   "Recap Risparmi: grafico di tutti i cicli passati e statistiche chiave",
+   "Categorie nel tempo: scopri dove hai speso più della media",
+   "Storico completo: consulta e modifica i cicli passati, aggiungi quelli vecchi",
+   "Spese ed entrate illimitate per ciclo",
+   "Cicli personalizzati (ogni N giorni)",
+   "Il tuo anno di risparmi: confronto con gli obiettivi da inizio anno e un riepilogo da condividere",
+   "Simulatore avanzato: capitale iniziale, scenari, tasse, inflazione e costi, partendo dalla tua media o dal tuo obiettivo",
+   "Nessuna pubblicità"
+  ],
+  "notes": [
+   "Pro è disponibile con abbonamento annuale con 1 settimana di prova gratuita, oppure con acquisto unico a vita."
+  ],
+  "privacy": [
+   "I tuoi dati restano sul dispositivo (e nel tuo iCloud, se scegli di fare il backup). Nessun account, nessun collegamento alla banca."
+  ]
+ },
+ "de": {
+  "free_title": "SO FUNKTIONIERT ES",
+  "free": [
+   "Countdown in Tagen bis zum Zahltag",
+   "Tagesbudget: fest für den ganzen Tag, abzüglich deiner heutigen Ausgaben",
+   "Ausgabe in zwei Tippern direkt vom Startbildschirm erfassen",
+   "Wöchentlich, zweiwöchentlich, halbmonatlich und monatlich – alles kostenlos",
+   "Wochenendregel: fällt der Zahltag aufs Wochenende, wird er auf Freitag oder Montag verschoben",
+   "Wiederkehrende und einmalige Ausgaben und Einnahmen",
+   "Ausgaben nach Kategorie im laufenden Zyklus",
+   "Sparziel für jeden Zyklus: vom Tagesbudget zurückgelegt, am Zahltag siehst du, wie es lief",
+   "Jede Währung, auch Ausgaben und Einnahmen in Fremdwährung mit eigenem Wechselkurs",
+   "Spar-Simulator: was über die Jahre aus dem wird, was du pro Gehalt zurücklegst",
+   "Erinnerungen am Vortag und am Morgen des Zahltags",
+   "Widgets für Home- und Sperrbildschirm",
+   "iCloud-Backup und Wiederherstellung"
+  ],
+  "pro": [
+   "Spar-Rückblick: Diagramm aller früheren Zyklen und Kennzahlen",
+   "Kategorien im Zeitverlauf: sieh, wo du mehr als sonst ausgegeben hast",
+   "Vollständiger Verlauf: frühere Zyklen ansehen, bearbeiten und ergänzen",
+   "Unbegrenzte Ausgaben und Einnahmen pro Zyklus",
+   "Eigene Zyklen (alle N Tage)",
+   "Dein Sparjahr: Vergleich mit deinen Zielen seit Jahresbeginn und ein Jahresrückblick zum Teilen",
+   "Erweiterter Simulator: Startkapital, Szenarien, Steuern, Inflation und Kosten, ausgehend von deinem Schnitt oder Sparziel",
+   "Keine Werbung"
+  ],
+  "notes": [
+   "Pro gibt es als Jahresabo mit 1 Woche kostenlosem Test oder als einmaligen Kauf auf Lebenszeit."
+  ],
+  "privacy": [
+   "Deine Daten bleiben auf deinem Gerät (und in deiner iCloud, wenn du ein Backup erstellst). Kein Konto, keine Bankverbindung."
+  ]
+ },
+ "fr": {
+  "free_title": "COMMENT ÇA MARCHE",
+  "free": [
+   "Compte à rebours en jours jusqu'à la paie",
+   "Budget du jour : fixe pour toute la journée, moins ce que vous avez déjà dépensé",
+   "Ajoutez une dépense en deux touches, depuis l'écran d'accueil",
+   "Cycles hebdomadaires, bimensuels (toutes les 2 semaines), semi-mensuels et mensuels : tous gratuits",
+   "Règle du week-end : si la paie tombe un samedi ou un dimanche, elle passe au vendredi ou au lundi",
+   "Dépenses et revenus récurrents ou ponctuels",
+   "Dépenses par catégorie pour le cycle en cours",
+   "Objectif d'épargne à chaque cycle : mis de côté dans le budget du jour, et le jour de paie vous voyez le résultat",
+   "N'importe quelle devise, et des dépenses ou revenus en devise étrangère avec leur propre taux de change",
+   "Simulateur d'épargne : ce que devient au fil des ans ce que vous mettez de côté à chaque paie",
+   "Rappels la veille et le matin du jour de paie",
+   "Widgets pour l'écran d'accueil et l'écran verrouillé",
+   "Sauvegarde et restauration iCloud"
+  ],
+  "pro": [
+   "Récap d'épargne : graphique de tous les cycles passés et statistiques clés",
+   "Catégories dans le temps : repérez où vous avez dépensé plus que la moyenne",
+   "Historique complet : consultez, modifiez et ajoutez d'anciens cycles",
+   "Dépenses et revenus illimités par cycle",
+   "Cycles personnalisés (tous les N jours)",
+   "Votre année d'épargne : comparaison avec vos objectifs depuis janvier et un bilan annuel à partager",
+   "Simulateur avancé : capital de départ, scénarios, impôts, inflation et frais, à partir de votre moyenne ou de votre objectif",
+   "Aucune publicité"
+  ],
+  "notes": [
+   "Pro est disponible en abonnement annuel avec 1 semaine d'essai gratuit, ou en achat unique à vie."
+  ],
+  "privacy": [
+   "Vos données restent sur votre appareil (et dans votre iCloud si vous choisissez de sauvegarder). Pas de compte, pas de connexion bancaire."
+  ]
+ },
+ "es": {
+  "free_title": "CÓMO FUNCIONA",
+  "free": [
+   "Cuenta atrás en días hasta el día de pago",
+   "Presupuesto de hoy: fijo para todo el día, menos lo que ya has gastado",
+   "Añade un gasto en dos toques, desde la pantalla de inicio",
+   "Ciclos semanales, quincenales, dos veces al mes y mensuales: todos gratis",
+   "Regla de fin de semana: si el cobro cae en sábado o domingo, pasa al viernes o al lunes",
+   "Gastos e ingresos recurrentes o puntuales",
+   "Gastos por categoría en el ciclo actual",
+   "Objetivo de ahorro en cada ciclo: se aparta del presupuesto diario y el día de cobro ves cómo te fue",
+   "Cualquier moneda, y gastos e ingresos en otra moneda con su propio tipo de cambio",
+   "Simulador de ahorro: en qué se convierte con los años lo que apartas en cada cobro",
+   "Recordatorios el día antes y la mañana del día de pago",
+   "Widgets para la pantalla de inicio y la pantalla bloqueada",
+   "Copia de seguridad y restauración en iCloud"
+  ],
+  "pro": [
+   "Resumen de ahorros: gráfico de todos los ciclos anteriores y estadísticas clave",
+   "Categorías en el tiempo: descubre dónde gastaste más que la media",
+   "Historial completo: consulta, edita y añade ciclos anteriores",
+   "Gastos e ingresos ilimitados por ciclo",
+   "Ciclos personalizados (cada N días)",
+   "Tu año de ahorro: comparación con tus objetivos desde enero y un resumen del año para compartir",
+   "Simulador avanzado: capital inicial, escenarios, impuestos, inflación y costes, a partir de tu media o de tu objetivo",
+   "Sin anuncios"
+  ],
+  "notes": [
+   "Pro está disponible con suscripción anual con 1 semana de prueba gratis, o con compra única de por vida."
+  ],
+  "privacy": [
+   "Tus datos se quedan en tu dispositivo (y en tu iCloud si decides hacer copia de seguridad). Sin cuenta y sin conexión al banco."
+  ]
+ },
+ "pt-BR": {
+  "free_title": "COMO FUNCIONA",
+  "free": [
+   "Contagem regressiva em dias até o dia do pagamento",
+   "Orçamento de hoje: fixo para o dia inteiro, menos o que você já gastou",
+   "Adicione um gasto em dois toques, direto da tela inicial",
+   "Ciclos semanais, quinzenais, duas vezes por mês e mensais: todos grátis",
+   "Regra do fim de semana: se o pagamento cair no sábado ou domingo, passa para sexta ou segunda",
+   "Gastos e receitas recorrentes ou avulsos",
+   "Gastos por categoria no ciclo atual",
+   "Meta de economia em cada ciclo: ela sai do orçamento diário e no dia do pagamento você vê como foi",
+   "Qualquer moeda, e gastos e receitas em outra moeda com a própria taxa de câmbio",
+   "Simulador de economia: quanto rende ao longo dos anos o que você separa a cada salário",
+   "Lembretes na véspera e na manhã do dia do pagamento",
+   "Widgets para a tela inicial e a tela bloqueada",
+   "Backup e restauração no iCloud"
+  ],
+  "pro": [
+   "Resumo de economia: gráfico de todos os ciclos anteriores e estatísticas principais",
+   "Categorias ao longo do tempo: descubra onde gastou mais que a média",
+   "Histórico completo: veja, edite e adicione ciclos antigos",
+   "Gastos e receitas ilimitados por ciclo",
+   "Ciclos personalizados (a cada N dias)",
+   "Seu ano de economia: comparação com suas metas desde janeiro e um resumo do ano para compartilhar",
+   "Simulador avançado: capital inicial, cenários, impostos, inflação e custos, a partir da sua média ou da sua meta",
+   "Sem anúncios"
+  ],
+  "notes": [
+   "O Pro está disponível como assinatura anual com 1 semana de teste grátis, ou como compra única vitalícia."
+  ],
+  "privacy": [
+   "Seus dados ficam no seu aparelho (e no seu iCloud, se você fizer backup). Sem conta e sem conexão com o banco."
+  ]
+ },
+ "pt-PT": {
+  "free_title": "COMO FUNCIONA",
+  "free": [
+   "Contagem decrescente em dias até ao dia de pagamento",
+   "Orçamento de hoje: fixo para o dia inteiro, menos o que já gastaste",
+   "Adiciona uma despesa em dois toques, a partir do ecrã principal",
+   "Ciclos semanais, quinzenais, duas vezes por mês e mensais: todos grátis",
+   "Regra do fim de semana: se o pagamento calhar a um sábado ou domingo, passa para sexta ou segunda",
+   "Despesas e rendimentos recorrentes ou pontuais",
+   "Despesas por categoria no ciclo atual",
+   "Objetivo de poupança em cada ciclo: sai do orçamento diário e no dia do ordenado vês como correu",
+   "Qualquer moeda, e despesas e receitas noutra moeda com a própria taxa de câmbio",
+   "Simulador de poupança: quanto rende ao longo dos anos o que pões de lado a cada ordenado",
+   "Lembretes na véspera e na manhã do dia de pagamento",
+   "Widgets para o ecrã principal e o ecrã bloqueado",
+   "Cópia de segurança e restauro no iCloud"
+  ],
+  "pro": [
+   "Resumo de poupança: gráfico de todos os ciclos anteriores e estatísticas-chave",
+   "Categorias ao longo do tempo: descobre onde gastaste mais do que a média",
+   "Histórico completo: consulta, edita e adiciona ciclos antigos",
+   "Despesas e rendimentos ilimitados por ciclo",
+   "Ciclos personalizados (a cada N dias)",
+   "O teu ano de poupança: comparação com os teus objetivos desde janeiro e um resumo do ano para partilhar",
+   "Simulador avançado: capital inicial, cenários, impostos, inflação e custos, a partir da tua média ou do teu objetivo",
+   "Sem anúncios"
+  ],
+  "notes": [
+   "O Pro está disponível em subscrição anual com 1 semana de teste grátis, ou em compra única vitalícia."
+  ],
+  "privacy": [
+   "Os teus dados ficam no teu dispositivo (e no teu iCloud, se fizeres cópia de segurança). Sem conta e sem ligação ao banco."
+  ]
+ },
+ "slides": {
+  "en": 9,
+  "it": 9,
+  "de": 9,
+  "fr": 9,
+  "es": 9,
+  "pt-BR": 9,
+  "pt-PT": 9
+ }
+}

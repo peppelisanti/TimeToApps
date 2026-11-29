@@ -128,3 +128,38 @@ html[data-app] .foot { border-color: var(--border); color: var(--text-secondary)
 .why h2 { margin: 0; font-size: 28px; font-weight: 600; }
 .why .feats { padding: 28px 0 8px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
 @media (max-width: 760px) { .why .feats { grid-template-columns: 1fr; gap: 24px; } }
+
+/* App page sections (below the hero): steps, slide gallery, free / Pro, privacy at a glance. */
+.appsec { margin: 0 0 56px; }
+.appsec > h2, .plan h2, .privacybox h2 { margin: 0 0 20px; font-size: 28px; font-weight: 600; letter-spacing: -.4px; }
+.steps { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.steps li { background: var(--s-card); border: 1px solid var(--s-line); border-radius: 20px; padding: 24px; }
+.stepnum { display: inline-flex; align-items: center; justify-content: center; width: 36px; height: 36px; border-radius: 999px; background: var(--bg); color: var(--accent); font-weight: 600; margin-bottom: 14px; }
+.steps h3 { margin: 0 0 6px; font-size: 18px; font-weight: 600; }
+.steps p { margin: 0; font-size: 15px; line-height: 1.6; color: var(--s-ink2); }
+.gallery { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 4px 18px; margin: 0 -4px; scrollbar-width: thin; }
+.gallery img { flex: 0 0 auto; width: 240px; height: auto; border-radius: 20px; scroll-snap-align: start; box-shadow: 0 0 0 1px var(--s-line), 0 10px 28px rgba(0,0,0,.12); }
+.gallery:focus-visible { outline: 3px solid var(--action); outline-offset: 4px; border-radius: 12px; }
+.plans { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; align-items: start; }
+.plan { background: var(--s-card); border: 1px solid var(--s-line); border-radius: 24px; padding: 28px; }
+.plan.pro { background: var(--bg); color: var(--fg); border-color: transparent; }
+.ticks { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+.ticks li { display: flex; gap: 10px; align-items: flex-start; font-size: 15px; line-height: 1.5; }
+.tick { flex: 0 0 20px; width: 20px; height: 20px; margin-top: 1px; color: var(--action); }
+.plan.pro .tick { color: var(--accent); }
+.plannote { margin-top: 20px; padding-top: 16px; border-top: 1px solid rgba(255,255,255,.18); }
+.plannote p { margin: 0 0 8px; font-size: 14px; line-height: 1.55; color: var(--fg2); }
+.privacybox { background: var(--s-card); border: 1px solid var(--s-line); border-radius: 24px; padding: 28px 32px; }
+.privacybox p { margin: 0 0 10px; font-size: 15px; line-height: 1.6; color: var(--s-ink2); max-width: 760px; }
+.privacybox a { color: var(--s-ink); font-weight: 600; }
+@media (max-width: 860px) {
+  .steps, .plans { grid-template-columns: 1fr; }
+  .gallery img { width: 200px; }
+  .appsec > h2, .plan h2, .privacybox h2 { font-size: 24px; }
+  .plan, .privacybox { padding: 22px; }
+}
+/* Dark: the brand action colour is too dark on the dark cards; use the light ink and the brand accent instead. */
+@media (prefers-color-scheme: dark) {
+  .apppage .btn.outline { color: var(--s-ink); }
+  .apppage .tick { color: var(--accent); }
+}

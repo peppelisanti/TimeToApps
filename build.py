@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Time to Apps – static site generator. Usage: python3 build.py  → writes docs/ (GitHub Pages)."""
-import hashlib, html, os, re, shutil
+import hashlib, html, json, os, re, shutil
 from pathlib import Path
 from strings import *
 
@@ -17,7 +17,7 @@ CF_BEACON = """<script type="module" src="https://static.cloudflareinsights.com/
 # Store links: fill in when the apps are live. None → "coming soon" badge.
 APPS = {
  "payday": dict(name="Time to Payday", ios=None, android=None, bg="#0F3A2E", fg="#fff", fg2="#C9DDD2", accent="#A6E08A", on_accent="#0F3A2E", action="#136B4A", letter="P"),
- "sub": dict(name="Time to Sub", ios=None, android=None, bg="#081B24", fg="#fff", fg2="#C3D6DD", accent="#F2986E", on_accent="#0D2E3F", action="#17668A", letter="S"),
+ "sub": dict(name="Time to Sub", ios="https://apps.apple.com/us/app/time-to-sub-tracker/id6828753467", android=None, bg="#081B24", fg="#fff", fg2="#C3D6DD", accent="#F2986E", on_accent="#0D2E3F", action="#17668A", letter="S"),
  "restructure": dict(name="Time to Renovate", slug="renovate", aliases=["restructure"], ios="https://apps.apple.com/us/app/time-to-renovate/id6830120549", android=None, bg="#151027", fg="#fff", fg2="#CFC8E8", accent="#F5C451", on_accent="#241C42", action="#4B3BA6", letter="R"),
  "event": dict(name="Time to Event", ios=None, android=None, bg="#1B2A4A", fg="#fff", fg2="#C5CEE6", accent="#F26B5B", on_accent="#1B2A4A", action="#C8412F", letter="E"),
  # My Pizza Assistant: only its legal pages (reachable by URL), no card in the home page nor app page.
@@ -130,25 +130,57 @@ def home(lang):
 </main>'''
     return page(lang, "", 1, "Time to Apps", body)
 
+def store_info(k):
+    """Store copy and slide counts imported by scripts/sync_store.py (content/apps/<key>.json); None if missing."""
+    path = ROOT / "content" / "apps" / f"{k}.json"
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else None
+
+CHECK = '<svg class="tick" viewBox="0 0 20 20" aria-hidden="true"><path d="M5 10.5l3.2 3.2L15 7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+
 def app_page(lang, k):
     u, a, r = UI[lang], APPS[k], "../../"
     tag, desc, feats = APPCOPY[k][lang]
     hl = APPHIGHLIGHT.get(k, {}).get(lang)
     highlight = f'<p class="highlight">{E(hl)}</p>' if hl else ""
-    f = "".join(f"<div><h3>{E(t)}</h3><p>{E(d)}</p></div>" for t, d in feats)
-    body = f'''<main>
+    info = store_info(k)
+    store = info.get(lang) if info else None
+    count = info["slides"].get(lang, 0) if info else 0
+    theme = f'--bg:{a["bg"]};--fg:{a["fg"]};--fg2:{a["fg2"]};--accent:{a["accent"]};--on-accent:{a["on_accent"]};--action:{a["action"]};--on-action:#fff;--link:{a["action"]}'
+    hero_shots = "".join(f'<img src="{r}assets/img/{lang}/{k}-s{n:02d}.jpg" alt="" width="240" height="522">' for n in (1, 2))
+    sections = []
+    steps = APPSTEPS.get(k, {}).get(lang)
+    if steps:
+        items = "".join(f'<li><span class="stepnum">{n}</span><h3>{E(t)}</h3><p>{E(d)}</p></li>' for n, (t, d) in enumerate(steps, 1))
+        sections.append(f'<section class="appsec"><h2>{E(u["steps_h"])}</h2><ol class="steps">{items}</ol></section>')
+    if count > 2:
+        imgs = "".join(f'<img src="{r}assets/img/{lang}/{k}-s{n:02d}.jpg" alt="" width="240" height="522" loading="lazy">' for n in range(1, count + 1))
+        sections.append(f'<section class="appsec"><h2>{E(u["shots_h"])}</h2><div class="gallery" tabindex="0">{imgs}</div></section>')
+    if store:
+        free = "".join(f"<li>{CHECK}<span>{E(x)}</span></li>" for x in store["free"])
+        pro = "".join(f"<li>{CHECK}<span>{E(x)}</span></li>" for x in store["pro"])
+        notes = "".join(f"<p>{E(n)}</p>" for n in store["notes"])
+        sections.append(f'''<section class="appsec"><div class="plans">
+<div class="plan"><h2>{E(u["free_h"])}</h2><ul class="ticks">{free}</ul></div>
+<div class="plan pro"><h2>{E(u["pro_h"])}</h2><ul class="ticks">{pro}</ul><div class="plannote">{notes}</div></div>
+</div></section>''')
+        privacy = "".join(f"<p>{E(x)}</p>" for x in store["privacy"])
+        sections.append(f'''<section class="appsec privacybox"><h2>{E(u["privacy_h"])}</h2>{privacy}<p><a href="privacy/">{E(u["privacy_more"])} →</a></p></section>''')
+    else:
+        f = "".join(f"<div><h3>{E(t)}</h3><p>{E(d)}</p></div>" for t, d in feats)
+        sections.append(f'<section class="feats cards">{f}</section>')
+    body = f'''<main class="apppage" style="{theme}">
 <p class="back"><a href="../">{E(u["back_all"])}</a></p>
-<section class="apphero" style="--bg:{a["bg"]};--fg:{a["fg"]};--fg2:{a["fg2"]};--accent:{a["accent"]}">
+<section class="apphero">
   <div class="apphero-text">
     <img src="{r}assets/img/{k}-icon.png" alt="" width="88" height="88">
     <h1>{a["name"]}</h1><p class="lead">{E(tag)}. {E(desc)}</p>{highlight}
     <div class="cta">{store_buttons(lang, k)}</div>
   </div>
-  <div class="shots"><img src="{r}assets/img/{lang}/{k}-s01.jpg" alt="" loading="lazy"><img src="{r}assets/img/{lang}/{k}-s03.jpg" alt="" loading="lazy"></div>
+  <div class="shots">{hero_shots}</div>
 </section>
-<section class="feats cards">{f}</section>
+{"".join(sections)}
 <section class="legalbox row"><div><h2>{E(u["legal_h"])}</h2><p>{E(u["legal_p"])}</p></div>
-<div class="cta"><a class="btn action" style="--action:{a["action"]}" href="privacy/">{E(u["privacy"])}</a><a class="btn outline" style="--action:{a["action"]}" href="terms/">{E(u["terms"])}</a></div></section>
+<div class="cta"><a class="btn action" href="privacy/">{E(u["privacy"])}</a><a class="btn outline" href="terms/">{E(u["terms"])}</a></div></section>
 </main>'''
     return page(lang, f"{S(k)}/", 2, f'{a["name"]} – {tag}', body, desc=desc)
 
