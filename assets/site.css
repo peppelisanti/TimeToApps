@@ -166,6 +166,12 @@ html[data-app] .foot { border-color: var(--border); color: var(--text-secondary)
 /* «Coming soon» / «Android coming soon»: a label, not a button. */
 .apphero .btn.soon { border-color: transparent; padding-left: 4px; padding-right: 4px; opacity: .8; }
 
+/* App page opening on wide screens: whole slides (not cut by the card edge) and the icon outlined on its own colour. */
+.apppage .apphero-text img { box-shadow: 0 0 0 1.5px rgba(255,255,255,.22); }
+.apppage .shots { align-items: center; }
+.apppage .shots img { width: 44%; max-width: 250px; margin-bottom: 0; }
+.apppage .shots img + img { margin-top: 64px; }
+
 /* Phones: a compact opening (the slides follow right after it, in the gallery), then the steps. */
 @media (max-width: 600px) {
   .apppage { display: flex; flex-direction: column; }
