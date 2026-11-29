@@ -18,7 +18,7 @@ Leggi README.md per la struttura. Rigenera sempre con `python3 build.py` dopo og
 - 6 nov 2026: `app-ads.txt` (sorgente nella radice del repo, copiato da `build.py` in `docs/`): una riga Google per l'editore AdMob `pub-5104020576867316`, valida per tutte le app. Nelle schede App Store il "Sito web dello sviluppatore" / URL di marketing deve essere sul dominio `timetoapps.app`.
 
 ## Decisioni
-- Gli URL legali già inviati agli store (peppelisanti.github.io/<App>-legal) restano online e invariati.
+- Le pagine legali vivono solo qui: tutte le schede store e le app puntano a timetoapps.app. I vecchi repo `TimeToPayday-legal`, `TimeToSub-legal` e `TimeToRestructure-legal` (GitHub Pages) sono stati eliminati il 29 nov 2026.
 - I link store/app verso il nuovo sito si cambiano solo con la nuova build di ogni app.
 - Email di supporto per ora support.timetoapps@gmail.com (eventuale alias sul dominio con Cloudflare Email Routing, poi).
 
