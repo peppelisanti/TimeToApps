@@ -59,9 +59,15 @@ def lang_switcher(lang, tail, depth):
         items += '<a href="%s%s/%s" hreflang="%s" lang="%s"%s>%s</a>' % (rel(depth), l, tail, l, l, cur, LANG_NAMES[l])
     return '<details class="langs"><summary aria-label="%s">%s</summary><div>%s</div></details>' % (E(UI[lang]["lang_label"]), LANG_NAMES[lang], items)
 
-def page(lang, tail, depth, title, body, theme=None, desc=None, image="assets/img/logo-180.png", app_id=None, ld=None):
+# Every page made with page() goes in sitemap.xml (its address, in the order written), unless `indexed=False`.
+SITEMAP = {}
+
+def page(lang, tail, depth, title, body, theme=None, desc=None, image="assets/img/logo-180.png", app_id=None, ld=None,
+         indexed=True):
     """`image`: path under the site root for link previews; `app_id`: App Store id for the Smart App Banner on iOS;
-    `ld`: schema.org data for search engines."""
+    `ld`: schema.org data for search engines; `indexed=False`: left out of sitemap.xml (pages reachable only by URL).
+    Pages written again under an old folder name (`aliases`) share the current `tail`, so they appear once."""
+    if indexed: SITEMAP[tail] = True
     u = UI[lang]
     description = desc or u["desc_meta"]
     social = ""
@@ -262,18 +268,14 @@ def legal_page(lang, k, doc):
 %s
 </article>
 </main>""" % ("../" if a.get("listed", True) else "../../", a["name"], tabs, E(title), a["name"], E(u["last_updated"]), fmt_date(date_en, lang), note, text)
-    return page(lang, "%s/%s/" % (S(k), doc), 3, "%s — %s" % (title, a["name"]), body, theme=k, app_id=itunes_id(k))
+    return page(lang, "%s/%s/" % (S(k), doc), 3, "%s — %s" % (title, a["name"]), body, theme=k, app_id=itunes_id(k),
+                indexed=a.get("listed", True))
 
 def sitemap():
-    """Every page at its current address, with its other languages (hreflang). Old folder names (`aliases`) and the
-    apps reachable only by URL (`listed=False`) are left out."""
-    tails = [""]
-    for k, a in APPS.items():
-        if not a.get("listed", True): continue
-        tails.append(f"{S(k)}/")
-        tails += [f"{S(k)}/{doc}/" for doc in a.get("docs", ("privacy", "terms"))]
+    """Every page written with page() (SITEMAP), at its current address and with its other languages (hreflang).
+    New kinds of page need nothing else: page() records them. Pages reachable only by URL pass `indexed=False`."""
     urls = ""
-    for tail in tails:
+    for tail in SITEMAP:
         alts = "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{DOMAIN}/{l}/{tail}"/>' for l in LANGS)
         alts += f'<xhtml:link rel="alternate" hreflang="x-default" href="{DOMAIN}/en/{tail}"/>'
         urls += "".join(f"<url><loc>{DOMAIN}/{l}/{tail}</loc>{alts}</url>\n" for l in LANGS)
