@@ -27,6 +27,20 @@ APPS = {
 }
 E = html.escape
 
+# Search and sharing: Open Graph locale per language, schema.org category per app (Google's MobileApplication types).
+OG_LOCALE = {"en": "en_US", "it": "it_IT", "de": "de_DE", "fr": "fr_FR", "es": "es_ES", "pt-BR": "pt_BR", "pt-PT": "pt_PT"}
+CATEGORY = {"payday": "FinanceApplication", "sub": "FinanceApplication", "restructure": "LifestyleApplication",
+            "event": "LifestyleApplication"}
+
+def itunes_id(k):
+    """App Store id from the app's link ("…/id6828753467" → "6828753467"), None if not on the App Store yet."""
+    m = re.search(r"/id(\d+)", APPS[k]["ios"] or "")
+    return m.group(1) if m else None
+
+def json_ld(data):
+    # "</" can't close the script element: escape the slash.
+    return '<script type="application/ld+json">%s</script>' % json.dumps(data, ensure_ascii=False).replace("</", "<\\/")
+
 def S(k):
     """URL folder of an app: its key unless it was renamed (`slug`). Assets, themes and content/legal keep the key."""
     return APPS[k].get("slug", k)
@@ -45,8 +59,19 @@ def lang_switcher(lang, tail, depth):
         items += '<a href="%s%s/%s" hreflang="%s" lang="%s"%s>%s</a>' % (rel(depth), l, tail, l, l, cur, LANG_NAMES[l])
     return '<details class="langs"><summary aria-label="%s">%s</summary><div>%s</div></details>' % (E(UI[lang]["lang_label"]), LANG_NAMES[lang], items)
 
-def page(lang, tail, depth, title, body, theme=None, desc=None):
+def page(lang, tail, depth, title, body, theme=None, desc=None, image="assets/img/logo-180.png", app_id=None, ld=None):
+    """`image`: path under the site root for link previews; `app_id`: App Store id for the Smart App Banner on iOS;
+    `ld`: schema.org data for search engines."""
     u = UI[lang]
+    description = desc or u["desc_meta"]
+    social = ""
+    if DOMAIN:
+        social = (f'<meta property="og:type" content="website"><meta property="og:site_name" content="Time to Apps">'
+                  f'<meta property="og:title" content="{E(title)}"><meta property="og:description" content="{E(description)}">'
+                  f'<meta property="og:url" content="{DOMAIN}/{lang}/{tail}"><meta property="og:locale" content="{OG_LOCALE[lang]}">'
+                  f'<meta property="og:image" content="{DOMAIN}/{image}"><meta name="twitter:card" content="summary">')
+    if app_id: social += f'<meta name="apple-itunes-app" content="app-id={app_id}">'
+    if ld: social += json_ld(ld)
     alts = "".join(f'<link rel="alternate" hreflang="{l}" href="{DOMAIN}/{l}/{tail}">' for l in LANGS) if DOMAIN else ""
     if DOMAIN: alts += f'<link rel="alternate" hreflang="x-default" href="{DOMAIN}/en/{tail}"><link rel="canonical" href="{DOMAIN}/{lang}/{tail}">'
     r = rel(depth)
@@ -58,8 +83,9 @@ def page(lang, tail, depth, title, body, theme=None, desc=None):
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
 <title>{E(title)}</title>
-<meta name="description" content="{E(desc or u["desc_meta"])}">
+<meta name="description" content="{E(description)}">
 {alts}
+{social}
 <link rel="icon" href="{r}assets/img/logo.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="{r}assets/img/logo-180.png">
 <link rel="stylesheet" href="{r}assets/legal.css?v={V('legal.css')}">
@@ -128,7 +154,9 @@ def home(lang):
 <section class="feats"><div><h3>{E(u["f1t"])}</h3><p>{E(u["f1d"])}</p></div><div><h3>{E(u["f2t"])}</h3><p>{E(u["f2d"])}</p></div><div><h3>{E(u["f3t"])}</h3><p>{E(u["f3d"])}</p></div></section>
 <section id="legal" class="legalbox"><h2>{E(u["legal_h"])}</h2><p>{E(u["legal_p"])}</p><div class="grid3 legalgrid">{legal}</div></section>
 </main>'''
-    return page(lang, "", 1, "Time to Apps", body)
+    ld = {"@context": "https://schema.org", "@type": "Organization", "name": "Time to Apps", "url": f"{DOMAIN}/{lang}/",
+          "logo": f"{DOMAIN}/assets/img/logo-180.png", "email": EMAIL, "sameAs": [INSTAGRAM]}
+    return page(lang, "", 1, "Time to Apps", body, ld=ld)
 
 def store_info(k):
     """Store copy and slide counts imported by scripts/sync_store.py (content/apps/<key>.json); None if missing."""
@@ -152,6 +180,17 @@ def app_page(lang, k):
     if steps:
         items = "".join(f'<li><span class="stepnum">{n}</span><h3>{E(t)}</h3><p>{E(d)}</p></li>' for n, (t, d) in enumerate(steps, 1))
         sections.append(f'<section class="appsec"><h2>{E(u["steps_h"])}</h2><ol class="steps">{items}</ol></section>')
+    feature = APPFEATURE.get(k, {}).get(lang)
+    if feature:
+        # One feature in depth, right after the steps: text and points on one side, a raw capture in a phone frame.
+        title, text, points = feature
+        ticks = "".join(f"<li>{CHECK}<span>{E(x)}</span></li>" for x in points)
+        # The store buttons only once the app is on a store («coming soon» would look like a button here).
+        cta = f'<div class="cta">{store_buttons(lang, k)}</div>' if a["ios"] or a["android"] else ""
+        shot = (f'<div class="device"><img src="{r}assets/img/{lang}/{k}-feature.jpg" alt="" width="250" height="543" loading="lazy"></div>'
+                if (ROOT / "assets/img" / lang / f"{k}-feature.jpg").exists() else "")
+        sections.append(f'''<section class="appsec featuresec" id="feature"><div class="featuretext"><h2>{E(title)}</h2><p>{E(text)}</p>
+<ul class="ticks">{ticks}</ul>{cta}</div>{shot}</section>''')
     if count > 2:
         imgs = "".join(f'<img src="{r}assets/img/{lang}/{k}-s{n:02d}.jpg" alt="" width="240" height="522" loading="lazy">' for n in range(1, count + 1))
         sections.append(f'<section class="appsec gallerysec"><h2>{E(u["shots_h"])}</h2><div class="gallery" tabindex="0">{imgs}</div></section>')
@@ -182,7 +221,16 @@ def app_page(lang, k):
 <section class="legalbox row"><div><h2>{E(u["legal_h"])}</h2><p>{E(u["legal_p"])}</p></div>
 <div class="cta"><a class="btn action" href="privacy/">{E(u["privacy"])}</a><a class="btn outline" href="terms/">{E(u["terms"])}</a></div></section>
 </main>'''
-    return page(lang, f"{S(k)}/", 2, f'{a["name"]} – {tag}', body, desc=desc)
+    ld = {"@context": "https://schema.org", "@type": "MobileApplication", "name": a["name"], "description": desc,
+          "url": f"{DOMAIN}/{lang}/{S(k)}/", "image": f"{DOMAIN}/assets/img/{k}-icon.png", "inLanguage": lang,
+          "applicationCategory": CATEGORY.get(k, "LifestyleApplication"),
+          "operatingSystem": ", ".join(os_ for os_, link in (("iOS", a["ios"]), ("Android", a["android"])) if link) or "iOS",
+          "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"},
+          "publisher": {"@type": "Organization", "name": "Time to Apps", "url": f"{DOMAIN}/{lang}/"}}
+    links = [l for l in (a["ios"], a["android"]) if l]
+    if links: ld["installUrl"] = links[0]; ld["sameAs"] = links
+    return page(lang, f"{S(k)}/", 2, f'{a["name"]} – {tag}', body, desc=desc, image=f"assets/img/{k}-icon.png",
+                app_id=itunes_id(k), ld=ld)
 
 def legal_page(lang, k, doc):
     u, a = UI[lang], APPS[k]
@@ -214,7 +262,24 @@ def legal_page(lang, k, doc):
 %s
 </article>
 </main>""" % ("../" if a.get("listed", True) else "../../", a["name"], tabs, E(title), a["name"], E(u["last_updated"]), fmt_date(date_en, lang), note, text)
-    return page(lang, "%s/%s/" % (S(k), doc), 3, "%s — %s" % (title, a["name"]), body, theme=k)
+    return page(lang, "%s/%s/" % (S(k), doc), 3, "%s — %s" % (title, a["name"]), body, theme=k, app_id=itunes_id(k))
+
+def sitemap():
+    """Every page at its current address, with its other languages (hreflang). Old folder names (`aliases`) and the
+    apps reachable only by URL (`listed=False`) are left out."""
+    tails = [""]
+    for k, a in APPS.items():
+        if not a.get("listed", True): continue
+        tails.append(f"{S(k)}/")
+        tails += [f"{S(k)}/{doc}/" for doc in a.get("docs", ("privacy", "terms"))]
+    urls = ""
+    for tail in tails:
+        alts = "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{DOMAIN}/{l}/{tail}"/>' for l in LANGS)
+        alts += f'<xhtml:link rel="alternate" hreflang="x-default" href="{DOMAIN}/en/{tail}"/>'
+        urls += "".join(f"<url><loc>{DOMAIN}/{l}/{tail}</loc>{alts}</url>\n" for l in LANGS)
+    return ('<?xml version="1.0" encoding="UTF-8"?>\n'
+            '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
+            + urls + "</urlset>\n")
 
 def write(path, content):
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -246,6 +311,8 @@ if(f){{location.replace(f+"/");return;}}}}location.replace("en/");}})();</script
     # app-ads.txt: AdMob lo cerca nella radice del sito dello sviluppatore indicato nelle schede App Store.
     write(OUT / "app-ads.txt", (ROOT / "app-ads.txt").read_text(encoding="utf-8"))
     write(OUT / ".nojekyll", "")
+    write(OUT / "sitemap.xml", sitemap())
+    write(OUT / "robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {DOMAIN}/sitemap.xml\n")
     write(OUT / "CNAME", os.environ.get("CNAME", "timetoapps.app"))
     print(f"Generated {n} pages in {OUT}")
 

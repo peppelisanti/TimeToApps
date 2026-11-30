@@ -228,6 +228,15 @@ APPCOPY = {
 
 # One extra line under the description on an app's own page (not on the home card). Optional per app.
 APPHIGHLIGHT = {
+ "payday": {
+  "en": "New: the savings simulator shows what setting money aside every paycheck could grow into over the years.",
+  "it": "Novità: il simulatore dei risparmi ti mostra quanto può diventare negli anni quello che metti da parte a ogni stipendio.",
+  "de": "Neu: Der Spar-Simulator zeigt dir, was über die Jahre aus dem werden kann, was du pro Gehalt zurücklegst.",
+  "fr": "Nouveau : le simulateur d'épargne vous montre ce que peut devenir au fil des ans ce que vous mettez de côté à chaque paie.",
+  "es": "Novedad: el simulador de ahorro te muestra en qué puede convertirse con los años lo que apartas en cada nómina.",
+  "pt-BR": "Novidade: o simulador de economia mostra quanto pode virar, ao longo dos anos, o que você separa a cada pagamento.",
+  "pt-PT": "Novidade: o simulador de poupança mostra-lhe quanto pode render ao longo dos anos o que põe de lado em cada ordenado.",
+ },
  "sub": {
   "en": "The feature that makes the difference: after every renewal you say how much you used it, and the Usage recap (Pro) shows how much you spend on things you don't use.",
   "it": "La funzione che fa la differenza: dopo ogni rinnovo indichi quanto hai usato l'abbonamento, e il Recap utilizzo (Pro) ti mostra quanto spendi per ciò che non usi.",
@@ -389,5 +398,54 @@ APPSTEPS = {
   "es": [("Crea tu evento", "Boda, graduación, viaje o fiesta: la fecha y el presupuesto son opcionales."), ("Organiza gastos y personas", "Presupuestos, pagos, proveedores e invitados en un solo lugar."), ("Llega al gran día", "La cuenta atrás y el presupuesto siempre bajo control, con un aviso para cada vencimiento.")],
   "pt-BR": [("Crie seu evento", "Casamento, formatura, viagem ou festa: data e orçamento são opcionais."), ("Organize gastos e pessoas", "Orçamentos, pagamentos, fornecedores e convidados em um só lugar."), ("Chegue ao grande dia", "A contagem regressiva e o orçamento sempre sob controle, com um lembrete para cada vencimento.")],
   "pt-PT": [("Cria o teu evento", "Casamento, formatura, viagem ou festa: a data e o orçamento são opcionais."), ("Organiza despesas e pessoas", "Orçamentos, pagamentos, fornecedores e convidados num só sítio."), ("Chega ao grande dia", "A contagem decrescente e o orçamento sempre sob controlo, com um lembrete para cada prazo.")],
+ },
+}
+
+# A section about one feature, after "In three steps" on the app page: title, text, points (the last one is Pro).
+# Optional per app; the image is assets/img/<lang>/<key>-feature.jpg (a raw capture, from scripts/sync_store.py).
+APPFEATURE = {
+ "payday": {
+  "en": ("What could your savings grow into?",
+         "The savings simulator turns what you set aside every paycheck into a projection over the years, with a chart that shows what you put in and what it grew.",
+         ["Choose the amount, the years and the yearly return",
+          "See year by year how much you set aside and how much it grew",
+          "Find out what waiting a year before starting costs you",
+          "With Pro: a starting amount, cautious, medium and optimistic scenarios, fund costs, fees and inflation"]),
+  "it": ("Quanto possono diventare i tuoi risparmi?",
+         "Il simulatore dei risparmi trasforma quello che metti da parte a ogni stipendio in una proiezione negli anni, con un grafico che mostra quanto hai versato e quanto è cresciuto.",
+         ["Scegli l'importo, gli anni e il rendimento annuo",
+          "Guarda anno per anno quanto hai messo da parte e quanto è cresciuto",
+          "Scopri quanto ti costa aspettare un anno prima di iniziare",
+          "Con Pro: capitale iniziale, scenari prudente, medio e ottimista, costi del fondo, commissioni e inflazione"]),
+  "de": ("Was kann aus deinen Ersparnissen werden?",
+         "Der Spar-Simulator macht aus dem, was du pro Gehalt zurücklegst, eine Prognose über die Jahre, mit einem Diagramm, das zeigt, was du eingezahlt hast und wie viel dazukam.",
+         ["Wähle Betrag, Jahre und jährliche Rendite",
+          "Sieh Jahr für Jahr, wie viel du zurückgelegt hast und wie viel dazukam",
+          "Finde heraus, was es dich kostet, ein Jahr später anzufangen",
+          "Mit Pro: Startkapital, vorsichtige, mittlere und optimistische Szenarien, Fondskosten, Gebühren und Inflation"]),
+  "fr": ("Que peut devenir votre épargne ?",
+         "Le simulateur d'épargne transforme ce que vous mettez de côté à chaque paie en projection sur plusieurs années, avec un graphique qui montre ce que vous avez versé et ce que cela a rapporté.",
+         ["Choisissez le montant, les années et le rendement annuel",
+          "Voyez année après année ce que vous avez mis de côté et ce que cela a rapporté",
+          "Découvrez ce que vous coûte d'attendre un an avant de commencer",
+          "Avec Pro : capital de départ, scénarios prudent, moyen et optimiste, frais du fonds, commissions et inflation"]),
+  "es": ("¿En qué pueden convertirse tus ahorros?",
+         "El simulador de ahorro convierte lo que apartas en cada nómina en una proyección a varios años, con un gráfico que muestra cuánto has aportado y cuánto ha crecido.",
+         ["Elige el importe, los años y la rentabilidad anual",
+          "Mira año a año cuánto has apartado y cuánto ha crecido",
+          "Descubre cuánto te cuesta esperar un año antes de empezar",
+          "Con Pro: capital inicial, escenarios prudente, medio y optimista, costes del fondo, comisiones e inflación"]),
+  "pt-BR": ("Quanto pode virar a sua economia?",
+            "O simulador de economia transforma o que você separa a cada pagamento em uma projeção ao longo dos anos, com um gráfico que mostra quanto você aplicou e quanto rendeu.",
+            ["Escolha o valor, os anos e o rendimento anual",
+             "Veja ano a ano quanto você separou e quanto rendeu",
+             "Descubra quanto custa esperar um ano para começar",
+             "Com o Pro: capital inicial, cenários conservador, médio e otimista, custos do fundo, taxas e inflação"]),
+  "pt-PT": ("Quanto pode render a sua poupança?",
+            "O simulador de poupança transforma o que põe de lado em cada ordenado numa projeção ao longo dos anos, com um gráfico que mostra quanto investiu e quanto rendeu.",
+            ["Escolha o valor, os anos e o rendimento anual",
+             "Veja ano a ano quanto pôs de lado e quanto rendeu",
+             "Descubra quanto lhe custa esperar um ano para começar",
+             "Com o Pro: capital inicial, cenários prudente, médio e otimista, custos do fundo, comissões e inflação"]),
  },
 }

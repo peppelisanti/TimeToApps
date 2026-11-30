@@ -5,7 +5,8 @@ Reads, from the sibling iOS repos (../iOS/<repo>/docs/app-store):
 - <lang>.md, section "## Descrizione": the free feature list (first CAPS heading), the PRO list, the notes about limits
   and price, and the privacy sentence (with its footnote, if any). The subscription legalese and the links are left out.
 - final/iphone-1206x2622/<lang>/NN.png: every store slide, saved as assets/img/<lang>/<key>-sNN.jpg (720 px, JPEG).
-- screenshots/iphone-6.9/<lang>/NN.png: two raw captures per app (SCREENS), saved as <key>-h1.jpg / -h2.jpg (750 px).
+- screenshots/iphone-6.9/<lang>/NN.png: two raw captures per app (SCREENS), saved as <key>-h1.jpg / -h2.jpg (750 px),
+  and one for the feature section (FEATURE), saved as <key>-feature.jpg.
 Writes content/apps/<key>.json. Usage: python3 scripts/sync_store.py   (then python3 build.py)
 """
 import json
@@ -23,6 +24,8 @@ SLIDE_WIDTH = 720  # sharp at 240 CSS px on 3x screens
 # and the home card (the first). From docs/app-store/screenshots/iphone-6.9/<lang>/NN.png.
 SCREENS = {"payday": ("01", "03"), "sub": ("01", "02"), "restructure": ("01", "05"), "event": ("01", "03")}
 SCREEN_WIDTH = 750
+# One raw capture for the feature section after the steps (APPFEATURE in strings.py), saved as <key>-feature.jpg.
+FEATURE = {"payday": "08"}
 
 
 def description(md: str) -> list[str]:
@@ -80,6 +83,9 @@ def slides(key: str, repo: str) -> dict:
         for n, capture in enumerate(SCREENS[key], 1):
             subprocess.run(["sips", "-s", "format", "jpeg", "-s", "formatOptions", "70", "--resampleWidth", str(SCREEN_WIDTH),
                             str(raw / f"{capture}.png"), "--out", str(out / f"{key}-h{n}.jpg")], check=True, capture_output=True)
+        if key in FEATURE:
+            subprocess.run(["sips", "-s", "format", "jpeg", "-s", "formatOptions", "70", "--resampleWidth", str(SCREEN_WIDTH),
+                            str(raw / f"{FEATURE[key]}.png"), "--out", str(out / f"{key}-feature.jpg")], check=True, capture_output=True)
     return counts
 
 

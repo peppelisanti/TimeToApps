@@ -23,7 +23,7 @@
    "Unlimited expenses and income per cycle",
    "Custom pay cycles (every N days)",
    "Your savings year: progress against your goals since January and a year recap to share",
-   "Advanced simulator: starting amount, scenarios, tax, inflation and fees, starting from your average or your goal",
+   "Advanced simulator: starting amount, scenarios, fund costs, fees per contribution and inflation, starting from your average or your goal",
    "No ads"
   ],
   "notes": [
@@ -57,7 +57,7 @@
    "Spese ed entrate illimitate per ciclo",
    "Cicli personalizzati (ogni N giorni)",
    "Il tuo anno di risparmi: confronto con gli obiettivi da inizio anno e un riepilogo da condividere",
-   "Simulatore avanzato: capitale iniziale, scenari, tasse, inflazione e costi, partendo dalla tua media o dal tuo obiettivo",
+   "Simulatore avanzato: capitale iniziale, scenari, costi del fondo, commissioni e inflazione, partendo dalla tua media o dal tuo obiettivo",
    "Nessuna pubblicità"
   ],
   "notes": [
@@ -91,7 +91,7 @@
    "Unbegrenzte Ausgaben und Einnahmen pro Zyklus",
    "Eigene Zyklen (alle N Tage)",
    "Dein Sparjahr: Vergleich mit deinen Zielen seit Jahresbeginn und ein Jahresrückblick zum Teilen",
-   "Erweiterter Simulator: Startkapital, Szenarien, Steuern, Inflation und Kosten, ausgehend von deinem Schnitt oder Sparziel",
+   "Erweiterter Simulator: Startkapital, Szenarien, Fondskosten, Gebühren und Inflation, ausgehend von deinem Schnitt oder Sparziel",
    "Keine Werbung"
   ],
   "notes": [
@@ -125,7 +125,7 @@
    "Dépenses et revenus illimités par cycle",
    "Cycles personnalisés (tous les N jours)",
    "Votre année d'épargne : comparaison avec vos objectifs depuis janvier et un bilan annuel à partager",
-   "Simulateur avancé : capital de départ, scénarios, impôts, inflation et frais, à partir de votre moyenne ou de votre objectif",
+   "Simulateur avancé : capital de départ, scénarios, frais du fonds, commissions et inflation, à partir de votre moyenne ou de votre objectif",
    "Aucune publicité"
   ],
   "notes": [
@@ -159,7 +159,7 @@
    "Gastos e ingresos ilimitados por ciclo",
    "Ciclos personalizados (cada N días)",
    "Tu año de ahorro: comparación con tus objetivos desde enero y un resumen del año para compartir",
-   "Simulador avanzado: capital inicial, escenarios, impuestos, inflación y costes, a partir de tu media o de tu objetivo",
+   "Simulador avanzado: capital inicial, escenarios, costes del fondo, comisiones e inflación, a partir de tu media o de tu objetivo",
    "Sin anuncios"
   ],
   "notes": [
@@ -193,7 +193,7 @@
    "Gastos e receitas ilimitados por ciclo",
    "Ciclos personalizados (a cada N dias)",
    "Seu ano de economia: comparação com suas metas desde janeiro e um resumo do ano para compartilhar",
-   "Simulador avançado: capital inicial, cenários, impostos, inflação e custos, a partir da sua média ou da sua meta",
+   "Simulador avançado: capital inicial, cenários, custos do fundo, comissões e inflação, a partir da sua média ou da sua meta",
    "Sem anúncios"
   ],
   "notes": [
@@ -227,7 +227,7 @@
    "Despesas e rendimentos ilimitados por ciclo",
    "Ciclos personalizados (a cada N dias)",
    "O teu ano de poupança: comparação com os teus objetivos desde janeiro e um resumo do ano para partilhar",
-   "Simulador avançado: capital inicial, cenários, impostos, inflação e custos, a partir da tua média ou do teu objetivo",
+   "Simulador avançado: capital inicial, cenários, custos do fundo, comissões e inflação, a partir da tua média ou do teu objetivo",
    "Sem anúncios"
   ],
   "notes": [

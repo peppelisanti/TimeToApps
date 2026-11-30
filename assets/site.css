@@ -198,3 +198,22 @@ html[data-app] .foot { border-color: var(--border); color: var(--text-secondary)
   .steps .stepnum { grid-row: span 2; width: 32px; height: 32px; margin: 0; font-size: 15px; }
   .steps h3 { font-size: 17px; margin-top: 4px; }
 }
+
+/* One feature in depth after the steps (APPFEATURE): text and points, then a raw capture in a phone frame. */
+.featuresec { display: grid; grid-template-columns: minmax(0, 1fr) 260px; gap: 40px; align-items: center; background: var(--s-card); border: 1px solid var(--s-line); border-radius: 28px; padding: 40px; }
+.featuresec h2 { margin: 0 0 12px; font-size: 28px; font-weight: 600; letter-spacing: -.4px; }
+.featuresec p { margin: 0 0 18px; font-size: 16px; line-height: 1.6; color: var(--s-ink2); }
+.featuresec .ticks { margin: 0 0 24px; }
+.featuresec .ticks li:last-child { color: var(--action); font-weight: 600; }
+.featuresec .btn.solid { background: var(--action); color: var(--on-action); border-color: var(--action); }
+.featuresec .btn.ghost { border-color: var(--action); color: var(--action); }
+@media (max-width: 760px) {
+  .featuresec { grid-template-columns: 1fr; padding: 24px; gap: 28px; }
+  .featuresec .device { max-width: 240px; margin: 0 auto; }
+  .featuresec h2 { font-size: 24px; }
+}
+@media (prefers-color-scheme: dark) {
+  .featuresec .ticks li:last-child { color: var(--accent); }
+  .featuresec .btn.solid { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
+  .featuresec .btn.ghost { border-color: var(--accent); color: var(--s-ink); }
+}
