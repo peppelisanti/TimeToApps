@@ -205,7 +205,8 @@ html[data-app] .foot { border-color: var(--border); color: var(--text-secondary)
 .featuresec h2 { margin: 0 0 12px; font-size: 28px; font-weight: 600; letter-spacing: -.4px; }
 .featuresec p { margin: 0 0 18px; font-size: 16px; line-height: 1.6; color: var(--s-ink2); }
 .featuresec .ticks { margin: 0 0 24px; }
-.featuresec .ticks li:last-child { color: var(--action); font-weight: 600; }
+.featuresec .ticks li:last-child { color: var(--s-ink); font-weight: 600; }
+.featuresec .btn.ghost.soon { border-color: transparent; padding-left: 4px; padding-right: 4px; color: var(--s-ink2); }
 .featuresec .btn.solid { background: var(--action); color: var(--on-action); border-color: var(--action); }
 .featuresec .btn.ghost { border-color: var(--action); color: var(--action); }
 @media (max-width: 760px) {
@@ -214,7 +215,7 @@ html[data-app] .foot { border-color: var(--border); color: var(--text-secondary)
   .featuresec h2 { font-size: 24px; }
 }
 @media (prefers-color-scheme: dark) {
-  .featuresec .ticks li:last-child { color: var(--accent); }
+  .featuresec .ticks li:last-child { color: var(--s-ink); }
   .featuresec .btn.solid { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
   .featuresec .btn.ghost { border-color: var(--accent); color: var(--s-ink); }
 }

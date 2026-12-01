@@ -22,10 +22,10 @@ REPOS = {"payday": "TimeToPayday", "sub": "TimeToSub", "restructure": "TimeToRes
 SLIDE_WIDTH = 720  # sharp at 240 CSS px on 3x screens
 # Raw app captures (no store title or background) shown in a CSS phone frame: the opening of the app page (both)
 # and the home card (the first). From docs/app-store/screenshots/iphone-6.9/<lang>/NN.png.
-SCREENS = {"payday": ("01", "03"), "sub": ("01", "02"), "restructure": ("01", "05"), "event": ("01", "03")}
+SCREENS = {"payday": ("01", "03"), "sub": ("01", "02"), "restructure": ("01", "05"), "event": ("01", "02")}
 SCREEN_WIDTH = 750
 # One raw capture for the feature section after the steps (APPFEATURE in strings.py), saved as <key>-feature.jpg.
-FEATURE = {"payday": "08"}
+FEATURE = {"payday": "08", "sub": "07", "restructure": "07", "event": "03"}
 
 
 def description(md: str) -> list[str]:
