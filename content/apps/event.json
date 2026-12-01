@@ -9,11 +9,16 @@
    "Guests: invitations, replies, dishes and food notes; import from Contacts",
    "Unplanned extras flagged, so you see what puts your budget at risk",
    "A reminder on the day a payment is due",
+   "Scan a receipt or invoice: amount, date and team member fill in by themselves",
+   "See what each guest costs so far, from your expenses and the guests who confirmed",
+   "Share your countdown as a story or a post: just the days to go and the date",
+   "Siri and Shortcuts: add an expense or ask how many days to go, without opening the app",
    "Home Screen and Lock Screen countdown widget",
    "Syncs between your devices through your iCloud"
   ],
   "pro": [
-   "Seating tables: each family together, free seats at a glance",
+   "Plan together: share an event with your partner or family through iCloud. Everyone adds expenses, guests and documents; your Pro covers the people you invite in that event, and you can invite someone to view only. Needs an iPhone or iPad with iCloud.",
+   "Seating tables: each family together, free seats at a glance, and a PDF to send to the venue",
    "Documents: every contract, invoice and receipt in one place, filterable by type",
    "Analysis: payments by month, a spending timeline against your budget, categories and team, plus a summary for the caterer",
    "CSV export of expenses, guest list and catering summary",
@@ -26,7 +31,7 @@
    "Pro is available as a monthly or yearly subscription, or as a one-time lifetime purchase."
   ],
   "privacy": [
-   "Your data stays on your device and in your iCloud. No account, no bank connection."
+   "Your data stays on your device and in your iCloud, and a shared event is visible only to the people you invite. No account, no bank connection."
   ]
  },
  "it": {
@@ -39,11 +44,16 @@
    "Ospiti: inviti, risposte, piatti e note alimentari; importa dai Contatti",
    "Gli extra non previsti segnalati, così vedi cosa mette a rischio il budget",
    "Un promemoria il giorno della scadenza di un pagamento",
+   "Scansiona uno scontrino o una fattura: importo, data e membro del team si compilano da soli",
+   "Quanto costa finora ogni ospite, dalle tue spese e dagli ospiti che hanno confermato",
+   "Condividi il countdown in una storia o in un post: solo i giorni che mancano e la data",
+   "Siri e Comandi Rapidi: aggiungi una spesa o chiedi quanti giorni mancano, senza aprire l'app",
    "Widget countdown per la schermata Home e la schermata di blocco",
    "Si sincronizza tra i tuoi dispositivi tramite iCloud"
   ],
   "pro": [
-   "Tavoli: ogni famiglia insieme, posti liberi a colpo d'occhio",
+   "Organizzate insieme: condividi un evento con il partner o la famiglia tramite iCloud. Ognuno aggiunge spese, ospiti e documenti; il tuo Pro vale anche per le persone che inviti in quell'evento, e puoi invitare qualcuno in sola lettura. Serve un iPhone o iPad con iCloud.",
+   "Tavoli: ogni famiglia insieme, posti liberi a colpo d'occhio, e un PDF da mandare alla location",
    "Documenti: ogni contratto, fattura e scontrino in un posto solo, filtrabili per tipo",
    "Analisi: pagamenti per mese, timeline della spesa contro il budget, categorie e team, più il riepilogo per il catering",
    "Esportazione CSV di spese, lista ospiti e riepilogo catering",
@@ -56,7 +66,7 @@
    "Il Pro è disponibile come abbonamento mensile o annuale, oppure come acquisto unico a vita."
   ],
   "privacy": [
-   "I tuoi dati restano sul tuo dispositivo e nel tuo iCloud. Nessun account, nessun collegamento con la banca."
+   "I tuoi dati restano sul tuo dispositivo e nel tuo iCloud, e un evento condiviso lo vedono solo le persone che inviti. Nessun account, nessun collegamento con la banca."
   ]
  },
  "de": {
@@ -69,11 +79,16 @@
    "Gäste: Einladungen, Antworten, Gerichte und Hinweise zum Essen; Import aus Kontakten",
    "Ungeplante Extras markiert, damit du siehst, was dein Budget gefährdet",
    "Eine Erinnerung am Tag, an dem eine Zahlung fällig ist",
+   "Scanne einen Beleg oder eine Rechnung: Betrag, Datum und Teammitglied werden automatisch ausgefüllt",
+   "Was dich jeder Gast bisher kostet, aus deinen Ausgaben und den Gästen, die zugesagt haben",
+   "Teile deinen Countdown als Story oder Post: nur die verbleibenden Tage und das Datum",
+   "Siri und Kurzbefehle: Füge eine Ausgabe hinzu oder frag, wie viele Tage es noch sind, ohne die App zu öffnen",
    "Countdown-Widget für Home- und Sperrbildschirm",
    "Synchronisiert zwischen deinen Geräten über iCloud"
   ],
   "pro": [
-   "Tische: jede Familie zusammen, freie Plätze auf einen Blick",
+   "Gemeinsam planen: Teile ein Event über iCloud mit deinem Partner oder deiner Familie. Alle tragen Ausgaben, Gäste und Dokumente ein; dein Pro gilt auch für die Personen, die du in dieses Event einlädst, und du kannst jemanden nur zum Ansehen einladen. Braucht ein iPhone oder iPad mit iCloud.",
+   "Tische: jede Familie zusammen, freie Plätze auf einen Blick, dazu ein PDF für die Location",
    "Dokumente: jeder Vertrag, jede Rechnung und jeder Beleg an einem Ort, nach Typ filterbar",
    "Auswertung: Zahlungen pro Monat, Ausgabenverlauf gegen das Budget, Kategorien und Team, dazu eine Übersicht fürs Catering",
    "CSV-Export von Ausgaben, Gästeliste und Catering-Übersicht",
@@ -86,7 +101,7 @@
    "Pro gibt es als Monats- oder Jahresabonnement oder als einmaligen Kauf auf Lebenszeit."
   ],
   "privacy": [
-   "Deine Daten bleiben auf deinem Gerät und in deiner iCloud. Kein Account, keine Bankverbindung."
+   "Deine Daten bleiben auf deinem Gerät und in deiner iCloud, und ein geteiltes Event sehen nur die Personen, die du einlädst. Kein Account, keine Bankverbindung."
   ]
  },
  "fr": {
@@ -99,11 +114,16 @@
    "Invités : invitations, réponses, plats et notes alimentaires ; import depuis les Contacts",
    "Les extras non prévus signalés, pour voir ce qui menace votre budget",
    "Un rappel le jour de l'échéance d'un paiement",
+   "Scannez un ticket ou une facture : montant, date et membre de l'équipe se remplissent tout seuls",
+   "Ce que coûte chaque invité jusqu'ici, d'après vos dépenses et les invités qui ont confirmé",
+   "Partagez votre compte à rebours en story ou en post : seulement les jours restants et la date",
+   "Siri et Raccourcis : ajoutez une dépense ou demandez combien de jours il reste, sans ouvrir l'app",
    "Widget compte à rebours pour l'écran d'accueil et l'écran verrouillé",
    "Synchronisation entre vos appareils via iCloud"
   ],
   "pro": [
-   "Tables : chaque famille ensemble, places libres d'un coup d'œil",
+   "Organisez à plusieurs : partagez un événement avec votre partenaire ou votre famille via iCloud. Chacun ajoute dépenses, invités et documents ; votre Pro couvre les personnes que vous invitez dans cet événement, et vous pouvez inviter quelqu'un en lecture seule. Nécessite un iPhone ou un iPad avec iCloud.",
+   "Tables : chaque famille ensemble, places libres d'un coup d'œil, et un PDF à envoyer au lieu de réception",
    "Documents : chaque contrat, facture et reçu au même endroit, filtrables par type",
    "Analyse : paiements par mois, courbe des dépenses face au budget, catégories et équipe, plus un récapitulatif pour le traiteur",
    "Export CSV des dépenses, de la liste d'invités et du récapitulatif traiteur",
@@ -116,7 +136,7 @@
    "Pro est disponible en abonnement mensuel ou annuel, ou en achat unique à vie."
   ],
   "privacy": [
-   "Vos données restent sur votre appareil et dans votre iCloud. Pas de compte, pas de connexion bancaire."
+   "Vos données restent sur votre appareil et dans votre iCloud, et un événement partagé n'est visible que par les personnes que vous invitez. Pas de compte, pas de connexion bancaire."
   ]
  },
  "es": {
@@ -129,11 +149,16 @@
    "Invitados: invitaciones, respuestas, platos y notas de comida; importa desde Contactos",
    "Los extras no previstos marcados, para ver qué pone en riesgo tu presupuesto",
    "Un recordatorio el día en que vence un pago",
+   "Escanea un tique o una factura: el importe, la fecha y el miembro del equipo se rellenan solos",
+   "Cuánto te cuesta cada invitado hasta ahora, según tus gastos y los invitados que han confirmado",
+   "Comparte tu cuenta atrás en una historia o un post: solo los días que faltan y la fecha",
+   "Siri y Atajos: añade un gasto o pregunta cuántos días faltan, sin abrir la app",
    "Widget de cuenta atrás para la pantalla de inicio y la de bloqueo",
    "Se sincroniza entre tus dispositivos mediante iCloud"
   ],
   "pro": [
-   "Mesas: cada familia junta, sitios libres de un vistazo",
+   "Organizad juntos: comparte un evento con tu pareja o tu familia a través de iCloud. Cada uno añade gastos, invitados y documentos; tu Pro cubre a las personas que invitas a ese evento, y puedes invitar a alguien solo para ver. Hace falta un iPhone o iPad con iCloud.",
+   "Mesas: cada familia junta, sitios libres de un vistazo, y un PDF para enviar al lugar del evento",
    "Documentos: cada contrato, factura y recibo en un solo lugar, filtrables por tipo",
    "Análisis: pagos por mes, línea de gasto frente al presupuesto, categorías y equipo, más un resumen para el catering",
    "Exportación CSV de gastos, lista de invitados y resumen de catering",
@@ -146,7 +171,7 @@
    "Pro está disponible como suscripción mensual o anual, o como compra única de por vida."
   ],
   "privacy": [
-   "Tus datos se quedan en tu dispositivo y en tu iCloud. Sin cuenta, sin conexión con el banco."
+   "Tus datos se quedan en tu dispositivo y en tu iCloud, y un evento compartido solo lo ven las personas que invitas. Sin cuenta, sin conexión con el banco."
   ]
  },
  "pt-BR": {
@@ -159,11 +184,16 @@
    "Convidados: convites, respostas, pratos e observações de comida; importe dos Contatos",
    "Extras não previstos sinalizados, para ver o que ameaça o orçamento",
    "Um lembrete no dia do vencimento de um pagamento",
+   "Escaneie um recibo ou nota fiscal: valor, data e membro da equipe são preenchidos sozinhos",
+   "Quanto cada convidado custa até agora, pelas suas despesas e pelos convidados que confirmaram",
+   "Compartilhe sua contagem regressiva em um story ou post: só os dias que faltam e a data",
+   "Siri e Atalhos: adicione uma despesa ou pergunte quantos dias faltam, sem abrir o app",
    "Widget de contagem regressiva para a Tela de Início e a Tela Bloqueada",
    "Sincroniza entre seus dispositivos pelo iCloud"
   ],
   "pro": [
-   "Mesas: cada família junta, lugares livres de relance",
+   "Organizem juntos: compartilhe um evento com seu parceiro ou sua família pelo iCloud. Todos adicionam despesas, convidados e documentos; seu Pro vale para as pessoas que você convida naquele evento, e você pode convidar alguém só para leitura. Requer um iPhone ou iPad com iCloud.",
+   "Mesas: cada família junta, lugares livres de relance, e um PDF para enviar ao local da festa",
    "Documentos: cada contrato, nota e recibo em um só lugar, filtráveis por tipo",
    "Análise: pagamentos por mês, linha de gastos contra o orçamento, categorias e equipe, mais um resumo para o buffet",
    "Exportação CSV de despesas, lista de convidados e resumo do buffet",
@@ -176,7 +206,7 @@
    "O Pro está disponível como assinatura mensal ou anual, ou como compra única vitalícia."
   ],
   "privacy": [
-   "Seus dados ficam no seu dispositivo e no seu iCloud. Sem conta, sem conexão com o banco."
+   "Seus dados ficam no seu dispositivo e no seu iCloud, e um evento compartilhado só é visto pelas pessoas que você convida. Sem conta, sem conexão com o banco."
   ]
  },
  "pt-PT": {
@@ -189,11 +219,16 @@
    "Convidados: convites, respostas, pratos e notas alimentares; importe dos Contactos",
    "Extras não previstos assinalados, para ver o que ameaça o orçamento",
    "Um lembrete no dia do vencimento de um pagamento",
+   "Digitalize um recibo ou uma fatura: o valor, a data e o membro da equipa preenchem-se sozinhos",
+   "Quanto custa cada convidado até agora, pelas suas despesas e pelos convidados que confirmaram",
+   "Partilhe a sua contagem decrescente numa story ou num post: só os dias que faltam e a data",
+   "Siri e Atalhos: adicione uma despesa ou pergunte quantos dias faltam, sem abrir a app",
    "Widget de contagem decrescente para o ecrã principal e o ecrã bloqueado",
    "Sincroniza entre os seus dispositivos através do iCloud"
   ],
   "pro": [
-   "Mesas: cada família junta, lugares livres de relance",
+   "Organizem juntos: partilhe um evento com o seu parceiro ou a sua família através do iCloud. Todos adicionam despesas, convidados e documentos; o seu Pro abrange as pessoas que convida para esse evento, e pode convidar alguém só para leitura. Requer um iPhone ou iPad com iCloud.",
+   "Mesas: cada família junta, lugares livres de relance, e um PDF para enviar ao local da festa",
    "Documentos: cada contrato, fatura e recibo num só sítio, filtráveis por tipo",
    "Análise: pagamentos por mês, linha de gastos contra o orçamento, categorias e equipa, mais um resumo para o catering",
    "Exportação CSV de despesas, lista de convidados e resumo do catering",
@@ -206,7 +241,7 @@
    "O Pro está disponível como subscrição mensal ou anual, ou como compra única vitalícia."
   ],
   "privacy": [
-   "Os seus dados ficam no seu dispositivo e no seu iCloud. Sem conta, sem ligação ao banco."
+   "Os seus dados ficam no seu dispositivo e no seu iCloud, e um evento partilhado só é visto pelas pessoas que convida. Sem conta, sem ligação ao banco."
   ]
  },
  "slides": {
