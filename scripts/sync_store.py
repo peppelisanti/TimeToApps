@@ -7,7 +7,8 @@ Reads, from the sibling iOS repos (../iOS/<repo>/docs/app-store):
 - final/iphone-1206x2622/<lang>/NN.png: every store slide, saved as assets/img/<lang>/<key>-sNN.jpg (720 px, JPEG).
 - screenshots/iphone-6.9/<lang>/NN.png: two raw captures per app (SCREENS), saved as <key>-h1.jpg / -h2.jpg (750 px),
   and one for the feature section (FEATURE), saved as <key>-feature.jpg.
-Writes content/apps/<key>.json. Usage: python3 scripts/sync_store.py   (then python3 build.py)
+Writes content/apps/<key>.json. Usage: python3 scripts/sync_store.py [key ...]   (then python3 build.py);
+with keys (e.g. event) only those apps are imported.
 """
 import json
 import re
@@ -91,7 +92,12 @@ def slides(key: str, repo: str) -> dict:
 
 def main():
     (ROOT / "content/apps").mkdir(parents=True, exist_ok=True)
-    for key, repo in REPOS.items():
+    keys = sys.argv[1:] or list(REPOS)
+    unknown = [k for k in keys if k not in REPOS]
+    if unknown:
+        sys.exit(f"unknown app: {', '.join(unknown)} (one of {', '.join(REPOS)})")
+    for key in keys:
+        repo = REPOS[key]
         data = {}
         for lang in LANGS:
             md = (IOS / repo / "docs/app-store" / f"{lang}.md").read_text(encoding="utf-8")

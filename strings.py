@@ -21,7 +21,7 @@ UI = {
  "en": dict(
   steps_h="In three steps", shots_h="Inside the app", free_h="Included for free", pro_h="With Pro", privacy_h="Privacy at a glance", privacy_more="Read the full policy",
   nav_apps="Apps", nav_legal="Legal", nav_contact="Contact", back_all="← All apps",
-  eyebrow="Time to Renovate and Time to Sub are now on the App Store. The others are coming soon.",
+  eyebrow="Time to Renovate, Time to Sub and Time to Event are now on the App Store. Time to Payday is coming soon.",
   h1="Small apps for everyday money.",
   lead="Four simple apps, no account and no clutter: how long until payday, what your subscriptions cost, how your home renovation is going, how your big event is shaping up.",
   cta_apps="Discover the apps", cta_contact="Get in touch",
@@ -43,7 +43,7 @@ UI = {
  "it": dict(
   steps_h="In tre passi", shots_h="Dentro l'app", free_h="Incluso gratis", pro_h="Con Pro", privacy_h="Privacy in breve", privacy_more="Leggi l'informativa completa",
   nav_apps="App", nav_legal="Legale", nav_contact="Contatti", back_all="← Tutte le app",
-  eyebrow="Time to Renovate e Time to Sub sono su App Store. Le altre arrivano presto.",
+  eyebrow="Time to Renovate, Time to Sub e Time to Event sono su App Store. Time to Payday arriva presto.",
   h1="Piccole app per i conti di ogni giorno.",
   lead="Quattro app semplici, senza account e senza fronzoli: quanto manca allo stipendio, quanto costano gli abbonamenti, come procede la ristrutturazione di casa, come va l'organizzazione del tuo grande evento.",
   cta_apps="Scopri le app", cta_contact="Scrivimi",
@@ -65,7 +65,7 @@ UI = {
  "de": dict(
   steps_h="In drei Schritten", shots_h="Ein Blick in die App", free_h="Kostenlos enthalten", pro_h="Mit Pro", privacy_h="Datenschutz in Kürze", privacy_more="Vollständige Datenschutzerklärung",
   nav_apps="Apps", nav_legal="Rechtliches", nav_contact="Kontakt", back_all="← Alle Apps",
-  eyebrow="Time to Renovate und Time to Sub sind im App Store. Die anderen folgen bald.",
+  eyebrow="Time to Renovate, Time to Sub und Time to Event sind im App Store. Time to Payday folgt bald.",
   h1="Kleine Apps für den Alltag mit Geld.",
   lead="Vier einfache Apps, ohne Konto und ohne Schnickschnack: wie lange bis zum Zahltag, was deine Abos kosten, wie dein Umbau vorankommt, wie die Planung deines großen Tages läuft.",
   cta_apps="Apps entdecken", cta_contact="Kontakt aufnehmen",
@@ -87,7 +87,7 @@ UI = {
  "fr": dict(
   steps_h="En trois étapes", shots_h="Aperçu de l'app", free_h="Inclus gratuitement", pro_h="Avec Pro", privacy_h="Confidentialité en bref", privacy_more="Lire la politique complète",
   nav_apps="Apps", nav_legal="Mentions légales", nav_contact="Contact", back_all="← Toutes les apps",
-  eyebrow="Time to Renovate et Time to Sub sont sur l'App Store. Les autres arrivent bientôt.",
+  eyebrow="Time to Renovate, Time to Sub et Time to Event sont sur l'App Store. Time to Payday arrive bientôt.",
   h1="De petites apps pour les comptes de tous les jours.",
   lead="Quatre apps simples, sans compte et sans superflu : combien de temps avant la paie, ce que coûtent vos abonnements, où en sont vos travaux, comment avance l'organisation de votre grand jour.",
   cta_apps="Découvrir les apps", cta_contact="Me contacter",
@@ -109,7 +109,7 @@ UI = {
  "es": dict(
   steps_h="En tres pasos", shots_h="Así es la app", free_h="Incluido gratis", pro_h="Con Pro", privacy_h="Privacidad en breve", privacy_more="Leer la política completa",
   nav_apps="Apps", nav_legal="Legal", nav_contact="Contacto", back_all="← Todas las apps",
-  eyebrow="Time to Renovate y Time to Sub ya están en la App Store. Las demás llegan pronto.",
+  eyebrow="Time to Renovate, Time to Sub y Time to Event ya están en la App Store. Time to Payday llega pronto.",
   h1="Pequeñas apps para el dinero de cada día.",
   lead="Cuatro apps sencillas, sin cuenta y sin florituras: cuánto falta para cobrar, cuánto cuestan tus suscripciones, cómo va la reforma de tu casa, cómo va la organización de tu gran día.",
   cta_apps="Descubrir las apps", cta_contact="Escríbeme",
@@ -131,7 +131,7 @@ UI = {
  "pt-BR": dict(
   steps_h="Em três passos", shots_h="Por dentro do app", free_h="Incluído grátis", pro_h="Com o Pro", privacy_h="Privacidade em resumo", privacy_more="Leia a política completa",
   nav_apps="Apps", nav_legal="Legal", nav_contact="Contato", back_all="← Todos os apps",
-  eyebrow="O Time to Renovate e o Time to Sub já estão na App Store. Os outros chegam em breve.",
+  eyebrow="O Time to Renovate, o Time to Sub e o Time to Event já estão na App Store. O Time to Payday chega em breve.",
   h1="Pequenos apps para o dinheiro do dia a dia.",
   lead="Quatro apps simples, sem conta e sem complicação: quanto falta para o pagamento, quanto custam suas assinaturas, como anda a reforma da sua casa, como vai a organização do seu grande dia.",
   cta_apps="Conhecer os apps", cta_contact="Fale comigo",
@@ -153,7 +153,7 @@ UI = {
  "pt-PT": dict(
   steps_h="Em três passos", shots_h="Por dentro da app", free_h="Incluído gratuitamente", pro_h="Com o Pro", privacy_h="Privacidade em resumo", privacy_more="Ler a política completa",
   nav_apps="Apps", nav_legal="Legal", nav_contact="Contacto", back_all="← Todas as apps",
-  eyebrow="O Time to Renovate e o Time to Sub já estão na App Store. Os outros chegam brevemente.",
+  eyebrow="O Time to Renovate, o Time to Sub e o Time to Event já estão na App Store. O Time to Payday chega brevemente.",
   h1="Pequenas apps para o dinheiro do dia a dia.",
   lead="Quatro apps simples, sem conta e sem complicações: quanto falta para o ordenado, quanto custam as suas subscrições, como vai a obra em casa, como vai a organização do seu grande dia.",
   cta_apps="Descobrir as apps", cta_contact="Fale comigo",
