@@ -14,11 +14,14 @@ INSTAGRAM = "https://www.instagram.com/timetoapps.app/"
 def V(name): return hashlib.md5((ROOT / "assets" / name).read_bytes()).hexdigest()[:8]
 CF_BEACON = """<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "945b2dc9ff8a4fd398c6f74aa1a7d47d"}'></script>"""
 
+# Languages the apps themselves are in (`langs` in APPS when an app has more). On the site's other languages the app
+# page says the app opens in English (UI app_lang_note).
+APP_LANGS = ["en", "it", "de", "fr", "es", "pt-BR", "pt-PT"]
 # Store links: fill in when the apps are live. None → "coming soon" badge.
 APPS = {
  "payday": dict(name="Time to Payday", ios=None, android=None, bg="#0F3A2E", fg="#fff", fg2="#C9DDD2", accent="#A6E08A", on_accent="#0F3A2E", action="#136B4A", letter="P"),
  "sub": dict(name="Time to Sub", ios="https://apps.apple.com/us/app/time-to-sub-subscriptions/id6828753467", android=None, bg="#081B24", fg="#fff", fg2="#C3D6DD", accent="#F2986E", on_accent="#0D2E3F", action="#17668A", letter="S"),
- "restructure": dict(name="Time to Renovate", slug="renovate", aliases=["restructure"], ios="https://apps.apple.com/us/app/time-to-renovate/id6830120549", android=None, bg="#151027", fg="#fff", fg2="#CFC8E8", accent="#F5C451", on_accent="#241C42", action="#4B3BA6", letter="R"),
+ "restructure": dict(name="Time to Renovate", slug="renovate", langs=APP_LANGS + ["nl", "sv", "da", "no"], aliases=["restructure"], ios="https://apps.apple.com/us/app/time-to-renovate/id6830120549", android=None, bg="#151027", fg="#fff", fg2="#CFC8E8", accent="#F5C451", on_accent="#241C42", action="#4B3BA6", letter="R"),
  "event": dict(name="Time to Event", ios="https://apps.apple.com/us/app/time-to-event-budget-guests/id6831532406", android="https://play.google.com/store/apps/details?id=com.giuseppelisanti.timetoevent", bg="#1B2A4A", fg="#fff", fg2="#C5CEE6", accent="#F26B5B", on_accent="#1B2A4A", action="#C8412F", letter="E"),
  # My Pizza Assistant: only its legal pages (reachable by URL), no card in the home page nor app page.
  # RankNRate: only its privacy page (reachable by URL), no card in the home page nor app page, no terms yet.
@@ -28,7 +31,8 @@ APPS = {
 E = html.escape
 
 # Search and sharing: Open Graph locale per language, schema.org category per app (Google's MobileApplication types).
-OG_LOCALE = {"en": "en_US", "it": "it_IT", "de": "de_DE", "fr": "fr_FR", "es": "es_ES", "pt-BR": "pt_BR", "pt-PT": "pt_PT"}
+OG_LOCALE = {"en": "en_US", "it": "it_IT", "de": "de_DE", "fr": "fr_FR", "es": "es_ES", "pt-BR": "pt_BR", "pt-PT": "pt_PT",
+             "nl": "nl_NL", "sv": "sv_SE", "da": "da_DK", "no": "nb_NO"}
 CATEGORY = {"payday": "FinanceApplication", "sub": "FinanceApplication", "restructure": "LifestyleApplication",
             "event": "LifestyleApplication"}
 
@@ -46,6 +50,19 @@ def S(k):
     return APPS[k].get("slug", k)
 
 def rel(depth): return "../" * depth if depth else "./"
+
+def img_lang(lang, name):
+    """Folder of assets/img holding `name` for `lang`: the language's own, else English (new site languages have no
+    store slides or captures until the app's listing makes them)."""
+    return lang if (ROOT / "assets/img" / lang / name).exists() else "en"
+
+def accessibility_file(k, lang):
+    """content/accessibility/<key>.<lang>.html: the text of an app's accessibility page."""
+    return ROOT / "content" / "accessibility" / f"{k}.{lang}.html"
+
+def has_accessibility(k):
+    """Only apps with an English accessibility text get the page (and the links to it)."""
+    return accessibility_file(k, "en").exists()
 
 def fmt_date(en, lang):
     m = re.match(r"(\d+) (\w+) (\d{4})", en)
@@ -146,12 +163,14 @@ def home(lang):
   <div class="apphead"><img src="{r}assets/img/{k}-icon.png" alt="" width="64" height="64"><div><a class="appname cardlink" href="{S(k)}/">{a["name"]}</a><div class="apptag">{E(tag)}</div></div></div>
   <p>{E(desc)}</p>
   <div class="cardcta">{store}</div>
-  <div class="device shot"><img src="{r}assets/img/{lang}/{k}-h1.jpg" alt="" loading="lazy"></div>
+  <div class="device shot"><img src="{r}assets/img/{img_lang(lang, f"{k}-h1.jpg")}/{k}-h1.jpg" alt="" loading="lazy"></div>
 </div>'''
     legal = ""
     for k, a in APPS.items():
         if not a.get("listed", True): continue
-        legal += f'<div><strong>{a["name"]}</strong><a href="{S(k)}/privacy/" style="color:{a["action"]}">{E(u["privacy"])}</a><a href="{S(k)}/terms/" style="color:{a["action"]}">{E(u["terms"])}</a></div>'
+        acc = (f'<a href="{S(k)}/accessibility/" style="color:{a["action"]}">{E(u["accessibility"])}</a>'
+               if has_accessibility(k) else "")
+        legal += f'<div><strong>{a["name"]}</strong><a href="{S(k)}/privacy/" style="color:{a["action"]}">{E(u["privacy"])}</a><a href="{S(k)}/terms/" style="color:{a["action"]}">{E(u["terms"])}</a>{acc}</div>'
     body = f'''<main>
 <section class="hero-home"><p class="eyebrow">{E(u["eyebrow"])}</p><h1>{E(u["h1"])}</h1><p class="lead">{E(u["lead"])}</p>
 <div class="cta"><a class="btn solid dark" href="#apps">{E(u["cta_apps"])}</a><a class="btn ghost dark" href="#contact">{E(u["cta_contact"])}</a></div></section>
@@ -177,11 +196,15 @@ def app_page(lang, k):
     tag, desc, feats = APPCOPY[k][lang]
     hl = APPHIGHLIGHT.get(k, {}).get(lang)
     highlight = f'<p class="highlight">{E(hl)}</p>' if hl else ""
+    if lang not in a.get("langs", APP_LANGS):
+        highlight += f'<p class="langnote">{E(u["app_lang_note"])}</p>'
     info = store_info(k)
     store = info.get(lang) if info else None
     count = info["slides"].get(lang, 0) if info else 0
+    shots_lang = lang if count else "en"
+    if not count and info: count = info["slides"].get("en", 0)
     theme = f'--bg:{a["bg"]};--fg:{a["fg"]};--fg2:{a["fg2"]};--accent:{a["accent"]};--on-accent:{a["on_accent"]};--action:{a["action"]};--on-action:#fff;--link:{a["action"]}'
-    hero_shots = "".join(f'<div class="device"><img src="{r}assets/img/{lang}/{k}-h{n}.jpg" alt="" width="250" height="543"></div>' for n in (1, 2))
+    hero_shots = "".join(f'<div class="device"><img src="{r}assets/img/{img_lang(lang, f"{k}-h{n}.jpg")}/{k}-h{n}.jpg" alt="" width="250" height="543"></div>' for n in (1, 2))
     sections = []
     steps = APPSTEPS.get(k, {}).get(lang)
     if steps:
@@ -194,12 +217,13 @@ def app_page(lang, k):
         ticks = "".join(f"<li>{CHECK}<span>{E(x)}</span></li>" for x in points)
         # The store buttons only once the app is on a store («coming soon» would look like a button here).
         cta = f'<div class="cta">{store_buttons(lang, k)}</div>' if a["ios"] or a["android"] else ""
-        shot = (f'<div class="device"><img src="{r}assets/img/{lang}/{k}-feature.jpg" alt="" width="250" height="543" loading="lazy"></div>'
-                if (ROOT / "assets/img" / lang / f"{k}-feature.jpg").exists() else "")
+        shot_lang = img_lang(lang, f"{k}-feature.jpg")
+        shot = (f'<div class="device"><img src="{r}assets/img/{shot_lang}/{k}-feature.jpg" alt="" width="250" height="543" loading="lazy"></div>'
+                if (ROOT / "assets/img" / shot_lang / f"{k}-feature.jpg").exists() else "")
         sections.append(f'''<section class="appsec featuresec" id="feature"><div class="featuretext"><h2>{E(title)}</h2><p>{E(text)}</p>
 <ul class="ticks">{ticks}</ul>{cta}</div>{shot}</section>''')
     if count > 2:
-        imgs = "".join(f'<img src="{r}assets/img/{lang}/{k}-s{n:02d}.jpg" alt="" width="240" height="522" loading="lazy">' for n in range(1, count + 1))
+        imgs = "".join(f'<img src="{r}assets/img/{shots_lang}/{k}-s{n:02d}.jpg" alt="" width="240" height="522" loading="lazy">' for n in range(1, count + 1))
         sections.append(f'<section class="appsec gallerysec"><h2>{E(u["shots_h"])}</h2><div class="gallery" tabindex="0">{imgs}</div></section>')
     if store:
         free = "".join(f"<li>{CHECK}<span>{E(x)}</span></li>" for x in store["free"])
@@ -215,6 +239,7 @@ def app_page(lang, k):
     else:
         f = "".join(f"<div><h3>{E(t)}</h3><p>{E(d)}</p></div>" for t, d in feats)
         sections.append(f'<section class="feats cards">{f}</section>')
+    acc_btn = f'<a class="btn outline" href="accessibility/">{E(u["accessibility"])}</a>' if has_accessibility(k) else ""
     body = f'''<main class="apppage" style="{theme}">
 <p class="back"><a href="../">{E(u["back_all"])}</a></p>
 <section class="apphero">
@@ -227,7 +252,7 @@ def app_page(lang, k):
 </section>
 {"".join(sections)}
 <section class="legalbox row"><div><h2>{E(u["legal_h"])}</h2><p>{E(u["legal_p"])}</p></div>
-<div class="cta"><a class="btn action" href="privacy/">{E(u["privacy"])}</a><a class="btn outline" href="terms/">{E(u["terms"])}</a></div></section>
+<div class="cta"><a class="btn action" href="privacy/">{E(u["privacy"])}</a><a class="btn outline" href="terms/">{E(u["terms"])}</a>{acc_btn}</div></section>
 </main>'''
     ld = {"@context": "https://schema.org", "@type": "MobileApplication", "name": a["name"], "description": desc,
           "url": f"{DOMAIN}/{lang}/{S(k)}/", "image": f"{DOMAIN}/assets/img/{k}-icon.png", "inLanguage": lang,
@@ -273,6 +298,30 @@ def legal_page(lang, k, doc):
     return page(lang, "%s/%s/" % (S(k), doc), 3, "%s — %s" % (title, a["name"]), body, theme=k, app_id=itunes_id(k),
                 indexed=a.get("listed", True))
 
+def accessibility_page(lang, k):
+    """What an app supports for VoiceOver, larger text, contrast… (the «Accessibility URL» of App Store Connect).
+    Same frame as the legal pages; a language without its text shows the English one with a notice."""
+    u, a = UI[lang], APPS[k]
+    fp = accessibility_file(k, lang)
+    translated = fp.exists()
+    en = accessibility_file(k, "en").read_text(encoding="utf-8")
+    text = fp.read_text(encoding="utf-8") if translated else en
+    date_en = re.match(r"<!-- updated: (.+?) -->", en).group(1)
+    text = re.sub(r"^<!-- updated: .+? -->\n", "", text)
+    note = ""
+    if not translated:
+        note = '<p class="note">%s <a href="../../../en/%s/accessibility/" hreflang="en">%s</a></p>' % (E(u["tr_missing"]), S(k), E(u["view_en"]))
+    body = """<main class="legalpage">
+<p class="back"><a href="../">&larr; %s</a></p>
+<header class="hero"><h1>%s</h1><p>%s &middot; %s: %s</p></header>
+%s
+<article class="card">
+%s
+</article>
+</main>""" % (a["name"], E(u["accessibility"]), a["name"], E(u["last_updated"]), fmt_date(date_en, lang), note, text)
+    return page(lang, f"{S(k)}/accessibility/", 3, "%s — %s" % (u["accessibility"], a["name"]), body, theme=k,
+                desc=u.get("acc_desc"), app_id=itunes_id(k), indexed=a.get("listed", True))
+
 def sitemap():
     """Every page written with page() (SITEMAP), at its current address and with its other languages (hreflang).
     New kinds of page need nothing else: page() records them. Pages reachable only by URL pass `indexed=False`."""
@@ -303,13 +352,15 @@ def main():
                     write(OUT / lang / folder / "index.html", app_page(lang, k)); n += 1
                 for doc in APPS[k].get("docs", ("privacy", "terms")):
                     write(OUT / lang / folder / doc / "index.html", legal_page(lang, k, doc)); n += 1
+                if has_accessibility(k):
+                    write(OUT / lang / folder / "accessibility" / "index.html", accessibility_page(lang, k)); n += 1
     langs_js = str(LANGS).replace("'", '"')
     write(OUT / "index.html", f'''<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Time to Apps</title><meta http-equiv="refresh" content="1;url=en/">
 <script>(function(){{var L={langs_js},p=(navigator.languages||[navigator.language||"en"]);
 for(var i=0;i<p.length;i++){{var c=p[i],f=null;
 for(var j=0;j<L.length;j++){{if(L[j].toLowerCase()===c.toLowerCase())f=L[j];}}
-if(!f){{var b=c.slice(0,2).toLowerCase();if(b==="pt")f=(c.toLowerCase()==="pt-br")?"pt-BR":"pt-PT";else for(var k=0;k<L.length;k++)if(L[k]===b)f=b;}}
+if(!f){{var b=c.slice(0,2).toLowerCase();if(b==="nb"||b==="nn")b="no";if(b==="pt")f=(c.toLowerCase()==="pt-br")?"pt-BR":"pt-PT";else for(var k=0;k<L.length;k++)if(L[k]===b)f=b;}}
 if(f){{location.replace(f+"/");return;}}}}location.replace("en/");}})();</script></head>
 <body><p><a href="en/">Time to Apps</a></p></body></html>''')
     # app-ads.txt: AdMob lo cerca nella radice del sito dello sviluppatore indicato nelle schede App Store.

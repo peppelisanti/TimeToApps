@@ -18,7 +18,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 IOS = ROOT.parent / "iOS"
-LANGS = ["en", "it", "de", "fr", "es", "pt-BR", "pt-PT"]
+LANGS = ["en", "it", "de", "fr", "es", "pt-BR", "pt-PT", "nl", "sv", "da", "no"]
+# The first seven are in every app; the others only where the app has a listing (docs/app-store/<lang>.md) and, for
+# the images, its slides and captures. What is missing falls back to English in build.py.
+BASE_LANGS = LANGS[:7]
 REPOS = {"payday": "TimeToPayday", "sub": "TimeToSub", "restructure": "TimeToRestructure", "event": "TimeToEvent"}
 SLIDE_WIDTH = 720  # sharp at 240 CSS px on 3x screens
 # Raw app captures (no store title or background) shown in a CSS phone frame: the opening of the app page (both)
@@ -71,6 +74,9 @@ def slides(key: str, repo: str) -> dict:
     for lang in LANGS:
         src = IOS / repo / "docs/app-store/final/iphone-1206x2622" / lang
         files = sorted(src.glob("[0-9][0-9].png"))
+        raw = IOS / repo / "docs/app-store/screenshots/iphone-6.9" / lang
+        if lang not in BASE_LANGS and not files:
+            continue
         out = ROOT / "assets/img" / lang
         out.mkdir(parents=True, exist_ok=True)
         for old in out.glob(f"{key}-s[0-9][0-9].jpg"):
@@ -80,7 +86,6 @@ def slides(key: str, repo: str) -> dict:
             subprocess.run(["sips", "-s", "format", "jpeg", "-s", "formatOptions", "68", "--resampleWidth", str(SLIDE_WIDTH),
                             str(png), "--out", str(dst)], check=True, capture_output=True)
         counts[lang] = len(files)
-        raw = IOS / repo / "docs/app-store/screenshots/iphone-6.9" / lang
         for n, capture in enumerate(SCREENS[key], 1):
             subprocess.run(["sips", "-s", "format", "jpeg", "-s", "formatOptions", "70", "--resampleWidth", str(SCREEN_WIDTH),
                             str(raw / f"{capture}.png"), "--out", str(out / f"{key}-h{n}.jpg")], check=True, capture_output=True)
@@ -100,7 +105,10 @@ def main():
         repo = REPOS[key]
         data = {}
         for lang in LANGS:
-            md = (IOS / repo / "docs/app-store" / f"{lang}.md").read_text(encoding="utf-8")
+            path = IOS / repo / "docs/app-store" / f"{lang}.md"
+            if lang not in BASE_LANGS and not path.exists():
+                continue
+            md = path.read_text(encoding="utf-8")
             try:
                 data[lang] = parse(md)
             except (ValueError, StopIteration) as e:

@@ -244,6 +244,146 @@
    "Os teus dados ficam no teu dispositivo e no teu iCloud, e uma obra partilhada só é vista pelas pessoas que convidas. Sem conta, sem ligação ao banco."
   ]
  },
+ "nl": {
+  "free_title": "ZO WERKT HET",
+  "free": [
+   "Vastgelegd, betaald en nog te betalen, altijd bijgewerkt; een budget is optioneel",
+   "Eén lijst voor de hele verbouwing: een uitgave gaat van offerte naar te betalen naar betaald",
+   "Vergelijk de offertes van leveranciers en accepteer er één: die wordt de afspraak",
+   "Leveranciers met wat je hebt afgesproken, wat je hebt betaald en wat er nog openstaat; bel of mail met één tik",
+   "Ruimtes met een eigen budget, uitgaven en specificaties (verfcodes, modellen, afwerkingen) met foto's",
+   "Foto's en pdf's van bonnen en offertes, bewaard bij elke uitgave",
+   "Onvoorziene extra's gemarkeerd, zodat je ziet wat je budget in gevaar brengt",
+   "Een herinnering op de dag dat een betaling moet gebeuren",
+   "Scan een bon of factuur: bedrag, datum en leverancier worden vanzelf ingevuld",
+   "Voor en na: kies een voorfoto en een nafoto van elke ruimte en deel ze als story of post",
+   "Siri en Opdrachten: voeg een uitgave toe of vraag hoe je verbouwing ervoor staat, zonder de app te openen",
+   "Widget voor je beginscherm met je volgende betaling",
+   "Sluit een afgeronde verbouwing af en bewaar hem in het archief",
+   "Synchroniseert tussen je apparaten via je iCloud"
+  ],
+  "pro": [
+   "Deel een verbouwing met je partner of gezin via iCloud: iedereen voegt uitgaven toe en ziet wie wat heeft toegevoegd. Je Pro geldt voor de mensen die je in die verbouwing uitnodigt; je kunt iemand ook alleen laten meekijken. Vereist een iPhone of iPad met iCloud.",
+   "Documenten: alle facturen, offertes, contracten, bonnen en foto's op één plek, te filteren op soort",
+   "Inzichten: betalingen per maand, je uitgaven in de tijd naast je budget, ruimtes en leveranciers in één oogopslag, verdeeld per soort uitgave",
+   "CSV-rapport van elke uitgave",
+   "Onbeperkt verbouwingen en uitgaven",
+   "Herinneringen 1 tot 7 dagen voor een betaling",
+   "Geen advertenties"
+  ],
+  "notes": [
+   "De gratis versie heeft limieten voor verbouwingen, uitgaven en offertes en kan advertenties tonen; Pro haalt allebei weg.",
+   "Pro is er als maand- of jaarabonnement, of als eenmalige aankoop voor altijd."
+  ],
+  "privacy": [
+   "Je gegevens blijven op je apparaat en in je iCloud, en een gedeelde verbouwing is alleen zichtbaar voor de mensen die je uitnodigt. Geen account, geen koppeling met je bank."
+  ]
+ },
+ "sv": {
+  "free_title": "SÅ FUNGERAR DET",
+  "free": [
+   "Utlovat, betalt och kvar att betala, alltid uppdaterat; en budget är valfri",
+   "En lista för hela bygget: en utgift går från offert till att betala till betald",
+   "Jämför leverantörernas offerter och godkänn en: den blir avtalet",
+   "Leverantörer med vad ni har avtalat, vad du har betalat och vad som är kvar; ring eller skriv med ett tryck",
+   "Rum med egen budget, utgifter och specifikationer (färgkoder, modeller, ytskikt) med foton",
+   "Foton och PDF:er av kvitton och offerter, sparade med varje utgift",
+   "Oplanerade extrakostnader markeras, så att du ser vad som hotar budgeten",
+   "En påminnelse samma dag som en betalning förfaller",
+   "Skanna ett kvitto eller en faktura: belopp, datum och leverantör fylls i automatiskt",
+   "Före och efter: välj ett före- och ett efter-foto av varje rum och dela dem som story eller inlägg",
+   "Siri och Genvägar: lägg till en utgift eller fråga hur det går med renoveringen, utan att öppna appen",
+   "Widget på hemskärmen med din nästa betalning",
+   "Avsluta en färdig renovering och behåll den i arkivet",
+   "Synkas mellan dina enheter via din iCloud"
+  ],
+  "pro": [
+   "Dela en renovering med din partner eller familj via iCloud: alla lägger till utgifter och ser vem som har lagt till vad. Ditt Pro gäller för dem du bjuder in till den renoveringen; du kan också bjuda in någon för endast visning. Kräver en iPhone eller iPad med iCloud.",
+   "Dokument: alla fakturor, offerter, kontrakt, kvitton och foton på ett ställe, filtrerbara efter typ",
+   "Analys: betalningar per månad, utgifter över tid mot din budget, rum och leverantörer i en överblick, uppdelat efter utgiftstyp",
+   "CSV-rapport med varje utgift",
+   "Obegränsat antal renoveringar och utgifter",
+   "Påminnelser 1 till 7 dagar före en betalning",
+   "Inga annonser"
+  ],
+  "notes": [
+   "Gratisversionen har gränser för renoveringar, utgifter och offerter och kan visa annonser; Pro tar bort båda.",
+   "Pro finns som månads- eller årsprenumeration, eller som ett engångsköp för alltid."
+  ],
+  "privacy": [
+   "Dina data stannar på din enhet och i din iCloud, och en delad renovering syns bara för dem du bjuder in. Inget konto, ingen bankkoppling."
+  ]
+ },
+ "da": {
+  "free_title": "SÅDAN VIRKER DET",
+  "free": [
+   "Bundet, betalt og mangler betaling, altid opdateret; et budget er valgfrit",
+   "Én liste for hele projektet: En udgift går fra tilbud til skal betales til betalt",
+   "Sammenlign leverandørernes tilbud, og accepter ét: Det bliver til aftalen",
+   "Leverandører med det, I har aftalt, det, du har betalt, og det, der er tilbage; ring eller skriv med ét tryk",
+   "Rum med eget budget, udgifter og tekniske detaljer (farvekoder, modeller, overflader) med fotos",
+   "Fotos og PDF'er af kvitteringer og tilbud, gemt ved hver udgift",
+   "Uplanlagte ekstraudgifter bliver markeret, så du kan se, hvad der truer budgettet",
+   "En påmindelse den dag, en betaling forfalder",
+   "Scan en kvittering eller faktura: Beløb, dato og leverandør udfyldes automatisk",
+   "Før og efter: Vælg et før- og et efter-foto af hvert rum, og del dem som story eller opslag",
+   "Siri og Genveje: Tilføj en udgift, eller spørg, hvordan det går med din renovering, uden at åbne appen",
+   "Widget til hjemmeskærmen med din næste betaling",
+   "Afslut en færdig renovering, og gem den som arkiv",
+   "Synkroniserer mellem dine enheder via din iCloud"
+  ],
+  "pro": [
+   "Del en renovering med din partner eller familie via iCloud: Alle tilføjer udgifter og kan se, hvem der har tilføjet hvad. Dit Pro dækker dem, du inviterer til den renovering; du kan også invitere nogen, der kun kan se med. Kræver en iPhone eller iPad med iCloud.",
+   "Dokumenter: alle fakturaer, tilbud, kontrakter, kvitteringer og fotos samlet ét sted, filtreret efter type",
+   "Indsigt: betalinger pr. måned, udgifter over tid i forhold til budgettet, rum og leverandører på et øjeblik, fordelt på udgiftstyper",
+   "CSV-rapport med alle udgifter",
+   "Ubegrænset antal renoveringer og udgifter",
+   "Påmindelser 1 til 7 dage før en betaling",
+   "Ingen annoncer"
+  ],
+  "notes": [
+   "Gratisversionen har grænser for renoveringer, udgifter og tilbud og kan vise annoncer; Pro fjerner begge dele.",
+   "Pro fås som månedligt eller årligt abonnement eller som et engangskøb for altid."
+  ],
+  "privacy": [
+   "Dine data bliver på din enhed og i din iCloud, og en delt renovering kan kun ses af dem, du inviterer. Ingen konto, ingen forbindelse til din bank."
+  ]
+ },
+ "no": {
+  "free_title": "SLIK FUNGERER DET",
+  "free": [
+   "Forpliktet, betalt og gjenstår å betale, alltid oppdatert; budsjett er valgfritt",
+   "Én liste for hele jobben: en utgift går fra tilbud til «til betaling» til betalt",
+   "Sammenlign tilbudene fra leverandørene og godta ett: det blir avtalen",
+   "Leverandører med hva dere har avtalt, hva du har betalt og hva som gjenstår; ring eller skriv med ett trykk",
+   "Rom med eget budsjett, egne utgifter og spesifikasjoner (fargekoder, modeller, overflater) med bilder",
+   "Bilder og PDF-er av kvitteringer og tilbud, lagret sammen med hver utgift",
+   "Uforutsette ekstrautgifter merkes, så du ser hva som setter budsjettet i fare",
+   "En påminnelse den dagen en betaling forfaller",
+   "Skann en kvittering eller faktura: beløp, dato og leverandør fylles ut automatisk",
+   "Før og etter: velg et før-bilde og et etter-bilde av hvert rom og del dem som story eller innlegg",
+   "Siri og Snarveier: legg til en utgift eller spør hvordan det går med oppussingen, uten å åpne appen",
+   "Widget på Hjem-skjermen med neste betaling",
+   "Avslutt en ferdig oppussing og ta vare på den i arkivet",
+   "Synkroniseres mellom enhetene dine via iCloud"
+  ],
+  "pro": [
+   "Del en oppussing med partneren eller familien via iCloud: alle legger til utgifter og ser hvem som har lagt til hva. Pro-abonnementet ditt gjelder for dem du inviterer til den oppussingen, og du kan også invitere noen bare for visning. Krever iPhone eller iPad med iCloud.",
+   "Dokumenter: alle fakturaer, tilbud, kontrakter, kvitteringer og bilder på ett sted, som du kan filtrere etter type",
+   "Innsikt: betalinger per måned, tidslinje for utgifter mot budsjettet, rom og leverandører på et øyeblikk, fordelt på utgiftstype",
+   "CSV-rapport med alle utgifter",
+   "Ubegrenset antall oppussinger og utgifter",
+   "Påminnelser 1 til 7 dager før en betaling",
+   "Ingen annonser"
+  ],
+  "notes": [
+   "Gratisversjonen har begrensninger på oppussinger, utgifter og tilbud, og kan vise annonser; Pro fjerner begge deler.",
+   "Pro fås som månedlig eller årlig abonnement, eller som et engangskjøp som varer for alltid."
+  ],
+  "privacy": [
+   "Dataene dine blir på enheten din og i iCloud, og en delt oppussing er bare synlig for dem du inviterer. Ingen konto, ingen kobling til banken."
+  ]
+ },
  "slides": {
   "en": 8,
   "it": 8,
