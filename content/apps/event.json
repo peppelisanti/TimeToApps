@@ -244,6 +244,251 @@
    "Os seus dados ficam no seu dispositivo e no seu iCloud, e um evento partilhado só é visto pelas pessoas que convida. Sem conta, sem ligação ao banco."
   ]
  },
+ "nl": {
+  "free_title": "ZO WERKT HET",
+  "free": [
+   "Een countdown naar de grote dag en hoe je budget ervoor staat; datum en budget zijn allebei optioneel",
+   "Eén lijst met uitgaven: een uitgave gaat van offerte naar te betalen naar betaald, en een geaccepteerde offerte wordt de afspraak",
+   "Team: de mensen en bedrijven met wie je werkt, wat je hebt afgesproken, wat je hebt betaald en wat er nog openstaat; bel of mail met één tik",
+   "Categorieën met een eigen budget (locatie, catering, bloemen…)",
+   "Gasten: uitnodigingen, antwoorden, gerechten en dieetwensen; importeer uit Contacten",
+   "Onvoorziene extra's gemarkeerd, zodat je ziet wat je budget in gevaar brengt",
+   "Een herinnering op de dag dat een betaling moet gebeuren",
+   "Scan een bon of factuur: bedrag, datum en teamlid worden vanzelf ingevuld",
+   "Zie wat elke gast je tot nu toe kost, op basis van je uitgaven en de gasten die hebben bevestigd",
+   "Deel je countdown als story of post: alleen de dagen die nog over zijn en de datum",
+   "Siri en Opdrachten: voeg een uitgave toe of vraag hoeveel dagen het nog is, zonder de app te openen",
+   "Countdown-widget voor je beginscherm en toegangsscherm",
+   "Synchroniseert tussen je apparaten via je iCloud"
+  ],
+  "pro": [
+   "Samen plannen: deel een evenement met je partner of familie via iCloud. Iedereen voegt uitgaven, gasten en documenten toe; je Pro geldt ook voor de mensen die je in dat evenement uitnodigt, en je kunt iemand alleen laten meekijken. Vereist een iPhone of iPad met iCloud.",
+   "Tafels: elke familie bij elkaar, vrije plaatsen in één oogopslag, en een PDF om naar de locatie te sturen",
+   "Documenten: elk contract, elke factuur en elke bon op één plek, te filteren op soort",
+   "Analyse: betalingen per maand, je uitgaven in de tijd naast je budget, categorieën en team, plus een overzicht voor de cateraar",
+   "CSV-export van uitgaven, gastenlijst en cateringoverzicht",
+   "Meer evenementen, onbeperkt uitgaven en gasten",
+   "Herinneringen 1 tot 7 dagen voor een betaling",
+   "Geen advertenties"
+  ],
+  "notes": [
+   "De gratis versie heeft limieten (één actief evenement, een aantal uitgaven, offertes en gasten) en kan advertenties tonen; Pro haalt allebei weg.",
+   "Pro is er als maand- of jaarabonnement, of als eenmalige aankoop voor altijd."
+  ],
+  "privacy": [
+   "Je gegevens blijven op je apparaat en in je iCloud, en een gedeeld evenement is alleen zichtbaar voor de mensen die je uitnodigt. Geen account, geen koppeling met je bank."
+  ]
+ },
+ "sv": {
+  "free_title": "SÅ FUNGERAR DET",
+  "free": [
+   "En nedräkning till den stora dagen och hur budgeten håller; både datum och budget är valfria",
+   "En lista för alla utgifter: en utgift går från offert till att betala till betald, och en godkänd offert blir avtalet",
+   "Team: personerna och företagen du arbetar med, vad ni har avtalat, vad du har betalat och vad som är kvar; ring eller skriv med ett tryck",
+   "Kategorier med egen budget (lokal, catering, blommor…)",
+   "Gäster: inbjudningar, svar, rätter och specialkost; importera från Kontakter",
+   "Oplanerade extrakostnader markeras, så att du ser vad som hotar budgeten",
+   "En påminnelse samma dag som en betalning förfaller",
+   "Skanna ett kvitto eller en faktura: belopp, datum och teammedlem fylls i automatiskt",
+   "Se vad varje gäst kostar hittills, utifrån dina utgifter och gästerna som har tackat ja",
+   "Dela din nedräkning som story eller inlägg: bara dagarna kvar och datumet",
+   "Siri och Genvägar: lägg till en utgift eller fråga hur många dagar det är kvar, utan att öppna appen",
+   "Widget med nedräkning på hemskärmen och låsskärmen",
+   "Synkas mellan dina enheter via din iCloud"
+  ],
+  "pro": [
+   "Planera tillsammans: dela ett evenemang med din partner eller familj via iCloud. Alla lägger till utgifter, gäster och dokument; ditt Pro gäller för dem du bjuder in till det evenemanget, och du kan bjuda in någon för endast visning. Kräver en iPhone eller iPad med iCloud.",
+   "Bordsplacering: varje familj tillsammans, lediga platser direkt och en PDF att skicka till lokalen",
+   "Dokument: alla kontrakt, fakturor och kvitton på ett ställe, filtrerbara efter typ",
+   "Analys: betalningar per månad, utgifter över tid mot din budget, kategorier och team, plus en sammanställning för cateringen",
+   "CSV-export av utgifter, gästlista och sammanställningen för cateringen",
+   "Fler evenemang, obegränsat antal utgifter och gäster",
+   "Påminnelser 1 till 7 dagar före en betalning",
+   "Inga annonser"
+  ],
+  "notes": [
+   "Gratisversionen har gränser (ett aktivt evenemang, ett visst antal utgifter, offerter och gäster) och kan visa annonser; Pro tar bort båda.",
+   "Pro finns som månads- eller årsprenumeration, eller som ett engångsköp för alltid."
+  ],
+  "privacy": [
+   "Dina data stannar på din enhet och i din iCloud, och ett delat evenemang syns bara för dem du bjuder in. Inget konto, ingen bankkoppling."
+  ]
+ },
+ "da": {
+  "free_title": "SÅDAN VIRKER DET",
+  "free": [
+   "En nedtælling til den store dag, og hvordan dit budget holder; både dato og budget er valgfrie",
+   "Én liste med udgifter: En udgift går fra tilbud til skal betales til betalt, og et accepteret tilbud bliver til aftalen",
+   "Team: de personer og firmaer, du arbejder med, hvad I har aftalt, hvad du har betalt, og hvad der er tilbage; ring eller skriv med ét tryk",
+   "Kategorier med eget budget (festlokale, catering, blomster …)",
+   "Gæster: invitationer, svar, retter og kosthensyn; importer fra Kontakter",
+   "Uplanlagte ekstraudgifter bliver markeret, så du kan se, hvad der truer budgettet",
+   "En påmindelse den dag, en betaling forfalder",
+   "Scan en kvittering eller faktura: Beløb, dato og teammedlem udfyldes automatisk",
+   "Se, hvad hver gæst koster indtil nu, ud fra dine udgifter og de gæster, der har bekræftet",
+   "Del din nedtælling som story eller opslag: kun dagene tilbage og datoen",
+   "Siri og Genveje: Tilføj en udgift, eller spørg, hvor mange dage der er tilbage, uden at åbne appen",
+   "Nedtællingswidget til hjemmeskærmen og låseskærmen",
+   "Synkroniserer mellem dine enheder via din iCloud"
+  ],
+  "pro": [
+   "Planlæg sammen: Del en begivenhed med din partner eller familie via iCloud. Alle tilføjer udgifter, gæster og dokumenter; dit Pro dækker dem, du inviterer til den begivenhed, og du kan også invitere nogen, der kun kan se med. Kræver en iPhone eller iPad med iCloud.",
+   "Borde: hver familie samlet, ledige pladser med det samme og en PDF, du kan sende til festlokalet",
+   "Dokumenter: alle kontrakter, fakturaer og kvitteringer samlet ét sted, filtreret efter type",
+   "Analyse: betalinger pr. måned, udgifter over tid i forhold til budgettet, kategorier og team, plus en oversigt til cateringfirmaet",
+   "CSV-eksport af udgifter, gæsteliste og cateringoversigt",
+   "Flere begivenheder, ubegrænset antal udgifter og gæster",
+   "Påmindelser 1 til 7 dage før en betaling",
+   "Ingen annoncer"
+  ],
+  "notes": [
+   "Gratisversionen har grænser (én aktiv begivenhed og et begrænset antal udgifter, tilbud og gæster) og kan vise annoncer; Pro fjerner begge dele.",
+   "Pro fås som månedligt eller årligt abonnement eller som et engangskøb for altid."
+  ],
+  "privacy": [
+   "Dine data bliver på din enhed og i din iCloud, og en delt begivenhed kan kun ses af dem, du inviterer. Ingen konto, ingen forbindelse til din bank."
+  ]
+ },
+ "no": {
+  "free_title": "SLIK FUNGERER DET",
+  "free": [
+   "En nedtelling til den store dagen og hvordan budsjettet holder; både dato og budsjett er valgfritt",
+   "Én liste over utgifter: en utgift går fra tilbud til «til betaling» til betalt, og godtar du et tilbud, blir det avtalen",
+   "Team: personene og firmaene du jobber med, hva dere har avtalt, hva du har betalt og hva som gjenstår; ring eller skriv med ett trykk",
+   "Kategorier med eget budsjett (lokale, catering, blomster …)",
+   "Gjester: invitasjoner, svar, retter og kosthensyn; importer fra Kontakter",
+   "Uforutsette ekstrautgifter merkes, så du ser hva som setter budsjettet i fare",
+   "En påminnelse den dagen en betaling forfaller",
+   "Skann en kvittering eller faktura: beløp, dato og teammedlem fylles ut automatisk",
+   "Se hva hver gjest koster så langt, ut fra utgiftene og gjestene som har takket ja",
+   "Del nedtellingen som story eller innlegg: bare dagene som gjenstår og datoen",
+   "Siri og Snarveier: legg til en utgift eller spør hvor mange dager det er igjen, uten å åpne appen",
+   "Nedtellingswidget på Hjem-skjermen og på låst skjerm",
+   "Synkroniseres mellom enhetene dine via iCloud"
+  ],
+  "pro": [
+   "Planlegg sammen: del et arrangement med partneren eller familien via iCloud. Alle legger til utgifter, gjester og dokumenter; Pro-abonnementet ditt gjelder for dem du inviterer til det arrangementet, og du kan også invitere noen bare for visning. Krever iPhone eller iPad med iCloud.",
+   "Bordplassering: hver familie samlet, ledige plasser med ett blikk, og en PDF du kan sende til lokalet",
+   "Dokumenter: alle kontrakter, fakturaer og kvitteringer på ett sted, som du kan filtrere etter type",
+   "Analyse: betalinger per måned, tidslinje for utgifter mot budsjettet, kategorier og team, pluss en oversikt til cateringen",
+   "CSV-eksport av utgifter, gjesteliste og oversikten til cateringen",
+   "Flere arrangementer, ubegrenset antall utgifter og gjester",
+   "Påminnelser 1 til 7 dager før en betaling",
+   "Ingen annonser"
+  ],
+  "notes": [
+   "Gratisversjonen har begrensninger (ett aktivt arrangement og et visst antall utgifter, tilbud og gjester) og kan vise annonser; Pro fjerner begge deler.",
+   "Pro fås som månedlig eller årlig abonnement, eller som et engangskjøp som varer for alltid."
+  ],
+  "privacy": [
+   "Dataene dine blir på enheten din og i iCloud, og et delt arrangement er bare synlig for dem du inviterer. Ingen konto, ingen kobling til banken."
+  ]
+ },
+ "fi": {
+  "free_title": "NÄIN SE TOIMII",
+  "free": [
+   "Lähtölaskenta suureen päivään ja se, miten budjettisi pitää; sekä päivämäärä että budjetti ovat vapaaehtoisia",
+   "Yksi lista kaikille kuluille: kulu etenee tarjouksesta maksettavaksi ja maksetuksi, ja hyväksytystä tarjouksesta tulee sopimus",
+   "Tiimi: henkilöt ja yritykset, joiden kanssa teet töitä, mitä sovittiin, mitä maksoit ja mitä on jäljellä; soita tai kirjoita yhdellä napautuksella",
+   "Kategoriat omine budjetteineen (juhlapaikka, pitopalvelu, kukat…)",
+   "Vieraat: kutsut, vastaukset, ruokalajit ja ruokavaliot; tuonti Yhteystiedoista",
+   "Ennakoimattomat lisäkulut merkittyinä, jotta näet, mikä uhkaa budjettiasi",
+   "Muistutus maksun eräpäivänä",
+   "Skannaa kuitti tai lasku: summa, päivämäärä ja tiimin jäsen täyttyvät itsestään",
+   "Näe, paljonko kukin vieras maksaa tähän mennessä, kulujesi ja tulonsa vahvistaneiden vieraiden perusteella",
+   "Jaa lähtölaskentasi tarinana tai postauksena: vain jäljellä olevat päivät ja päivämäärä",
+   "Siri ja Pikakomennot: lisää kulu tai kysy, montako päivää on jäljellä, avaamatta sovellusta",
+   "Lähtölaskentawidget Koti-valikkoon ja lukitusnäytölle",
+   "Synkronoituu laitteidesi välillä iCloudin kautta"
+  ],
+  "pro": [
+   "Suunnittele yhdessä: jaa tapahtuma puolisosi tai perheesi kanssa iCloudin kautta. Jokainen lisää kuluja, vieraita ja dokumentteja; Pro kattaa kutsumasi henkilöt siinä tapahtumassa, ja voit kutsua jonkun vain katselemaan. Vaatii iPhonen tai iPadin, jossa on iCloud.",
+   "Pöydät: jokainen perhe yhdessä, vapaat paikat yhdellä silmäyksellä ja PDF juhlapaikalle lähetettäväksi",
+   "Dokumentit: kaikki sopimukset, laskut ja kuitit yhdessä paikassa, suodatettavissa tyypin mukaan",
+   "Analyysi: maksut kuukausittain, kulujen aikajana budjettiin verrattuna, kategoriat ja tiimi sekä yhteenveto pitopalvelulle",
+   "CSV-vienti kuluista, vieraslistasta ja pitopalvelun yhteenvedosta",
+   "Enemmän tapahtumia, rajattomasti kuluja ja vieraita",
+   "Muistutukset 1–7 päivää ennen maksua",
+   "Ei mainoksia"
+  ],
+  "notes": [
+   "Ilmaisversiossa on rajoituksia (yksi aktiivinen tapahtuma sekä rajattu määrä kuluja, tarjouksia ja vieraita), ja siinä voi näkyä mainoksia; Pro poistaa molemmat.",
+   "Pro on saatavilla kuukausi- tai vuositilauksena tai kertaostona, joka on voimassa pysyvästi."
+  ],
+  "privacy": [
+   "Tietosi pysyvät laitteellasi ja iCloudissasi, ja jaetun tapahtuman näkevät vain kutsumasi henkilöt. Ei käyttäjätiliä, ei pankkiyhteyttä."
+  ]
+ },
+ "pl": {
+  "free_title": "JAK TO DZIAŁA",
+  "free": [
+   "Odliczanie do wielkiego dnia i to, jak trzyma się budżet; data i budżet są opcjonalne",
+   "Jedna lista wydatków: wydatek przechodzi od wyceny przez „do zapłaty” do „zapłacone”, a zaakceptowana wycena staje się ustaloną kwotą",
+   "Usługodawcy: osoby i firmy, z którymi współpracujesz, co ustalono, co zapłacono i co zostało; zadzwoń lub napisz jednym stuknięciem",
+   "Kategorie z własnym budżetem (sala, catering, kwiaty…)",
+   "Goście: zaproszenia, odpowiedzi, dania i uwagi dietetyczne; import z Kontaktów",
+   "Nieplanowane dodatki oznaczone, żeby widzieć, co zagraża budżetowi",
+   "Przypomnienie w dniu terminu płatności",
+   "Zeskanuj paragon lub fakturę: kwota, data i usługodawca uzupełnią się same",
+   "Zobacz, ile na razie kosztuje każdy gość, na podstawie wydatków i gości, którzy potwierdzili",
+   "Udostępnij odliczanie jako relację lub post: tylko dni do wydarzenia i data",
+   "Siri i Skróty: dodaj wydatek lub zapytaj, ile dni zostało, bez otwierania aplikacji",
+   "Widżet z odliczaniem na ekranie początkowym i ekranie blokady",
+   "Synchronizacja między Twoimi urządzeniami przez Twój iCloud"
+  ],
+  "pro": [
+   "Planujcie razem: udostępnij wydarzenie partnerowi lub rodzinie przez iCloud. Każdy dodaje wydatki, gości i dokumenty; Twoje Pro obejmuje osoby, które zaprosisz do tego wydarzenia, a kogoś możesz też zaprosić tylko do podglądu. Wymaga iPhone'a lub iPada z iCloud.",
+   "Stoły: każda rodzina razem, wolne miejsca na pierwszy rzut oka i PDF do wysłania na salę",
+   "Dokumenty: każda umowa, faktura i paragon w jednym miejscu, z filtrem według typu",
+   "Analiza: płatności według miesięcy, wydatki w czasie na tle budżetu, kategorie i usługodawcy, a do tego podsumowanie dla cateringu",
+   "Eksport CSV wydatków, listy gości i podsumowania dla cateringu",
+   "Więcej wydarzeń, bez limitu wydatków i gości",
+   "Przypomnienia od 1 do 7 dni przed płatnością",
+   "Bez reklam"
+  ],
+  "notes": [
+   "Wersja darmowa ma limity (jedno aktywne wydarzenie oraz określona liczba wydatków, wycen i gości) i może wyświetlać reklamy; Pro znosi jedno i drugie.",
+   "Pro jest dostępne jako subskrypcja miesięczna lub roczna albo jako jednorazowy zakup na zawsze."
+  ],
+  "privacy": [
+   "Twoje dane zostają na Twoim urządzeniu i w Twoim iCloud, a udostępnione wydarzenie widzą tylko osoby, które zaprosisz. Bez konta, bez łączenia z bankiem."
+  ]
+ },
+ "cs": {
+  "free_title": "JAK TO FUNGUJE",
+  "free": [
+   "Odpočet do velkého dne a jak si stojíš s rozpočtem; datum i rozpočet jsou nepovinné",
+   "Jeden seznam výdajů: výdaj projde od nabídky přes „k zaplacení“ až po „zaplaceno“ a přijatá nabídka se stane dohodou",
+   "Tým: lidé a firmy, se kterými spolupracuješ, co je dohodnuto, co je zaplaceno a co zbývá; zavolej nebo napiš jedním klepnutím",
+   "Kategorie s vlastním rozpočtem (místo konání, catering, květiny…)",
+   "Hosté: pozvánky, odpovědi, jídla a poznámky k jídlu; import z Kontaktů",
+   "Označené neplánované vícenáklady, ať vidíš, co ohrožuje rozpočet",
+   "Připomínka v den splatnosti platby",
+   "Naskenuj účtenku nebo fakturu: částka, datum a člen týmu se vyplní samy",
+   "Kolik tě zatím stojí každý host, podle tvých výdajů a hostů, kteří potvrdili účast",
+   "Sdílej odpočet jako příběh nebo příspěvek: jen zbývající dny a datum",
+   "Siri a Zkratky: přidej výdaj nebo se zeptej, kolik dní zbývá, bez otevření aplikace",
+   "Widget s odpočtem na ploše a na zamčené obrazovce",
+   "Synchronizace mezi tvými zařízeními přes tvůj iCloud"
+  ],
+  "pro": [
+   "Plánujte společně: sdílej událost s partnerem nebo rodinou přes iCloud. Všichni přidávají výdaje, hosty a dokumenty; tvoje verze Pro platí i pro lidi, které do té události pozveš, a někoho můžeš pozvat jen ke čtení. Vyžaduje iPhone nebo iPad s iCloudem.",
+   "Zasedací pořádek: každá rodina pohromadě, volná místa na první pohled a PDF, které pošleš na místo konání",
+   "Dokumenty: všechny smlouvy, faktury a účtenky na jednom místě, s filtrem podle typu",
+   "Analýzy: platby po měsících, vývoj výdajů vůči rozpočtu, kategorie a tým, plus přehled pro catering",
+   "Export výdajů, seznamu hostů a přehledu pro catering do CSV",
+   "Víc událostí, neomezený počet výdajů a hostů",
+   "Připomínky 1 až 7 dní před platbou",
+   "Bez reklam"
+  ],
+  "notes": [
+   "Bezplatná verze má limity (jedna aktivní událost, omezený počet výdajů, nabídek a hostů) a může zobrazovat reklamy; Pro odstraní obojí.",
+   "Pro je k dispozici jako měsíční nebo roční předplatné, nebo jako jednorázový doživotní nákup."
+  ],
+  "privacy": [
+   "Tvoje data zůstávají v tvém zařízení a ve tvém iCloudu a sdílenou událost vidí jen lidé, které pozveš. Žádný účet, žádné propojení s bankou."
+  ]
+ },
  "slides": {
   "en": 9,
   "it": 9,
@@ -251,6 +496,13 @@
   "fr": 9,
   "es": 9,
   "pt-BR": 9,
-  "pt-PT": 9
+  "pt-PT": 9,
+  "nl": 9,
+  "sv": 9,
+  "da": 9,
+  "no": 9,
+  "fi": 9,
+  "pl": 9,
+  "cs": 9
  }
 }
