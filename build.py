@@ -17,11 +17,14 @@ CF_BEACON = """<script type="module" src="https://static.cloudflareinsights.com/
 # Languages the apps themselves are in (`langs` in APPS when an app has more). On the site's other languages the app
 # page says the app opens in English (UI app_lang_note).
 APP_LANGS = ["en", "it", "de", "fr", "es", "pt-BR", "pt-PT"]
+# Time to Renovate 1.3.0 (fi, pl, cs) goes out on 4 January 2027: switch to True then (Renovate pages in fi/pl/cs
+# without the "opens in English" note, and the languages sentence that names them, UI f2d_13).
+RENOVATE_13 = False
 # Store links: fill in when the apps are live. None → "coming soon" badge.
 APPS = {
  "payday": dict(name="Time to Payday", ios=None, android=None, bg="#0F3A2E", fg="#fff", fg2="#C9DDD2", accent="#A6E08A", on_accent="#0F3A2E", action="#136B4A", letter="P"),
  "sub": dict(name="Time to Sub", ios="https://apps.apple.com/us/app/time-to-sub-subscriptions/id6828753467", android=None, bg="#081B24", fg="#fff", fg2="#C3D6DD", accent="#F2986E", on_accent="#0D2E3F", action="#17668A", letter="S"),
- "restructure": dict(name="Time to Renovate", slug="renovate", langs=APP_LANGS + ["nl", "sv", "da", "no"], aliases=["restructure"], ios="https://apps.apple.com/us/app/time-to-renovate/id6830120549", android=None, bg="#151027", fg="#fff", fg2="#CFC8E8", accent="#F5C451", on_accent="#241C42", action="#4B3BA6", letter="R"),
+ "restructure": dict(name="Time to Renovate", slug="renovate", langs=APP_LANGS + ["nl", "sv", "da", "no"] + (["fi", "pl", "cs"] if RENOVATE_13 else []), aliases=["restructure"], ios="https://apps.apple.com/us/app/time-to-renovate/id6830120549", android=None, bg="#151027", fg="#fff", fg2="#CFC8E8", accent="#F5C451", on_accent="#241C42", action="#4B3BA6", letter="R"),
  "event": dict(name="Time to Event", ios="https://apps.apple.com/us/app/time-to-event-budget-guests/id6831532406", android="https://play.google.com/store/apps/details?id=com.giuseppelisanti.timetoevent", bg="#1B2A4A", fg="#fff", fg2="#C5CEE6", accent="#F26B5B", on_accent="#1B2A4A", action="#C8412F", letter="E"),
  # My Pizza Assistant: only its legal pages (reachable by URL), no card in the home page nor app page.
  # RankNRate: only its privacy page (reachable by URL), no card in the home page nor app page, no terms yet.
@@ -32,7 +35,8 @@ E = html.escape
 
 # Search and sharing: Open Graph locale per language, schema.org category per app (Google's MobileApplication types).
 OG_LOCALE = {"en": "en_US", "it": "it_IT", "de": "de_DE", "fr": "fr_FR", "es": "es_ES", "pt-BR": "pt_BR", "pt-PT": "pt_PT",
-             "nl": "nl_NL", "sv": "sv_SE", "da": "da_DK", "no": "nb_NO"}
+             "nl": "nl_NL", "sv": "sv_SE", "da": "da_DK", "no": "nb_NO",
+             "fi": "fi_FI", "pl": "pl_PL", "cs": "cs_CZ"}
 CATEGORY = {"payday": "FinanceApplication", "sub": "FinanceApplication", "restructure": "LifestyleApplication",
             "event": "LifestyleApplication"}
 
@@ -177,7 +181,7 @@ def home(lang):
 <section id="apps" class="grid2">{cards}</section>
 <section id="why" class="why"><h2>{E(ABOUT[lang]["title"] + "?")}</h2><p class="lead">{E(ABOUT[lang]["lead"])}</p>
 <div class="feats"><div><h3>{E(ABOUT[lang]["why_h"])}</h3><p>{E(ABOUT[lang]["why_p"])}</p></div><div><h3>{E(ABOUT[lang]["shared_h"])}</h3><p>{E(ABOUT[lang]["shared_p"])}</p></div></div></section>
-<section class="feats"><div><h3>{E(u["f1t"])}</h3><p>{E(u["f1d"])}</p></div><div><h3>{E(u["f2t"])}</h3><p>{E(u["f2d"])}</p></div><div><h3>{E(u["f3t"])}</h3><p>{E(u["f3d"])}</p></div></section>
+<section class="feats"><div><h3>{E(u["f1t"])}</h3><p>{E(u["f1d"])}</p></div><div><h3>{E(u["f2t"])}</h3><p>{E(u["f2d_13"] if RENOVATE_13 else u["f2d"])}</p></div><div><h3>{E(u["f3t"])}</h3><p>{E(u["f3d"])}</p></div></section>
 <section id="legal" class="legalbox"><h2>{E(u["legal_h"])}</h2><p>{E(u["legal_p"])}</p><div class="grid3 legalgrid">{legal}</div></section>
 </main>'''
     ld = {"@context": "https://schema.org", "@type": "Organization", "name": "Time to Apps", "url": f"{DOMAIN}/{lang}/",

@@ -384,6 +384,111 @@
    "Dataene dine blir på enheten din og i iCloud, og en delt oppussing er bare synlig for dem du inviterer. Ingen konto, ingen kobling til banken."
   ]
  },
+ "fi": {
+  "free_title": "NÄIN SE TOIMII",
+  "free": [
+   "Sidottu, maksettu ja vielä maksettavaa aina ajan tasalla; budjetti on vapaaehtoinen",
+   "Yksi lista koko remontille: kulu etenee tarjouksesta maksettavaksi ja maksetuksi",
+   "Vertaa toimittajien tarjouksia ja hyväksy yksi: siitä tulee sopimus",
+   "Toimittajat: mitä sovittiin, mitä maksoit ja mitä on jäljellä; soita tai kirjoita yhdellä napautuksella",
+   "Huoneet omine budjetteineen, kuluineen ja teknisine tietoineen (värikoodit, mallit, pinnat) kuvien kera",
+   "Kuitit ja tarjoukset kuvina ja PDF-tiedostoina, tallessa kunkin kulun yhteydessä",
+   "Ennakoimattomat lisäkulut merkittyinä, jotta näet, mikä uhkaa budjettiasi",
+   "Muistutus maksun eräpäivänä",
+   "Skannaa kuitti tai lasku: summa, päivämäärä ja toimittaja täyttyvät itsestään",
+   "Ennen ja jälkeen: valitse jokaisesta huoneesta ennen- ja jälkeen-kuva ja jaa ne tarinana tai postauksena",
+   "Siri ja Pikakomennot: lisää kulu tai kysy, miten remontti etenee, avaamatta sovellusta",
+   "Koti-valikon widget, joka näyttää seuraavan maksusi",
+   "Sulje valmis remontti ja säilytä se arkistossa",
+   "Synkronoituu laitteidesi välillä iCloudin kautta"
+  ],
+  "pro": [
+   "Jaa remontti puolisosi tai perheesi kanssa iCloudin kautta: jokainen lisää kuluja ja näkee, kuka lisäsi minkäkin. Pro kattaa kutsumasi henkilöt siinä remontissa; voit myös kutsua jonkun vain katselemaan. Vaatii iPhonen tai iPadin, jossa on iCloud.",
+   "Dokumentit: kaikki laskut, tarjoukset, sopimukset, kuitit ja kuvat yhdessä paikassa, suodatettavissa tyypin mukaan",
+   "Analyysi: maksut kuukausittain, kulujen aikajana budjettiin verrattuna, huoneet ja toimittajat yhdellä silmäyksellä, kulutyypeittäin eriteltyinä",
+   "CSV-raportti kaikista kuluista",
+   "Rajattomasti remontteja ja kuluja",
+   "Muistutukset 1–7 päivää ennen maksua",
+   "Ei mainoksia"
+  ],
+  "notes": [
+   "Ilmaisversiossa remonttien, kulujen ja tarjousten määrä on rajattu, ja siinä voi näkyä mainoksia; Pro poistaa molemmat.",
+   "Pro on saatavilla kuukausi- tai vuositilauksena tai kertaostona, joka on voimassa pysyvästi."
+  ],
+  "privacy": [
+   "Tietosi pysyvät laitteellasi ja iCloudissasi, ja jaetun remontin näkevät vain kutsumasi henkilöt. Ei käyttäjätiliä, ei pankkiyhteyttä."
+  ]
+ },
+ "pl": {
+  "free_title": "JAK TO DZIAŁA",
+  "free": [
+   "Zobowiązania, zapłacone i do zapłaty, zawsze aktualne; budżet jest opcjonalny",
+   "Jedna lista na cały remont: wydatek przechodzi od wyceny przez „do zapłaty” do „zapłacone”",
+   "Porównaj wyceny wykonawców i zaakceptuj jedną: staje się ustaloną kwotą",
+   "Wykonawcy z tym, co ustalono, co zapłacono i co zostało; zadzwoń lub napisz jednym stuknięciem",
+   "Pomieszczenia z własnym budżetem, wydatkami i specyfikacjami (kody farb, modele, wykończenia) ze zdjęciami",
+   "Zdjęcia i pliki PDF paragonów i wycen, zapisane przy każdym wydatku",
+   "Nieplanowane dodatki oznaczone, żeby widzieć, co zagraża budżetowi",
+   "Przypomnienie w dniu terminu płatności",
+   "Zeskanuj paragon lub fakturę: kwota, data i wykonawca uzupełnią się same",
+   "Przed i po: wybierz zdjęcie „przed” i „po” każdego pomieszczenia i udostępnij je jako relację lub post",
+   "Siri i Skróty: dodaj wydatek lub zapytaj, jak idzie remont, bez otwierania aplikacji",
+   "Widżet na ekranie początkowym z najbliższą płatnością",
+   "Zamknij zakończony remont i zachowaj go w archiwum",
+   "Synchronizacja między Twoimi urządzeniami przez Twój iCloud"
+  ],
+  "pro": [
+   "Udostępnij remont partnerowi lub rodzinie przez iCloud: każdy dodaje wydatki i widzi, kto co dodał. Twoje Pro obejmuje osoby, które zaprosisz do tego remontu; możesz też zaprosić kogoś tylko do podglądu. Wymaga iPhone'a lub iPada z iCloud.",
+   "Dokumenty: każda faktura, wycena, umowa, paragon i zdjęcie w jednym miejscu, z filtrem według typu",
+   "Analizy: płatności według miesięcy, wydatki w czasie na tle budżetu, pomieszczenia i wykonawcy w skrócie, z podziałem na rodzaje wydatków",
+   "Raport CSV ze wszystkimi wydatkami",
+   "Bez limitu remontów i wydatków",
+   "Przypomnienia od 1 do 7 dni przed płatnością",
+   "Bez reklam"
+  ],
+  "notes": [
+   "Wersja darmowa ma limity remontów, wydatków i wycen oraz może wyświetlać reklamy; Pro znosi jedno i drugie.",
+   "Pro jest dostępne jako subskrypcja miesięczna lub roczna albo jako jednorazowy zakup na zawsze."
+  ],
+  "privacy": [
+   "Twoje dane zostają na Twoim urządzeniu i w Twoim iCloud, a udostępniony remont widzą tylko osoby, które zaprosisz. Bez konta, bez łączenia z bankiem."
+  ]
+ },
+ "cs": {
+  "free_title": "JAK TO FUNGUJE",
+  "free": [
+   "Závazky, zaplaceno a zbývá zaplatit, vždy aktuálně; rozpočet je nepovinný",
+   "Jeden seznam pro celou rekonstrukci: výdaj projde od nabídky přes „k zaplacení“ až po „zaplaceno“",
+   "Porovnej nabídky dodavatelů a jednu přijmi: stane se dohodou",
+   "Dodavatelé s tím, co je dohodnuto, co je zaplaceno a co zbývá; zavolej nebo napiš jedním klepnutím",
+   "Místnosti s vlastním rozpočtem, výdaji a specifikacemi (kódy barev, modely, povrchové úpravy) s fotkami",
+   "Fotky a PDF účtenek a nabídek uložené u každého výdaje",
+   "Označené neplánované vícenáklady, ať je vidět, co ohrožuje rozpočet",
+   "Připomínka v den splatnosti platby",
+   "Naskenuj účtenku nebo fakturu: částka, datum a dodavatel se vyplní samy",
+   "Před a po: vyber fotku před a fotku po u každé místnosti a sdílej je jako příběh nebo příspěvek",
+   "Siri a Zkratky: přidej výdaj nebo se zeptej, jak pokračuje rekonstrukce, bez otevření aplikace",
+   "Widget na ploše s další platbou",
+   "Uzavři dokončenou rekonstrukci a nech si ji jako archiv",
+   "Synchronizace mezi tvými zařízeními přes tvůj iCloud"
+  ],
+  "pro": [
+   "Sdílej rekonstrukci s partnerem nebo rodinou přes iCloud: každý přidává výdaje a vidí, kdo co přidal. Tvoje verze Pro platí i pro lidi, které do té rekonstrukce pozveš; někoho můžeš pozvat i jen ke čtení. Vyžaduje iPhone nebo iPad s iCloudem.",
+   "Dokumenty: všechny faktury, nabídky, smlouvy, účtenky a fotky na jednom místě, s filtrem podle typu",
+   "Analýzy: platby po měsících, vývoj výdajů vůči rozpočtu, místnosti a dodavatelé na první pohled, rozdělené podle druhu výdaje",
+   "Sestava všech výdajů v CSV",
+   "Neomezený počet rekonstrukcí a výdajů",
+   "Připomínky 1 až 7 dní před platbou",
+   "Bez reklam"
+  ],
+  "notes": [
+   "Bezplatná verze má limity na počet rekonstrukcí, výdajů a nabídek a může zobrazovat reklamy; Pro odstraní obojí.",
+   "Pro je k dispozici jako měsíční nebo roční předplatné, nebo jako jednorázový doživotní nákup."
+  ],
+  "privacy": [
+   "Tvoje data zůstávají v tvém zařízení a ve tvém iCloudu a sdílenou rekonstrukci vidí jen lidé, které pozveš. Žádný účet, žádné propojení s bankou."
+  ]
+ },
  "slides": {
   "en": 8,
   "it": 8,
