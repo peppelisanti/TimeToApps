@@ -19,7 +19,7 @@ APPS = {
  "payday": dict(name="Time to Payday", ios=None, android=None, bg="#0F3A2E", fg="#fff", fg2="#C9DDD2", accent="#A6E08A", on_accent="#0F3A2E", action="#136B4A", letter="P"),
  "sub": dict(name="Time to Sub", ios="https://apps.apple.com/us/app/time-to-sub-subscriptions/id6828753467", android=None, bg="#081B24", fg="#fff", fg2="#C3D6DD", accent="#F2986E", on_accent="#0D2E3F", action="#17668A", letter="S"),
  "restructure": dict(name="Time to Renovate", slug="renovate", aliases=["restructure"], ios="https://apps.apple.com/us/app/time-to-renovate/id6830120549", android=None, bg="#151027", fg="#fff", fg2="#CFC8E8", accent="#F5C451", on_accent="#241C42", action="#4B3BA6", letter="R"),
- "event": dict(name="Time to Event", ios="https://apps.apple.com/us/app/time-to-event-budget-guests/id6831532406", android=None, bg="#1B2A4A", fg="#fff", fg2="#C5CEE6", accent="#F26B5B", on_accent="#1B2A4A", action="#C8412F", letter="E"),
+ "event": dict(name="Time to Event", ios="https://apps.apple.com/us/app/time-to-event-budget-guests/id6831532406", android="https://play.google.com/store/apps/details?id=com.giuseppelisanti.timetoevent", bg="#1B2A4A", fg="#fff", fg2="#C5CEE6", accent="#F26B5B", on_accent="#1B2A4A", action="#C8412F", letter="E"),
  # My Pizza Assistant: only its legal pages (reachable by URL), no card in the home page nor app page.
  # RankNRate: only its privacy page (reachable by URL), no card in the home page nor app page, no terms yet.
  "ranknrate": dict(name="RankNRate", listed=False, docs=("privacy",), ios=None, android=None, bg="#1E4D58", fg="#fff", fg2="#C5D6DB", accent="#F5A622", on_accent="#1A1A1A", action="#1E4D58", letter="R"),
@@ -203,7 +203,8 @@ def app_page(lang, k):
     if store:
         free = "".join(f"<li>{CHECK}<span>{E(x)}</span></li>" for x in store["free"])
         pro = "".join(f"<li>{CHECK}<span>{E(x)}</span></li>" for x in store["pro"])
-        notes = "".join(f"<p>{E(n)}</p>" for n in store["notes"])
+        android_note = ANDROIDNOTE.get(k, {}).get(lang) if a["android"] else None
+        notes = "".join(f"<p>{E(n)}</p>" for n in store["notes"] + ([android_note] if android_note else []))
         sections.append(f'''<section class="appsec"><div class="plans">
 <div class="plan"><h2>{E(u["free_h"])}</h2><ul class="ticks">{free}</ul></div>
 <div class="plan pro"><h2>{E(u["pro_h"])}</h2><ul class="ticks">{pro}</ul><div class="plannote">{notes}</div></div>
