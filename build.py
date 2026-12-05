@@ -324,7 +324,7 @@ def accessibility_page(lang, k):
 </article>
 </main>""" % (a["name"], E(u["accessibility"]), a["name"], E(u["last_updated"]), fmt_date(date_en, lang), note, text)
     return page(lang, f"{S(k)}/accessibility/", 3, "%s — %s" % (u["accessibility"], a["name"]), body, theme=k,
-                desc=u.get("acc_desc"), app_id=itunes_id(k), indexed=a.get("listed", True))
+                desc=u["acc_desc"].replace("Time to Renovate", a["name"]), app_id=itunes_id(k), indexed=a.get("listed", True))
 
 def sitemap():
     """Every page written with page() (SITEMAP), at its current address and with its other languages (hreflang).
