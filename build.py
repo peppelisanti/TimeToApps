@@ -16,7 +16,7 @@ CF_BEACON = """<script type="module" src="https://static.cloudflareinsights.com/
 
 # Languages the apps themselves are in (`langs` in APPS when an app has more). On the site's other languages the app
 # page says the app opens in English (UI app_lang_note).
-APP_LANGS = ["en", "it", "de", "fr", "es", "pt-BR", "pt-PT"]
+APP_LANGS = ["en", "it", "de", "fr", "es", "pt-BR", "pt-PT", "tr"]
 # Time to Renovate 1.3.0 (fi, pl, cs) goes out on 4 January 2027: switch to True then (Renovate pages in fi/pl/cs
 # without the "opens in English" note, and the languages sentence that names them, UI f2d_13).
 RENOVATE_13 = True
@@ -36,7 +36,7 @@ E = html.escape
 # Search and sharing: Open Graph locale per language, schema.org category per app (Google's MobileApplication types).
 OG_LOCALE = {"en": "en_US", "it": "it_IT", "de": "de_DE", "fr": "fr_FR", "es": "es_ES", "pt-BR": "pt_BR", "pt-PT": "pt_PT",
              "nl": "nl_NL", "sv": "sv_SE", "da": "da_DK", "no": "nb_NO",
-             "fi": "fi_FI", "pl": "pl_PL", "cs": "cs_CZ"}
+             "fi": "fi_FI", "pl": "pl_PL", "cs": "cs_CZ", "tr": "tr_TR"}
 CATEGORY = {"payday": "FinanceApplication", "sub": "FinanceApplication", "restructure": "LifestyleApplication",
             "event": "LifestyleApplication"}
 
@@ -175,8 +175,11 @@ def home(lang):
         acc = (f'<a href="{S(k)}/accessibility/" style="color:{a["action"]}">{E(u["accessibility"])}</a>'
                if has_accessibility(k) else "")
         legal += f'<div><strong>{a["name"]}</strong><a href="{S(k)}/privacy/" style="color:{a["action"]}">{E(u["privacy"])}</a><a href="{S(k)}/terms/" style="color:{a["action"]}">{E(u["terms"])}</a>{acc}</div>'
+    # The eyebrow is shown in capitals: in Turkish "i" becomes "İ", so the English app names keep their own language.
+    eyebrow = E(u["eyebrow"])
+    if lang == "tr": eyebrow = re.sub(r"(Time to \w+)", r'<span lang="en">\1</span>', eyebrow)
     body = f'''<main>
-<section class="hero-home"><p class="eyebrow">{E(u["eyebrow"])}</p><h1>{E(u["h1"])}</h1><p class="lead">{E(u["lead"])}</p>
+<section class="hero-home"><p class="eyebrow">{eyebrow}</p><h1>{E(u["h1"])}</h1><p class="lead">{E(u["lead"])}</p>
 <div class="cta"><a class="btn solid dark" href="#apps">{E(u["cta_apps"])}</a><a class="btn ghost dark" href="#contact">{E(u["cta_contact"])}</a></div></section>
 <section id="apps" class="grid2">{cards}</section>
 <section id="why" class="why"><h2>{E(ABOUT[lang]["title"] + "?")}</h2><p class="lead">{E(ABOUT[lang]["lead"])}</p>

@@ -37,7 +37,7 @@ UI = {
   lead="Four simple apps, no account and no clutter: how long until payday, what your subscriptions cost, how your home renovation is going, how your big event is shaping up.",
   cta_apps="Discover the apps", cta_contact="Get in touch",
   f1t="No account", f1d="Open the app and use it. Your data stays on your device.",
-  f2t="In your language", f2d="All our apps speak English, Italian, French, German, Spanish and Portuguese. Time to Event also speaks Dutch, Swedish, Danish, Norwegian, Finnish, Polish and Czech. Time to Renovate also speaks Dutch, Swedish, Danish and Norwegian.", f2d_13="All our apps speak English, Italian, French, German, Spanish and Portuguese. Time to Renovate and Time to Event also speak Dutch, Swedish, Danish, Norwegian, Finnish, Polish and Czech.",
+  f2t="In your language", f2d="All our apps speak English, Italian, French, German, Spanish and Portuguese. Time to Event also speaks Dutch, Swedish, Danish, Norwegian, Finnish, Polish and Czech. Time to Renovate also speaks Dutch, Swedish, Danish and Norwegian.", f2d_13="All our apps speak English, Italian, French, German, Spanish, Portuguese and Turkish. Time to Renovate and Time to Event also speak Dutch, Swedish, Danish, Norwegian, Finnish, Polish and Czech.",
   accessibility="Accessibility", acc_desc="How Time to Renovate works with VoiceOver, larger text, dark mode and the other accessibility settings of iPhone and iPad.",
   f3t="Light and dark", f3d="A polished interface in both modes, on phones and tablets.",
   legal_h="Legal information", legal_p="Privacy, terms of use and legal notes for each app.",
@@ -61,7 +61,7 @@ UI = {
   lead="Quattro app semplici, senza account e senza fronzoli: quanto manca allo stipendio, quanto costano gli abbonamenti, come procede la ristrutturazione di casa, come va l'organizzazione del tuo grande evento.",
   cta_apps="Scopri le app", cta_contact="Scrivimi",
   f1t="Nessun account", f1d="Apri l'app e usala. I tuoi dati restano sul tuo dispositivo.",
-  f2t="Nella tua lingua", f2d="Tutte le nostre app parlano italiano, inglese, francese, tedesco, spagnolo e portoghese. Time to Event anche olandese, svedese, danese, norvegese, finlandese, polacco e ceco. Time to Renovate anche olandese, svedese, danese e norvegese.", f2d_13="Tutte le nostre app parlano italiano, inglese, francese, tedesco, spagnolo e portoghese. Time to Renovate e Time to Event anche olandese, svedese, danese, norvegese, finlandese, polacco e ceco.",
+  f2t="Nella tua lingua", f2d="Tutte le nostre app parlano italiano, inglese, francese, tedesco, spagnolo e portoghese. Time to Event anche olandese, svedese, danese, norvegese, finlandese, polacco e ceco. Time to Renovate anche olandese, svedese, danese e norvegese.", f2d_13="Tutte le nostre app parlano italiano, inglese, francese, tedesco, spagnolo, portoghese e turco. Time to Renovate e Time to Event anche olandese, svedese, danese, norvegese, finlandese, polacco e ceco.",
   accessibility="Accessibilità", acc_desc="Come funziona Time to Renovate con VoiceOver, il testo più grande, la modalità scura e le altre impostazioni di accessibilità di iPhone e iPad.",
   f3t="Chiaro e scuro", f3d="Un'interfaccia curata in entrambe le modalità, su telefono e tablet.",
   legal_h="Informazioni legali", legal_p="Privacy, termini d'uso e note legali di ciascuna app.",
@@ -84,7 +84,7 @@ UI = {
   lead="Vier einfache Apps, ohne Konto und ohne Schnickschnack: wie lange bis zum Zahltag, was deine Abos kosten, wie dein Umbau vorankommt, wie die Planung deines großen Tages läuft.",
   cta_apps="Apps entdecken", cta_contact="Kontakt aufnehmen",
   f1t="Kein Konto", f1d="App öffnen und loslegen. Deine Daten bleiben auf deinem Gerät.",
-  f2t="In deiner Sprache", f2d="Alle unsere Apps sprechen Deutsch, Englisch, Italienisch, Französisch, Spanisch und Portugiesisch. Time to Event auch Niederländisch, Schwedisch, Dänisch, Norwegisch, Finnisch, Polnisch und Tschechisch. Time to Renovate auch Niederländisch, Schwedisch, Dänisch und Norwegisch.", f2d_13="Alle unsere Apps sprechen Deutsch, Englisch, Italienisch, Französisch, Spanisch und Portugiesisch. Time to Renovate und Time to Event auch Niederländisch, Schwedisch, Dänisch, Norwegisch, Finnisch, Polnisch und Tschechisch.",
+  f2t="In deiner Sprache", f2d="Alle unsere Apps sprechen Deutsch, Englisch, Italienisch, Französisch, Spanisch und Portugiesisch. Time to Event auch Niederländisch, Schwedisch, Dänisch, Norwegisch, Finnisch, Polnisch und Tschechisch. Time to Renovate auch Niederländisch, Schwedisch, Dänisch und Norwegisch.", f2d_13="Alle unsere Apps sprechen Deutsch, Englisch, Italienisch, Französisch, Spanisch, Portugiesisch und Türkisch. Time to Renovate und Time to Event auch Niederländisch, Schwedisch, Dänisch, Norwegisch, Finnisch, Polnisch und Tschechisch.",
   accessibility="Barrierefreiheit", acc_desc="Wie Time to Renovate mit VoiceOver, größerem Text, dunklem Modus und den anderen Bedienungshilfen von iPhone und iPad funktioniert.",
   f3t="Hell und dunkel", f3d="Eine gepflegte Oberfläche in beiden Modi, auf Smartphone und Tablet.",
   legal_h="Rechtliche Hinweise", legal_p="Datenschutz, Nutzungsbedingungen und rechtliche Hinweise zu jeder App.",
@@ -107,7 +107,7 @@ UI = {
   lead="Quatre apps simples, sans compte et sans superflu : combien de temps avant la paie, ce que coûtent vos abonnements, où en sont vos travaux, comment avance l'organisation de votre grand jour.",
   cta_apps="Découvrir les apps", cta_contact="Me contacter",
   f1t="Aucun compte", f1d="Ouvrez l'app et utilisez-la. Vos données restent sur votre appareil.",
-  f2t="Dans votre langue", f2d="Toutes nos apps parlent français, anglais, italien, allemand, espagnol et portugais. Time to Event parle aussi néerlandais, suédois, danois, norvégien, finnois, polonais et tchèque. Time to Renovate parle aussi néerlandais, suédois, danois et norvégien.", f2d_13="Toutes nos apps parlent français, anglais, italien, allemand, espagnol et portugais. Time to Renovate et Time to Event parlent aussi néerlandais, suédois, danois, norvégien, finnois, polonais et tchèque.",
+  f2t="Dans votre langue", f2d="Toutes nos apps parlent français, anglais, italien, allemand, espagnol et portugais. Time to Event parle aussi néerlandais, suédois, danois, norvégien, finnois, polonais et tchèque. Time to Renovate parle aussi néerlandais, suédois, danois et norvégien.", f2d_13="Toutes nos apps parlent français, anglais, italien, allemand, espagnol, portugais et turc. Time to Renovate et Time to Event parlent aussi néerlandais, suédois, danois, norvégien, finnois, polonais et tchèque.",
   accessibility="Accessibilité", acc_desc="Comment Time to Renovate fonctionne avec VoiceOver, le texte plus grand, le mode sombre et les autres réglages d'accessibilité de l'iPhone et de l'iPad.",
   f3t="Clair et sombre", f3d="Une interface soignée dans les deux modes, sur téléphone et tablette.",
   legal_h="Informations légales", legal_p="Confidentialité, conditions d'utilisation et mentions légales de chaque app.",
@@ -130,7 +130,7 @@ UI = {
   lead="Cuatro apps sencillas, sin cuenta y sin florituras: cuánto falta para cobrar, cuánto cuestan tus suscripciones, cómo va la reforma de tu casa, cómo va la organización de tu gran día.",
   cta_apps="Descubrir las apps", cta_contact="Escríbeme",
   f1t="Sin cuenta", f1d="Abre la app y úsala. Tus datos se quedan en tu dispositivo.",
-  f2t="En tu idioma", f2d="Todas nuestras apps hablan español, inglés, italiano, francés, alemán y portugués. Time to Event también neerlandés, sueco, danés, noruego, finlandés, polaco y checo. Time to Renovate también neerlandés, sueco, danés y noruego.", f2d_13="Todas nuestras apps hablan español, inglés, italiano, francés, alemán y portugués. Time to Renovate y Time to Event también neerlandés, sueco, danés, noruego, finlandés, polaco y checo.",
+  f2t="En tu idioma", f2d="Todas nuestras apps hablan español, inglés, italiano, francés, alemán y portugués. Time to Event también neerlandés, sueco, danés, noruego, finlandés, polaco y checo. Time to Renovate también neerlandés, sueco, danés y noruego.", f2d_13="Todas nuestras apps hablan español, inglés, italiano, francés, alemán, portugués y turco. Time to Renovate y Time to Event también neerlandés, sueco, danés, noruego, finlandés, polaco y checo.",
   accessibility="Accesibilidad", acc_desc="Cómo funciona Time to Renovate con VoiceOver, el texto más grande, el modo oscuro y los demás ajustes de accesibilidad del iPhone y el iPad.",
   f3t="Claro y oscuro", f3d="Una interfaz cuidada en ambos modos, en móvil y tableta.",
   legal_h="Información legal", legal_p="Privacidad, condiciones de uso y avisos legales de cada app.",
@@ -153,7 +153,7 @@ UI = {
   lead="Quatro apps simples, sem conta e sem complicação: quanto falta para o pagamento, quanto custam suas assinaturas, como anda a reforma da sua casa, como vai a organização do seu grande dia.",
   cta_apps="Conhecer os apps", cta_contact="Fale comigo",
   f1t="Sem conta", f1d="Abra o app e use. Seus dados ficam no seu dispositivo.",
-  f2t="No seu idioma", f2d="Todos os nossos apps falam português, inglês, italiano, francês, alemão e espanhol. O Time to Event também fala holandês, sueco, dinamarquês, norueguês, finlandês, polonês e tcheco. O Time to Renovate também fala holandês, sueco, dinamarquês e norueguês.", f2d_13="Todos os nossos apps falam português, inglês, italiano, francês, alemão e espanhol. O Time to Renovate e o Time to Event também falam holandês, sueco, dinamarquês, norueguês, finlandês, polonês e tcheco.",
+  f2t="No seu idioma", f2d="Todos os nossos apps falam português, inglês, italiano, francês, alemão e espanhol. O Time to Event também fala holandês, sueco, dinamarquês, norueguês, finlandês, polonês e tcheco. O Time to Renovate também fala holandês, sueco, dinamarquês e norueguês.", f2d_13="Todos os nossos apps falam português, inglês, italiano, francês, alemão, espanhol e turco. O Time to Renovate e o Time to Event também falam holandês, sueco, dinamarquês, norueguês, finlandês, polonês e tcheco.",
   accessibility="Acessibilidade", acc_desc="Como o Time to Renovate funciona com o VoiceOver, o texto maior, o modo escuro e os outros ajustes de acessibilidade do iPhone e do iPad.",
   f3t="Claro e escuro", f3d="Uma interface cuidada nos dois modos, no celular e no tablet.",
   legal_h="Informações legais", legal_p="Privacidade, termos de uso e avisos legais de cada app.",
@@ -176,7 +176,7 @@ UI = {
   lead="Quatro apps simples, sem conta e sem complicações: quanto falta para o ordenado, quanto custam as suas subscrições, como vai a obra em casa, como vai a organização do seu grande dia.",
   cta_apps="Descobrir as apps", cta_contact="Fale comigo",
   f1t="Sem conta", f1d="Abra a app e use-a. Os seus dados ficam no seu dispositivo.",
-  f2t="Na sua língua", f2d="Todas as nossas apps falam português, inglês, italiano, francês, alemão e espanhol. A Time to Event também fala neerlandês, sueco, dinamarquês, norueguês, finlandês, polaco e checo. A Time to Renovate também fala neerlandês, sueco, dinamarquês e norueguês.", f2d_13="Todas as nossas apps falam português, inglês, italiano, francês, alemão e espanhol. A Time to Renovate e a Time to Event também falam neerlandês, sueco, dinamarquês, norueguês, finlandês, polaco e checo.",
+  f2t="Na sua língua", f2d="Todas as nossas apps falam português, inglês, italiano, francês, alemão e espanhol. A Time to Event também fala neerlandês, sueco, dinamarquês, norueguês, finlandês, polaco e checo. A Time to Renovate também fala neerlandês, sueco, dinamarquês e norueguês.", f2d_13="Todas as nossas apps falam português, inglês, italiano, francês, alemão, espanhol e turco. A Time to Renovate e a Time to Event também falam neerlandês, sueco, dinamarquês, norueguês, finlandês, polaco e checo.",
   accessibility="Acessibilidade", acc_desc="Como a Time to Renovate funciona com o VoiceOver, o texto maior, o modo escuro e as outras definições de acessibilidade do iPhone e do iPad.",
   f3t="Claro e escuro", f3d="Uma interface cuidada nos dois modos, no telemóvel e no tablet.",
   legal_h="Informações legais", legal_p="Privacidade, termos de utilização e avisos legais de cada app.",
@@ -210,7 +210,7 @@ UI = {
   f1t="Geen account",
   f1d="Open de app en ga aan de slag. Je gegevens zijn van jou: we bewaren ze niet op onze servers.",
   f2t="In je eigen taal",
-  f2d="Al onze apps zijn er in het Engels, Italiaans, Frans, Duits, Spaans en Portugees. Time to Event is er ook in het Nederlands, Zweeds, Deens, Noors, Fins, Pools en Tsjechisch. Time to Renovate is er ook in het Nederlands, Zweeds, Deens en Noors.", f2d_13="Al onze apps zijn er in het Engels, Italiaans, Frans, Duits, Spaans en Portugees. Time to Renovate en Time to Event zijn er ook in het Nederlands, Zweeds, Deens, Noors, Fins, Pools en Tsjechisch.",
+  f2d="Al onze apps zijn er in het Engels, Italiaans, Frans, Duits, Spaans en Portugees. Time to Event is er ook in het Nederlands, Zweeds, Deens, Noors, Fins, Pools en Tsjechisch. Time to Renovate is er ook in het Nederlands, Zweeds, Deens en Noors.", f2d_13="Al onze apps zijn er in het Engels, Italiaans, Frans, Duits, Spaans, Portugees en Turks. Time to Renovate en Time to Event zijn er ook in het Nederlands, Zweeds, Deens, Noors, Fins, Pools en Tsjechisch.",
   accessibility="Toegankelijkheid",
   acc_desc="Hoe Time to Renovate werkt met VoiceOver, grotere tekst, de donkere modus en de andere toegankelijkheidsinstellingen van iPhone en iPad.",
   f3t="Licht en donker",
@@ -254,7 +254,7 @@ UI = {
   f1t="Inget konto",
   f1d="Öppna appen och använd den. Dina data är dina: vi sparar dem inte på våra servrar.",
   f2t="På ditt språk",
-  f2d="Alla våra appar finns på engelska, italienska, franska, tyska, spanska och portugisiska. Time to Event finns även på nederländska, svenska, danska, norska, finska, polska och tjeckiska. Time to Renovate finns även på nederländska, svenska, danska och norska.", f2d_13="Alla våra appar finns på engelska, italienska, franska, tyska, spanska och portugisiska. Time to Renovate och Time to Event finns även på nederländska, svenska, danska, norska, finska, polska och tjeckiska.",
+  f2d="Alla våra appar finns på engelska, italienska, franska, tyska, spanska och portugisiska. Time to Event finns även på nederländska, svenska, danska, norska, finska, polska och tjeckiska. Time to Renovate finns även på nederländska, svenska, danska och norska.", f2d_13="Alla våra appar finns på engelska, italienska, franska, tyska, spanska, portugisiska och turkiska. Time to Renovate och Time to Event finns även på nederländska, svenska, danska, norska, finska, polska och tjeckiska.",
   accessibility="Tillgänglighet",
   acc_desc="Så fungerar Time to Renovate med VoiceOver, större text, mörkt läge och de andra hjälpmedelsinställningarna på iPhone och iPad.",
   f3t="Ljust och mörkt",
@@ -298,7 +298,7 @@ UI = {
   f1t="Ingen konto",
   f1d="Åbn appen, og brug den. Dine data er dine: Vi gemmer dem ikke på vores servere.",
   f2t="På dit sprog",
-  f2d="Alle vores apps taler engelsk, italiensk, fransk, tysk, spansk og portugisisk. Time to Event taler også hollandsk, svensk, dansk, norsk, finsk, polsk og tjekkisk. Time to Renovate taler også hollandsk, svensk, dansk og norsk.", f2d_13="Alle vores apps taler engelsk, italiensk, fransk, tysk, spansk og portugisisk. Time to Renovate og Time to Event taler også hollandsk, svensk, dansk, norsk, finsk, polsk og tjekkisk.",
+  f2d="Alle vores apps taler engelsk, italiensk, fransk, tysk, spansk og portugisisk. Time to Event taler også hollandsk, svensk, dansk, norsk, finsk, polsk og tjekkisk. Time to Renovate taler også hollandsk, svensk, dansk og norsk.", f2d_13="Alle vores apps taler engelsk, italiensk, fransk, tysk, spansk, portugisisk og tyrkisk. Time to Renovate og Time to Event taler også hollandsk, svensk, dansk, norsk, finsk, polsk og tjekkisk.",
   accessibility="Tilgængelighed",
   acc_desc="Sådan fungerer Time to Renovate med VoiceOver, større tekst, mørk tilstand og de andre tilgængelighedsindstillinger på iPhone og iPad.",
   f3t="Lys og mørk",
@@ -342,7 +342,7 @@ UI = {
   f1t="Ingen konto",
   f1d="Åpne appen og ta den i bruk. Dataene dine er dine: vi lagrer dem ikke på serverne våre.",
   f2t="På ditt språk",
-  f2d="Alle appene våre snakker engelsk, italiensk, fransk, tysk, spansk og portugisisk. Time to Event snakker også nederlandsk, svensk, dansk, norsk, finsk, polsk og tsjekkisk. Time to Renovate snakker også nederlandsk, svensk, dansk og norsk.", f2d_13="Alle appene våre snakker engelsk, italiensk, fransk, tysk, spansk og portugisisk. Time to Renovate og Time to Event snakker også nederlandsk, svensk, dansk, norsk, finsk, polsk og tsjekkisk.",
+  f2d="Alle appene våre snakker engelsk, italiensk, fransk, tysk, spansk og portugisisk. Time to Event snakker også nederlandsk, svensk, dansk, norsk, finsk, polsk og tsjekkisk. Time to Renovate snakker også nederlandsk, svensk, dansk og norsk.", f2d_13="Alle appene våre snakker engelsk, italiensk, fransk, tysk, spansk, portugisisk og tyrkisk. Time to Renovate og Time to Event snakker også nederlandsk, svensk, dansk, norsk, finsk, polsk og tsjekkisk.",
   accessibility="Tilgjengelighet",
   acc_desc="Slik fungerer Time to Renovate med VoiceOver, større tekst, mørk modus og de andre tilgjengelighetsinnstillingene på iPhone og iPad.",
   f3t="Lys og mørk",
@@ -386,7 +386,7 @@ UI = {
   f1t="Ei käyttäjätiliä",
   f1d="Avaa sovellus ja käytä sitä. Tietosi ovat sinun: emme säilytä niitä palvelimillamme.",
   f2t="Omalla kielelläsi",
-  f2d="Kaikki sovelluksemme puhuvat englantia, italiaa, ranskaa, saksaa, espanjaa ja portugalia. Time to Event puhuu lisäksi hollantia, ruotsia, tanskaa, norjaa, suomea, puolaa ja tšekkiä. Time to Renovate puhuu lisäksi hollantia, ruotsia, tanskaa ja norjaa.", f2d_13="Kaikki sovelluksemme puhuvat englantia, italiaa, ranskaa, saksaa, espanjaa ja portugalia. Time to Renovate ja Time to Event puhuvat lisäksi hollantia, ruotsia, tanskaa, norjaa, suomea, puolaa ja tšekkiä.",
+  f2d="Kaikki sovelluksemme puhuvat englantia, italiaa, ranskaa, saksaa, espanjaa ja portugalia. Time to Event puhuu lisäksi hollantia, ruotsia, tanskaa, norjaa, suomea, puolaa ja tšekkiä. Time to Renovate puhuu lisäksi hollantia, ruotsia, tanskaa ja norjaa.", f2d_13="Kaikki sovelluksemme puhuvat englantia, italiaa, ranskaa, saksaa, espanjaa, portugalia ja turkkia. Time to Renovate ja Time to Event puhuvat lisäksi hollantia, ruotsia, tanskaa, norjaa, suomea, puolaa ja tšekkiä.",
   accessibility="Saavutettavuus",
   acc_desc="Miten Time to Renovate toimii VoiceOverin, isomman tekstin, tumman tilan ja iPhonen ja iPadin muiden käyttöapuasetusten kanssa.",
   f3t="Vaalea ja tumma",
@@ -430,7 +430,7 @@ UI = {
   f1t="Bez konta",
   f1d="Otwórz aplikację i korzystaj. Twoje dane należą do Ciebie: nie przechowujemy ich na naszych serwerach.",
   f2t="W Twoim języku",
-  f2d="Wszystkie nasze aplikacje mówią po angielsku, włosku, francusku, niemiecku, hiszpańsku i portugalsku. Time to Event mówi też po niderlandzku, szwedzku, duńsku, norwesku, fińsku, polsku i czesku. Time to Renovate mówi też po niderlandzku, szwedzku, duńsku i norwesku.", f2d_13="Wszystkie nasze aplikacje mówią po angielsku, włosku, francusku, niemiecku, hiszpańsku i portugalsku. Time to Renovate i Time to Event mówią też po niderlandzku, szwedzku, duńsku, norwesku, fińsku, polsku i czesku.",
+  f2d="Wszystkie nasze aplikacje mówią po angielsku, włosku, francusku, niemiecku, hiszpańsku i portugalsku. Time to Event mówi też po niderlandzku, szwedzku, duńsku, norwesku, fińsku, polsku i czesku. Time to Renovate mówi też po niderlandzku, szwedzku, duńsku i norwesku.", f2d_13="Wszystkie nasze aplikacje mówią po angielsku, włosku, francusku, niemiecku, hiszpańsku, portugalsku i turecku. Time to Renovate i Time to Event mówią też po niderlandzku, szwedzku, duńsku, norwesku, fińsku, polsku i czesku.",
   accessibility="Dostępność",
   acc_desc="Jak Time to Renovate działa z VoiceOver, większym tekstem, trybem ciemnym i innymi ustawieniami dostępności iPhone'a i iPada.",
   f3t="Jasny i ciemny",
@@ -474,7 +474,7 @@ UI = {
   f1t="Bez účtu",
   f1d="Otevři aplikaci a používej ji. Tvoje data patří tobě: neukládáme je na svých serverech.",
   f2t="V tvém jazyce",
-  f2d="Všechny naše aplikace mluví anglicky, italsky, francouzsky, německy, španělsky a portugalsky. Time to Event mluví navíc nizozemsky, švédsky, dánsky, norsky, finsky, polsky a česky. Time to Renovate mluví navíc nizozemsky, švédsky, dánsky a norsky.", f2d_13="Všechny naše aplikace mluví anglicky, italsky, francouzsky, německy, španělsky a portugalsky. Time to Renovate a Time to Event mluví navíc nizozemsky, švédsky, dánsky, norsky, finsky, polsky a česky.",
+  f2d="Všechny naše aplikace mluví anglicky, italsky, francouzsky, německy, španělsky a portugalsky. Time to Event mluví navíc nizozemsky, švédsky, dánsky, norsky, finsky, polsky a česky. Time to Renovate mluví navíc nizozemsky, švédsky, dánsky a norsky.", f2d_13="Všechny naše aplikace mluví anglicky, italsky, francouzsky, německy, španělsky, portugalsky a turecky. Time to Renovate a Time to Event mluví navíc nizozemsky, švédsky, dánsky, norsky, finsky, polsky a česky.",
   accessibility="Přístupnost",
   acc_desc="Jak Time to Renovate funguje s VoiceOverem, větším textem, tmavým režimem a dalšími nastaveními zpřístupnění na iPhonu a iPadu.",
   f3t="Světlý i tmavý",
@@ -1139,3 +1139,73 @@ ANDROIDNOTE = {
   "cs": "Na Androidu: bez sdílení událostí a bez synchronizace přes iCloud; tvoje data zůstávají v telefonu.",
  },
 }
+
+# Turco (8 dic 2026). Scritto da Claude: da far rileggere a un madrelingua.
+LANGS.append("tr")
+LANG_NAMES["tr"] = "Türkçe"
+MONTHS["tr"] = ["Ocak", "Şubat", "Mart", "Nisan", "Mayıs", "Haziran", "Temmuz", "Ağustos", "Eylül", "Ekim", "Kasım", "Aralık"]
+DATEFMT["tr"] = "{d} {m} {y}"
+UI["tr"] = dict(
+ steps_h="Üç adımda", shots_h="Uygulamanın içinden", free_h="Ücretsiz sürümde", pro_h="Pro ile",
+ privacy_h="Kısaca gizlilik", privacy_more="Politikanın tamamını okuyun",
+ nav_apps="Uygulamalar", nav_legal="Yasal", nav_contact="İletişim", back_all="← Tüm uygulamalar",
+ eyebrow="Time to Event artık App Store ve Google Play'de. Time to Renovate ve Time to Sub App Store'da. Time to Payday çok yakında.",
+ h1="Günlük para işleri için küçük uygulamalar.",
+ lead="Hesap açmadan, karmaşa olmadan dört sade uygulama: maaşa kaç gün kaldı, abonelikleriniz ne kadar tutuyor, ev tadilatınız nasıl gidiyor, büyük etkinliğiniz ne durumda.",
+ cta_apps="Uygulamaları keşfedin", cta_contact="Bize yazın",
+ f1t="Hesap yok", f1d="Uygulamayı açın ve kullanın. Verileriniz sizindir: onları sunucularımızda tutmuyoruz.",
+ f2t="Sizin dilinizde",
+ f2d="Tüm uygulamalarımız Türkçe, İngilizce, İtalyanca, Fransızca, Almanca, İspanyolca ve Portekizce konuşuyor. Time to Renovate ve Time to Event ayrıca Felemenkçe, İsveççe, Danca, Norveççe, Fince, Lehçe ve Çekçe de konuşuyor.",
+ f2d_13="Tüm uygulamalarımız Türkçe, İngilizce, İtalyanca, Fransızca, Almanca, İspanyolca ve Portekizce konuşuyor. Time to Renovate ve Time to Event ayrıca Felemenkçe, İsveççe, Danca, Norveççe, Fince, Lehçe ve Çekçe de konuşuyor.",
+ accessibility="Erişilebilirlik",
+ acc_desc="Time to Renovate uygulamasının VoiceOver, daha büyük metin, koyu mod ve iPhone ile iPad'in diğer erişilebilirlik ayarlarıyla nasıl çalıştığı.",
+ f3t="Açık ve koyu", f3d="Telefonlarda ve tabletlerde, her iki modda da özenli bir arayüz.",
+ legal_h="Yasal bilgiler", legal_p="Her uygulama için gizlilik, kullanım koşulları ve yasal notlar.",
+ privacy="Gizlilik Politikası", terms="Kullanım Koşulları", legal="Yasal",
+ app_store="App Store'dan indirin", google_play="Google Play'den edinin", soon="Çok yakında", android_soon="Android çok yakında",
+ last_updated="Son güncelleme", contact_label="İletişim",
+ tr_note="Bilgilendirme amaçlı çeviridir. Farklılık olması durumunda İngilizce metin geçerlidir.",
+ tr_missing="Bu belge şu anda yalnızca İngilizce olarak sunulmaktadır.", view_en="İngilizce metni okuyun",
+ legal_for="{app} için yasal bilgiler", lang_label="Dil", footer_dev="Geliştirici: Giuseppe Lisanti",
+ desc_meta="Time to Apps: Giuseppe Lisanti'den iOS ve Android için sade uygulamalar.",
+ app_lang_note="Uygulamanın kendisi henüz bu dile çevrilmedi: İngilizce açılır.")
+APPCOPY["payday"]["tr"] = ("Maaşa kaç gün kaldı", "Bir sonraki maaşınıza net bir geri sayım. Harcamalarınızı yazın, günlük bütçeniz kendiliğinden güncellensin.",
+ [("Net sayaç", "Bir sonraki maaş gününe kalan gün sayısı hep karşınızda."), ("Günlük bütçe", "Ay sonuna rahat ulaşmak için bugün ne kadar harcayabileceğiniz."), ("Hatırlatıcılar", "Maaş günü yaklaşınca bildirim.")])
+APPCOPY["sub"]["tr"] = ("Abonelikler kontrol altında", "Ne zaman ne ödediğinizi bilin, yenileme gününde hatırlatma alın. Az kullandıklarınızda tasarruf etmenize yardım ederiz.",
+ [("Hepsi tek yerde", "Dizi ve film, uygulamalar, hizmetler: tüm abonelikler tek listede."), ("Yenileme hatırlatıcıları", "Ücret alınmadan önce haberiniz olsun."), ("Aylık ve yıllık toplamlar", "Aboneliklerinizin gerçekte ne kadar tuttuğunu görün.")])
+APPCOPY["restructure"]["tr"] = ("Tadilatınız düzende", "Ev tadilatınızın bütçesi, harcamaları ve tedarikçileri sonunda tek yerde.",
+ [("Bütçe", "Bir bütçe belirleyin, işler ilerledikçe ne durumda olduğunu görün."), ("Harcamalar", "Her masrafı odaya veya işe göre kaydedin."), ("Belgeler", "Faturalar, teklifler, sözleşmeler ve fişler tek yerde, fotoğraf veya PDF olarak.")])
+APPCOPY["event"]["tr"] = ("Bütçe, davetli ve geri sayım", "Düğün, mezuniyet, gezi veya parti planlarken parayı gözden kaçırmayın: geri sayım, bütçe, teklifler, ekip, belgeler, davetliler ve masalar.",
+ [("Büyük güne geri sayın", "Kalan gün sayısı ve bütçenizin durumu."), ("Kimlerin geleceğini bilin", "Davetler, yanıtlar ve yemekler."), ("Herkesi aile aile oturtun", "Masalar ve boş yerler bir bakışta.")])
+APPHIGHLIGHT["payday"]["tr"] = "Yeni: birikim simülasyonu, her maaştan kenara ayırdığınız paranın yıllar içinde nereye varabileceğini gösterir."
+APPHIGHLIGHT["sub"]["tr"] = "Farkı yaratan özellik: her yenilemeden sonra aboneliği ne kadar kullandığınızı söylersiniz, Kullanım özeti (Pro) de kullanmadıklarınıza ne kadar harcadığınızı gösterir."
+ABOUT["tr"] = dict(
+ nav="Neden dört uygulama", title="Neden dört uygulama",
+ lead="Time to Apps küçük bir uygulama ailesidir. Her uygulama farklı bir sorunu, kendi verileri ve kendi ekranlarıyla çözer; böylece yalnızca ihtiyacınız olanı yüklersiniz.",
+ apps_h="Dört sorun, dört uygulama",
+ items=[
+  ("Maaşa kalan günleri saymak ve bugün ne kadar harcayabileceğini bilmek.", "Ayda bir maaş alan ve sade bir günlük bütçe isteyenler."),
+  ("Fark edilmeden yenilenen abonelikler.", "Birkaç aboneliği olan, ne tuttuğunu ve ne zaman yenilendiğini bilmek isteyen herkes."),
+  ("Teklifler, tedarikçiler ve faturalar arasında dağılmış bir ev tadilatı.", "Bütçeyi, teklifleri ve belgeleri tek yerde görmek isteyen, evini yenileyenler."),
+  ("Bütçenin, tedarikçilerin ve davetlilerin birbirine karıştığı, tarihi belli büyük bir etkinlik.", "Düğün, mezuniyet, doğum veya parti planlayan çiftler, aileler ve ev sahipleri."),
+ ],
+ for_h="Kimler için", shared_h="Ortak yanları",
+ shared_p="Hepsinde net ve sakin bir arayüz için aynı özen, açılacak hesap olmaması ve verilerinize aynı saygı. Uygulamalar bazı yapı taşlarını paylaşır (tasarım bileşenleri, satın alma, reklam ve analiz kodu), ama her birinin kendi veri modeli, ekranları ve mantığı vardır. Hiçbiri bir şablondan veya uygulama üreten bir hizmetten çıkmadı.",
+ why_h="Neden tek bir uygulama değil?",
+ why_p="Her sorunda yönetilecek şey farklı: bir maaş dönemi, bir abonelik listesi, bir tadilat, davetlileri olan bir etkinlik. Hepsini tek uygulamaya koymak, yalnızca birine ihtiyaç duyan kişi için her parçayı ağırlaştırırdı.",
+ home_h="Neden dört uygulama?", home_p="Bir geliştirici, dört farklı sorun, şablon yok. Her uygulamanın ne işe yaradığını ve neden ayrı olduklarını okuyun.",
+ home_cta="Devamını okuyun")
+DATA_LINE["tr"] = UI["tr"]["f1d"]
+APPSTEPS["payday"]["tr"] = [("Maaşınızı ayarlayın", "Ne sıklıkla, hangi gün ve net ne kadar aldığınız: bir kez girmeniz yeterli."), ("Gönül rahatlığıyla harcayın", "Uygulama günleri sayar ve bugün ne kadar harcayabileceğinizi söyler; her harcama bunu günceller."), ("Nasıl geçtiğini görün", "Maaş gününde hedefinize göre ne kadar biriktirdiğinizi görürsünüz.")]
+APPSTEPS["sub"]["tr"] = [("Aboneliklerinizi ekleyin", "Yaygın hizmetler listesinden seçin veya kendinizinkini fiyatı ve yenilemesiyle ekleyin."), ("Ne ödediğinizi görün", "Bu ayın toplamı, şimdiye kadar çekilen tutar ve sıradaki yenilemeler."), ("Sürpriz yok", "Ödeme gününde ve ücretsiz deneme bitmeden önce hatırlatma.")]
+APPSTEPS["restructure"]["tr"] = [("Projenizi oluşturun", "Tadilata bir ad verin, isterseniz bütçe ve odaları da ekleyin."), ("Teklifleri ve masrafları kaydedin", "Her masraf teklif, ödenecek ve ödendi aşamalarından geçer; tedarikçiler, fotoğraflar ve fişlerle."), ("Bütçe hep gözünüzün önünde", "Kesinleşen, ödenen ve kalan tutar her zaman güncel, ek masraflar işaretli.")]
+APPSTEPS["event"]["tr"] = [("Etkinliğinizi oluşturun", "Düğün, mezuniyet, gezi veya parti: tarih ve bütçe isteğe bağlı."), ("Masrafları ve kişileri düzenleyin", "Teklifler, ödemeler, tedarikçiler ve davetliler tek yerde."), ("Büyük güne hazır ulaşın", "Geri sayım ve bütçe hep kontrol altında, her son ödeme tarihi için hatırlatma.")]
+APPFEATURE["payday"]["tr"] = ("Birikiminiz nereye varabilir?", "Birikim simülasyonu, her maaştan ayırdığınız parayı yıllara yayılan bir tahmine dönüştürür; grafik ne kadar koyduğunuzu ve ne kadar büyüdüğünü gösterir.",
+ ["Tutarı, yıl sayısını ve yıllık getiriyi seçin", "Yıl yıl ne kadar ayırdığınızı ve ne kadar büyüdüğünü görün", "Başlamayı bir yıl ertelemenin size neye mal olduğunu öğrenin", "Pro ile: başlangıç tutarı, temkinli, orta ve iyimser senaryolar, fon giderleri, ücretler ve enflasyon"])
+APPFEATURE["sub"]["tr"] = ("Kullanmadığınız şeye ne ödüyorsunuz?", "Time to Sub her yenilemeden sonra aboneliği ne kadar kullandığınızı sorar. Yanıtlarınız boşuna nereye ödediğinizi gösterir.",
+ ["Her yenilemeden sonra tek dokunuş: Hiç, Az, Epey veya Çok", "Yanıtlarınız cihazınızda kalır, istediğiniz zaman değiştirebilirsiniz", "Hangi abonelikleri iptal etmeye değeceğini görün", "Pro ile: az kullandıklarınıza ne ödediğinizi gösteren aylık kullanım özeti"])
+APPFEATURE["restructure"]["tr"] = ("Tadilatı birlikte yürütün", "Bir projeyi iCloud ile eşinizle veya ailenizle paylaşın: herkes masraf ve teklif ekler, her satırda kimin eklediği görünür.",
+ ["Herkes aynı projeye masraf, teklif ve fotoğraf ekler", "Her masrafta kimin eklediği görünür", "Birini yalnızca görüntülemesi için de davet edebilirsiniz", "Pro ile: iCloud ile paylaşım; Pro üyeliğiniz davet ettiklerinizi de kapsar (iPhone ve iPad)"])
+APPFEATURE["event"]["tr"] = ("Davetliler, masalar ve kişi başı maliyet", "Davetler, yanıtlar, yemekler ve beslenme notları tek listede; her onaylı davetlinin size maliyeti de.",
+ ["Davetler ve yanıtlar, yemek ve beslenme notlarıyla", "Davetlileri Kişiler'den içe aktarın", "Genel Bakış'ta onaylı davetli başına ortalama maliyet", "Pro ile: aileleri bir arada tutan masalar, bir bakışta boş yerler ve mekân için PDF oturma planı"])
+ANDROIDNOTE["event"]["tr"] = "Android'de: etkinlik paylaşımı ve iCloud eşzamanlaması yoktur; verileriniz telefonunuzda kalır."

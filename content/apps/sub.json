@@ -237,6 +237,40 @@
   "fr": 6,
   "es": 6,
   "pt-BR": 6,
-  "pt-PT": 6
+  "pt-PT": 6,
+  "tr": 6
+ },
+ "tr": {
+  "free_title": "NASIL ÇALIŞIR",
+  "free": [
+   "Bu ayın toplamı: ne kadarı ödendi, ne kadarı kaldı",
+   "Yaklaşan ödemeler bir bakışta: tarihe göre, kategoriye göre veya takvimde",
+   "Ödeme günü hatırlatma: hiçbir yenileme sizi şaşırtmasın",
+   "Ücretsiz denemeler: ne zaman bittiğini görün veya \"bitmeden iptal et\" diye işaretleyin",
+   "Haftalık, aylık, 3 aylık, yıllık veya özel ödeme aralıkları",
+   "Fiyat değişiklikleri: belirli bir tarihten geçerli zam veya indirim planlayın",
+   "Kategoriye göre harcama ve her kategorinin payı",
+   "\"Nasıldı?\": her yenilemeden sonra aboneliği ne kadar kullandığınızı belirtin",
+   "Her para birimi, kendi döviz kurlarınızla",
+   "Ayınızın başladığı günü seçin",
+   "Siri ve Kestirmeler: bu hafta ne yenileniyor veya bu ay ne kadar ödüyorsunuz, sorun",
+   "Sıradaki ödemelerinizi gösteren ana ekran widget'ları"
+  ],
+  "pro": [
+   "Reklam yok",
+   "Yıllık tahmin ve ay ay gidişat",
+   "Gelişmiş istatistikler: özel dönemler ve kategori ayrıntısı",
+   "Kullanım özeti: neredeyse hiç kullanmadıklarınıza ne kadar ödediniz",
+   "Ödemeden 1 ila 7 gün önce ek hatırlatmalar",
+   "Promosyon fiyatları: \"6 ay 99 ₺, sonra 149 ₺\""
+  ],
+  "notes": [
+   "Ücretsiz sürümde reklam gösterilebilir; Pro reklamları kaldırır.",
+   "Pro, 1 haftalık ücretsiz denemeli yıllık abonelik veya tek seferlik ömür boyu satın alma olarak sunulur."
+  ],
+  "privacy": [
+   "Abonelikleriniz cihazınızda kalır.* Hesap yok, banka bağlantısı yok.",
+   "* Yalnızca ana para biriminizden farklı bir para biriminde abonelik takip ediyorsanız uygulama, Avrupa Merkez Bankası'nın resmi döviz kurlarını indirir. Sizinle veya aboneliklerinizle ilgili hiçbir bilgi gönderilmez."
+  ]
  }
 }

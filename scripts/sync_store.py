@@ -18,7 +18,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 IOS = ROOT.parent / "iOS"
-LANGS = ["en", "it", "de", "fr", "es", "pt-BR", "pt-PT", "nl", "sv", "da", "no", "fi", "pl", "cs"]
+LANGS = ["en", "it", "de", "fr", "es", "pt-BR", "pt-PT", "nl", "sv", "da", "no", "fi", "pl", "cs", "tr"]
 # The first seven are in every app; the others only where the app has a listing (docs/app-store/<lang>.md) and, for
 # the images, its slides and captures. What is missing falls back to English in build.py.
 BASE_LANGS = LANGS[:7]

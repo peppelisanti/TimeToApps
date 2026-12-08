@@ -251,6 +251,43 @@
   "fr": 9,
   "es": 9,
   "pt-BR": 9,
-  "pt-PT": 9
+  "pt-PT": 9,
+  "tr": 9
+ },
+ "tr": {
+  "free_title": "NASIL ÇALIŞIR",
+  "free": [
+   "Sonraki maaş gününe gün gün geri sayım",
+   "Bugünün bütçesi: gün boyu sabit, bugün harcadıklarınız düşülür",
+   "Ana ekrandan iki dokunuşla harcama ekleyin",
+   "Haftalık, iki haftalık, ayda iki kez ve aylık maaş dönemleri: hepsi ücretsiz",
+   "Hafta sonu kuralı: maaş günü hafta sonuna denk gelirse cumaya veya pazartesiye kayar",
+   "Tekrarlayan ve tek seferlik harcamalar ile ek gelirler",
+   "Mevcut dönemde kategoriye göre harcamalar",
+   "Her dönem için birikim hedefi: günlük bütçenizden ayırın, maaş gününde nasıl gittiğini görün",
+   "İstediğiniz para birimi; başka para birimindeki harcama ve gelirler kendi döviz kuruyla",
+   "Birikim simülasyonu: her maaşta ayırdığınız para yıllar içinde neye dönüşebilir",
+   "Maaş gününden bir gün önce ve o sabah hatırlatıcı",
+   "Siri ve Kestirmeler: bugün ne harcayabileceğinizi sorun veya sesle harcama ekleyin, Spotlight'tan ya da Eylem düğmesiyle",
+   "Ana Ekran ve Kilit Ekranı widget'ları",
+   "iCloud yedekleme ve geri yükleme",
+   "Herkes için: büyük metin, VoiceOver, yüksek kontrast ve dinlenebilen grafikler"
+  ],
+  "pro": [
+   "Birikim özeti: geçmiş tüm dönemlerin grafiği ve öne çıkan rakamlar",
+   "Zaman içinde kategoriler: nerede normalden fazla harcadığınızı görün",
+   "Tam geçmiş: eski dönemlere göz atın, düzenleyin ve yenilerini ekleyin",
+   "Her dönemde sınırsız harcama ve gelir",
+   "Özel maaş dönemleri (N günde bir)",
+   "Birikim yılınız: ocaktan bu yana hedeflerinize göre durum ve paylaşılabilir yıl özeti",
+   "Gelişmiş simülasyon: başlangıç tutarı, senaryolar, fon masrafları, ödeme başına komisyon ve enflasyon; ortalamanızdan veya hedefinizden başlayın",
+   "Reklam yok"
+  ],
+  "notes": [
+   "Pro, 1 haftalık ücretsiz denemeli yıllık abonelik veya tek seferlik ömür boyu satın alma olarak sunulur."
+  ],
+  "privacy": [
+   "Verileriniz aygıtınızda kalır (yedeklemeyi seçerseniz kendi iCloud hesabınızda da). Hesap yok, banka bağlantısı yok."
+  ]
  }
 }
