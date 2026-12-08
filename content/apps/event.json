@@ -3,7 +3,8 @@
   "free_title": "HOW IT WORKS",
   "free": [
    "A countdown to the big day and how your budget is holding up; date and budget are both optional",
-   "One list of expenses: an expense goes from quote to to-pay to paid, and accepting a quote makes it the agreement",
+   "One list of expenses: an expense goes from quote to to-pay to paid, and accepting a quote turns it into an expense to pay and updates the agreement",
+   "Compare quotes for the same job side by side: price, difference from the cheapest and effect on your budget",
    "Team: the people and companies you work with, what you agreed, what you paid and what is left; call or write in one tap",
    "Categories with their own budget (venue, catering, flowers…)",
    "Guests: invitations, replies, dishes and food notes; import from Contacts",
@@ -38,7 +39,8 @@
   "free_title": "COME FUNZIONA",
   "free": [
    "Un countdown verso il grande giorno e come regge il budget; data e budget sono facoltativi",
-   "Una sola lista di spese: una spesa passa da preventivo a da pagare a pagata, e accettare un preventivo lo trasforma nell'accordo",
+   "Una sola lista di spese: una spesa passa da preventivo a da pagare a pagata, e accettare un preventivo lo trasforma in una spesa da pagare e aggiorna l'accordo",
+   "Confronta i preventivi della stessa lavorazione, affiancati: prezzo, differenza dal più basso ed effetto sul budget",
    "Team: le persone e le aziende con cui lavori, cosa avete pattuito, cosa hai pagato e cosa resta; chiama o scrivi con un tocco",
    "Categorie con il loro budget (location, catering, fiori…)",
    "Ospiti: inviti, risposte, piatti e note alimentari; importa dai Contatti",
@@ -73,7 +75,8 @@
   "free_title": "SO FUNKTIONIERT'S",
   "free": [
    "Ein Countdown bis zum großen Tag und wie dein Budget dasteht; Datum und Budget sind optional",
-   "Eine Liste für alle Ausgaben: von Angebot über zu zahlen zu bezahlt – ein angenommenes Angebot wird zur Vereinbarung",
+   "Eine Liste für alle Ausgaben: von Angebot über zu zahlen zu bezahlt – ein angenommenes Angebot wird zu einer offenen Ausgabe und aktualisiert die Vereinbarung",
+   "Angebote für dieselbe Arbeit nebeneinander vergleichen: Preis, Abstand zum günstigsten und Wirkung auf dein Budget",
    "Team: die Personen und Firmen, mit denen du arbeitest, was vereinbart, bezahlt und offen ist; mit einem Tipp anrufen oder schreiben",
    "Kategorien mit eigenem Budget (Location, Catering, Blumen …)",
    "Gäste: Einladungen, Antworten, Gerichte und Hinweise zum Essen; Import aus Kontakten",
@@ -108,7 +111,8 @@
   "free_title": "COMMENT ÇA MARCHE",
   "free": [
    "Un compte à rebours jusqu'au grand jour et la tenue de votre budget ; date et budget sont facultatifs",
-   "Une seule liste de dépenses : une dépense passe de devis à à payer à payée, et accepter un devis en fait l'accord",
+   "Une seule liste de dépenses : une dépense passe de devis à à payer à payée, et accepter un devis en fait une dépense à payer et met à jour l'accord",
+   "Comparez côte à côte les devis d'un même poste : prix, écart avec le moins cher et effet sur le budget",
    "Équipe : les personnes et entreprises avec qui vous travaillez, ce que vous avez convenu, payé et ce qui reste ; appelez ou écrivez d'un geste",
    "Des catégories avec leur propre budget (lieu, traiteur, fleurs…)",
    "Invités : invitations, réponses, plats et notes alimentaires ; import depuis les Contacts",
@@ -143,7 +147,8 @@
   "free_title": "CÓMO FUNCIONA",
   "free": [
    "Una cuenta atrás hasta el gran día y cómo aguanta tu presupuesto; fecha y presupuesto son opcionales",
-   "Una sola lista de gastos: un gasto pasa de presupuesto a por pagar a pagado, y aceptar un presupuesto lo convierte en el acuerdo",
+   "Una sola lista de gastos: un gasto pasa de presupuesto a por pagar a pagado, y aceptar un presupuesto lo convierte en un gasto por pagar y actualiza el acuerdo",
+   "Compara lado a lado los presupuestos de un mismo trabajo: precio, diferencia con el más barato y efecto en tu presupuesto",
    "Equipo: las personas y empresas con las que trabajas, lo acordado, lo pagado y lo que queda; llama o escribe con un toque",
    "Categorías con su propio presupuesto (lugar, catering, flores…)",
    "Invitados: invitaciones, respuestas, platos y notas de comida; importa desde Contactos",
@@ -178,7 +183,8 @@
   "free_title": "COMO FUNCIONA",
   "free": [
    "Uma contagem regressiva até o grande dia e como está o orçamento; data e orçamento são opcionais",
-   "Uma só lista de despesas: a despesa passa de orçamento a «a pagar» e a «paga», e aceitar um orçamento o transforma no acordo",
+   "Uma só lista de despesas: a despesa passa de orçamento a «a pagar» e a «paga», e aceitar um orçamento o transforma em uma despesa a pagar e atualiza o acordo",
+   "Compare lado a lado os orçamentos do mesmo serviço: preço, diferença para o mais barato e efeito no orçamento",
    "Equipe: as pessoas e empresas com quem você trabalha, o que foi combinado, o que você pagou e o que falta; ligue ou escreva com um toque",
    "Categorias com orçamento próprio (local, buffet, flores…)",
    "Convidados: convites, respostas, pratos e observações de comida; importe dos Contatos",
@@ -213,7 +219,8 @@
   "free_title": "COMO FUNCIONA",
   "free": [
    "Uma contagem decrescente até ao grande dia e como está o orçamento; data e orçamento são opcionais",
-   "Uma só lista de despesas: a despesa passa de orçamento a «a pagar» e a «paga», e aceitar um orçamento transforma-o no acordo",
+   "Uma só lista de despesas: a despesa passa de orçamento a «a pagar» e a «paga», e aceitar um orçamento transforma-o numa despesa a pagar e atualiza o acordo",
+   "Compare lado a lado os orçamentos do mesmo trabalho: preço, diferença para o mais barato e efeito no orçamento",
    "Equipa: as pessoas e empresas com quem trabalha, o que foi acordado, o que pagou e o que falta; ligue ou escreva com um toque",
    "Categorias com orçamento próprio (local, catering, flores…)",
    "Convidados: convites, respostas, pratos e notas alimentares; importe dos Contactos",
@@ -248,7 +255,8 @@
   "free_title": "ZO WERKT HET",
   "free": [
    "Een countdown naar de grote dag en hoe je budget ervoor staat; datum en budget zijn allebei optioneel",
-   "Eén lijst met uitgaven: een uitgave gaat van offerte naar te betalen naar betaald, en een geaccepteerde offerte wordt de afspraak",
+   "Eén lijst met uitgaven: een uitgave gaat van offerte naar te betalen naar betaald, en een geaccepteerde offerte wordt een uitgave om te betalen en werkt de afspraak bij",
+   "Vergelijk offertes voor hetzelfde werk naast elkaar: prijs, verschil met de goedkoopste en effect op je budget",
    "Team: de mensen en bedrijven met wie je werkt, wat je hebt afgesproken, wat je hebt betaald en wat er nog openstaat; bel of mail met één tik",
    "Categorieën met een eigen budget (locatie, catering, bloemen…)",
    "Gasten: uitnodigingen, antwoorden, gerechten en dieetwensen; importeer uit Contacten",
@@ -283,7 +291,8 @@
   "free_title": "SÅ FUNGERAR DET",
   "free": [
    "En nedräkning till den stora dagen och hur budgeten håller; både datum och budget är valfria",
-   "En lista för alla utgifter: en utgift går från offert till att betala till betald, och en godkänd offert blir avtalet",
+   "En lista för alla utgifter: en utgift går från offert till att betala till betald, och en godkänd offert blir en utgift att betala och uppdaterar avtalet",
+   "Jämför offerter för samma jobb sida vid sida: pris, skillnad mot den billigaste och effekt på budgeten",
    "Team: personerna och företagen du arbetar med, vad ni har avtalat, vad du har betalat och vad som är kvar; ring eller skriv med ett tryck",
    "Kategorier med egen budget (lokal, catering, blommor…)",
    "Gäster: inbjudningar, svar, rätter och specialkost; importera från Kontakter",
@@ -318,7 +327,8 @@
   "free_title": "SÅDAN VIRKER DET",
   "free": [
    "En nedtælling til den store dag, og hvordan dit budget holder; både dato og budget er valgfrie",
-   "Én liste med udgifter: En udgift går fra tilbud til skal betales til betalt, og et accepteret tilbud bliver til aftalen",
+   "Én liste med udgifter: En udgift går fra tilbud til skal betales til betalt, og et accepteret tilbud bliver til en udgift, der skal betales, og opdaterer aftalen",
+   "Sammenlign tilbud på det samme arbejde side om side: pris, forskel til det billigste og effekt på budgettet",
    "Team: de personer og firmaer, du arbejder med, hvad I har aftalt, hvad du har betalt, og hvad der er tilbage; ring eller skriv med ét tryk",
    "Kategorier med eget budget (festlokale, catering, blomster …)",
    "Gæster: invitationer, svar, retter og kosthensyn; importer fra Kontakter",
@@ -353,7 +363,8 @@
   "free_title": "SLIK FUNGERER DET",
   "free": [
    "En nedtelling til den store dagen og hvordan budsjettet holder; både dato og budsjett er valgfritt",
-   "Én liste over utgifter: en utgift går fra tilbud til «til betaling» til betalt, og godtar du et tilbud, blir det avtalen",
+   "Én liste over utgifter: en utgift går fra tilbud til «til betaling» til betalt, og godtar du et tilbud, blir det en utgift som skal betales, og avtalen oppdateres",
+   "Sammenlign tilbud på samme jobb side om side: pris, forskjell fra det billigste og effekt på budsjettet",
    "Team: personene og firmaene du jobber med, hva dere har avtalt, hva du har betalt og hva som gjenstår; ring eller skriv med ett trykk",
    "Kategorier med eget budsjett (lokale, catering, blomster …)",
    "Gjester: invitasjoner, svar, retter og kosthensyn; importer fra Kontakter",
@@ -388,7 +399,8 @@
   "free_title": "NÄIN SE TOIMII",
   "free": [
    "Lähtölaskenta suureen päivään ja se, miten budjettisi pitää; sekä päivämäärä että budjetti ovat vapaaehtoisia",
-   "Yksi lista kaikille kuluille: kulu etenee tarjouksesta maksettavaksi ja maksetuksi, ja hyväksytystä tarjouksesta tulee sopimus",
+   "Yksi lista kaikille kuluille: kulu etenee tarjouksesta maksettavaksi ja maksetuksi, ja hyväksytystä tarjouksesta tulee maksettava kulu ja sopimus päivittyy",
+   "Vertaile saman työn tarjoukset rinnakkain: hinta, ero halvimpaan ja vaikutus budjettiin",
    "Tiimi: henkilöt ja yritykset, joiden kanssa teet töitä, mitä sovittiin, mitä maksoit ja mitä on jäljellä; soita tai kirjoita yhdellä napautuksella",
    "Kategoriat omine budjetteineen (juhlapaikka, pitopalvelu, kukat…)",
    "Vieraat: kutsut, vastaukset, ruokalajit ja ruokavaliot; tuonti Yhteystiedoista",
@@ -423,7 +435,8 @@
   "free_title": "JAK TO DZIAŁA",
   "free": [
    "Odliczanie do wielkiego dnia i to, jak trzyma się budżet; data i budżet są opcjonalne",
-   "Jedna lista wydatków: wydatek przechodzi od wyceny przez „do zapłaty” do „zapłacone”, a zaakceptowana wycena staje się ustaloną kwotą",
+   "Jedna lista wydatków: wydatek przechodzi od wyceny przez „do zapłaty” do „zapłacone”, a zaakceptowana wycena staje się wydatkiem do zapłaty i aktualizuje ustaloną kwotę",
+   "Porównuj wyceny na tę samą pracę obok siebie: cena, różnica względem najtańszej i wpływ na budżet",
    "Usługodawcy: osoby i firmy, z którymi współpracujesz, co ustalono, co zapłacono i co zostało; zadzwoń lub napisz jednym stuknięciem",
    "Kategorie z własnym budżetem (sala, catering, kwiaty…)",
    "Goście: zaproszenia, odpowiedzi, dania i uwagi dietetyczne; import z Kontaktów",
@@ -458,7 +471,8 @@
   "free_title": "JAK TO FUNGUJE",
   "free": [
    "Odpočet do velkého dne a jak si stojíš s rozpočtem; datum i rozpočet jsou nepovinné",
-   "Jeden seznam výdajů: výdaj projde od nabídky přes „k zaplacení“ až po „zaplaceno“ a přijatá nabídka se stane dohodou",
+   "Jeden seznam výdajů: výdaj projde od nabídky přes „k zaplacení“ až po „zaplaceno“ a přijatá nabídka se stane výdajem k zaplacení a aktualizuje dohodu",
+   "Porovnejte nabídky na stejnou práci vedle sebe: cena, rozdíl oproti nejlevnější a dopad na rozpočet",
    "Tým: lidé a firmy, se kterými spolupracuješ, co je dohodnuto, co je zaplaceno a co zbývá; zavolej nebo napiš jedním klepnutím",
    "Kategorie s vlastním rozpočtem (místo konání, catering, květiny…)",
    "Hosté: pozvánky, odpovědi, jídla a poznámky k jídlu; import z Kontaktů",
@@ -490,19 +504,19 @@
   ]
  },
  "slides": {
-  "en": 9,
-  "it": 9,
-  "de": 9,
-  "fr": 9,
-  "es": 9,
-  "pt-BR": 9,
-  "pt-PT": 9,
-  "nl": 9,
-  "sv": 9,
-  "da": 9,
-  "no": 9,
-  "fi": 9,
-  "pl": 9,
-  "cs": 9
+  "en": 8,
+  "it": 8,
+  "de": 8,
+  "fr": 8,
+  "es": 8,
+  "pt-BR": 8,
+  "pt-PT": 8,
+  "nl": 8,
+  "sv": 8,
+  "da": 8,
+  "no": 8,
+  "fi": 8,
+  "pl": 8,
+  "cs": 8
  }
 }

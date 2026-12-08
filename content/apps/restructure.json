@@ -4,7 +4,7 @@
   "free": [
    "Committed, paid and still to pay, always up to date; a budget is optional",
    "One list for the whole job: an expense goes from quote to to-pay to paid",
-   "Compare the suppliers' quotes and accept one: it becomes the agreement",
+   "Compare the suppliers' quotes and accept one: it becomes an expense to pay and the agreement updates",
    "Suppliers with what you agreed, what you paid and what is left; call or write in one tap",
    "Rooms with their own budget, expenses and specs (paint codes, models, finishes) with photos",
    "Photos and PDFs of receipts and quotes, kept with each expense",
@@ -39,7 +39,7 @@
   "free": [
    "Impegnato, pagato e ancora da pagare, sempre aggiornati; il budget è facoltativo",
    "Un'unica lista per tutto il lavoro: una spesa passa da preventivo a da pagare a pagato",
-   "Confronta i preventivi dei fornitori e accettane uno: diventa l'accordo",
+   "Confronta i preventivi dei fornitori e accettane uno: diventa una spesa da pagare e l'accordo si aggiorna",
    "I fornitori con quanto avete pattuito, quanto hai versato e quanto resta; chiami o scrivi con un tocco",
    "Le stanze con il loro budget, le spese e le specifiche tecniche (codici colore, modelli, finiture) con le foto",
    "Foto e PDF di scontrini e preventivi, conservati con ogni spesa",
@@ -74,7 +74,7 @@
   "free": [
    "Zugesagt, bezahlt und noch offen, immer aktuell; ein Budget ist optional",
    "Eine Liste für die ganze Baustelle: Eine Ausgabe wandert vom Angebot über „zu zahlen“ zu „bezahlt“",
-   "Vergleiche die Angebote der Anbieter und nimm eines an: Es wird zur Vereinbarung",
+   "Vergleiche die Angebote der Anbieter und nimm eines an: Es wird zu einer offenen Ausgabe und die Vereinbarung wird aktualisiert",
    "Anbieter mit Vereinbartem, Bezahltem und Rest; anrufen oder schreiben mit einem Tipp",
    "Räume mit eigenem Budget, Ausgaben und Details (Farbcodes, Modelle, Oberflächen) samt Fotos",
    "Fotos und PDFs von Belegen und Angeboten, bei jeder Ausgabe gespeichert",
@@ -109,7 +109,7 @@
   "free": [
    "Engagé, payé et reste à payer, toujours à jour ; le budget est facultatif",
    "Une seule liste pour tout le chantier : une dépense passe de devis à à payer puis payée",
-   "Comparez les devis des prestataires et acceptez-en un : il devient l'accord",
+   "Comparez les devis des prestataires et acceptez-en un : il devient une dépense à payer et l'accord se met à jour",
    "Les prestataires avec ce qui est convenu, ce que vous avez payé et ce qui reste ; appelez ou écrivez d'un toucher",
    "Les pièces avec leur budget, leurs dépenses et leurs fiches (références de peinture, modèles, finitions) avec photos",
    "Photos et PDF de tickets et de devis, gardés avec chaque dépense",
@@ -144,7 +144,7 @@
   "free": [
    "Comprometido, pagado y por pagar, siempre al día; el presupuesto es opcional",
    "Una sola lista para toda la obra: un gasto pasa de presupuesto a por pagar y a pagado",
-   "Compara los presupuestos de los proveedores y acepta uno: se convierte en el acuerdo",
+   "Compara los presupuestos de los proveedores y acepta uno: pasa a ser un gasto por pagar y el acuerdo se actualiza",
    "Proveedores con lo acordado, lo pagado y lo que queda; llama o escribe con un toque",
    "Estancias con su propio presupuesto, gastos y fichas (códigos de pintura, modelos, acabados) con fotos",
    "Fotos y PDF de tickets y presupuestos, guardados con cada gasto",
@@ -179,7 +179,7 @@
   "free": [
    "Comprometido, pago e a pagar, sempre atualizados; o orçamento é opcional",
    "Uma só lista para a obra toda: uma despesa passa de cotação a a pagar e a paga",
-   "Compare as cotações dos fornecedores e aceite uma: ela vira o acordo",
+   "Compare as cotações dos fornecedores e aceite uma: ela vira uma despesa a pagar e o acordo é atualizado",
    "Fornecedores com o que foi combinado, o que você pagou e o que falta; ligue ou escreva com um toque",
    "Cômodos com orçamento próprio, despesas e fichas (códigos de tinta, modelos, acabamentos) com fotos",
    "Fotos e PDFs de recibos e cotações, guardados com cada despesa",
@@ -214,7 +214,7 @@
   "free": [
    "Comprometido, pago e a pagar, sempre atualizados; o orçamento é opcional",
    "Uma só lista para a obra toda: uma despesa passa de orçamento a a pagar e a paga",
-   "Compara os orçamentos dos fornecedores e aceita um: passa a ser o acordo",
+   "Compara os orçamentos dos fornecedores e aceita um: passa a ser uma despesa a pagar e o acordo é atualizado",
    "Fornecedores com o que foi combinado, o que pagaste e o que falta; liga ou escreve com um toque",
    "Divisões com orçamento próprio, despesas e fichas (códigos de tinta, modelos, acabamentos) com fotos",
    "Fotos e PDF de talões e orçamentos, guardados com cada despesa",
@@ -249,7 +249,7 @@
   "free": [
    "Vastgelegd, betaald en nog te betalen, altijd bijgewerkt; een budget is optioneel",
    "Eén lijst voor de hele verbouwing: een uitgave gaat van offerte naar te betalen naar betaald",
-   "Vergelijk de offertes van leveranciers en accepteer er één: die wordt de afspraak",
+   "Vergelijk de offertes van leveranciers en accepteer er één: die wordt een uitgave om te betalen en de afspraak wordt bijgewerkt",
    "Leveranciers met wat je hebt afgesproken, wat je hebt betaald en wat er nog openstaat; bel of mail met één tik",
    "Ruimtes met een eigen budget, uitgaven en specificaties (verfcodes, modellen, afwerkingen) met foto's",
    "Foto's en pdf's van bonnen en offertes, bewaard bij elke uitgave",
@@ -284,7 +284,7 @@
   "free": [
    "Utlovat, betalt och kvar att betala, alltid uppdaterat; en budget är valfri",
    "En lista för hela bygget: en utgift går från offert till att betala till betald",
-   "Jämför leverantörernas offerter och godkänn en: den blir avtalet",
+   "Jämför leverantörernas offerter och godkänn en: den blir en utgift att betala och avtalet uppdateras",
    "Leverantörer med vad ni har avtalat, vad du har betalat och vad som är kvar; ring eller skriv med ett tryck",
    "Rum med egen budget, utgifter och specifikationer (färgkoder, modeller, ytskikt) med foton",
    "Foton och PDF:er av kvitton och offerter, sparade med varje utgift",
@@ -319,7 +319,7 @@
   "free": [
    "Bundet, betalt og mangler betaling, altid opdateret; et budget er valgfrit",
    "Én liste for hele projektet: En udgift går fra tilbud til skal betales til betalt",
-   "Sammenlign leverandørernes tilbud, og accepter ét: Det bliver til aftalen",
+   "Sammenlign leverandørernes tilbud, og accepter ét: Det bliver en udgift, der skal betales, og aftalen opdateres",
    "Leverandører med det, I har aftalt, det, du har betalt, og det, der er tilbage; ring eller skriv med ét tryk",
    "Rum med eget budget, udgifter og tekniske detaljer (farvekoder, modeller, overflader) med fotos",
    "Fotos og PDF'er af kvitteringer og tilbud, gemt ved hver udgift",
@@ -354,7 +354,7 @@
   "free": [
    "Forpliktet, betalt og gjenstår å betale, alltid oppdatert; budsjett er valgfritt",
    "Én liste for hele jobben: en utgift går fra tilbud til «til betaling» til betalt",
-   "Sammenlign tilbudene fra leverandørene og godta ett: det blir avtalen",
+   "Sammenlign tilbudene fra leverandørene og godta ett: det blir en utgift som skal betales, og avtalen oppdateres",
    "Leverandører med hva dere har avtalt, hva du har betalt og hva som gjenstår; ring eller skriv med ett trykk",
    "Rom med eget budsjett, egne utgifter og spesifikasjoner (fargekoder, modeller, overflater) med bilder",
    "Bilder og PDF-er av kvitteringer og tilbud, lagret sammen med hver utgift",
@@ -389,7 +389,7 @@
   "free": [
    "Sidottu, maksettu ja vielä maksettavaa aina ajan tasalla; budjetti on vapaaehtoinen",
    "Yksi lista koko remontille: kulu etenee tarjouksesta maksettavaksi ja maksetuksi",
-   "Vertaa toimittajien tarjouksia ja hyväksy yksi: siitä tulee sopimus",
+   "Vertaa toimittajien tarjouksia ja hyväksy yksi: siitä tulee maksettava kulu ja sopimus päivittyy",
    "Toimittajat: mitä sovittiin, mitä maksoit ja mitä on jäljellä; soita tai kirjoita yhdellä napautuksella",
    "Huoneet omine budjetteineen, kuluineen ja teknisine tietoineen (värikoodit, mallit, pinnat) kuvien kera",
    "Kuitit ja tarjoukset kuvina ja PDF-tiedostoina, tallessa kunkin kulun yhteydessä",
@@ -424,7 +424,7 @@
   "free": [
    "Zobowiązania, zapłacone i do zapłaty, zawsze aktualne; budżet jest opcjonalny",
    "Jedna lista na cały remont: wydatek przechodzi od wyceny przez „do zapłaty” do „zapłacone”",
-   "Porównaj wyceny wykonawców i zaakceptuj jedną: staje się ustaloną kwotą",
+   "Porównaj wyceny wykonawców i zaakceptuj jedną: staje się wydatkiem do zapłaty, a ustalona kwota się aktualizuje",
    "Wykonawcy z tym, co ustalono, co zapłacono i co zostało; zadzwoń lub napisz jednym stuknięciem",
    "Pomieszczenia z własnym budżetem, wydatkami i specyfikacjami (kody farb, modele, wykończenia) ze zdjęciami",
    "Zdjęcia i pliki PDF paragonów i wycen, zapisane przy każdym wydatku",
@@ -459,7 +459,7 @@
   "free": [
    "Závazky, zaplaceno a zbývá zaplatit, vždy aktuálně; rozpočet je nepovinný",
    "Jeden seznam pro celou rekonstrukci: výdaj projde od nabídky přes „k zaplacení“ až po „zaplaceno“",
-   "Porovnej nabídky dodavatelů a jednu přijmi: stane se dohodou",
+   "Porovnej nabídky dodavatelů a jednu přijmi: stane se výdajem k zaplacení a dohoda se aktualizuje",
    "Dodavatelé s tím, co je dohodnuto, co je zaplaceno a co zbývá; zavolej nebo napiš jedním klepnutím",
    "Místnosti s vlastním rozpočtem, výdaji a specifikacemi (kódy barev, modely, povrchové úpravy) s fotkami",
    "Fotky a PDF účtenek a nabídek uložené u každého výdaje",
@@ -490,16 +490,19 @@
   ]
  },
  "slides": {
-  "en": 8,
-  "it": 8,
-  "de": 8,
-  "fr": 8,
-  "es": 8,
-  "pt-BR": 8,
-  "pt-PT": 8,
-  "nl": 8,
-  "sv": 8,
-  "da": 8,
-  "no": 8
+  "en": 9,
+  "it": 9,
+  "de": 9,
+  "fr": 9,
+  "es": 9,
+  "pt-BR": 9,
+  "pt-PT": 9,
+  "nl": 9,
+  "sv": 9,
+  "da": 9,
+  "no": 9,
+  "fi": 9,
+  "pl": 9,
+  "cs": 9
  }
 }

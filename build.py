@@ -19,7 +19,7 @@ CF_BEACON = """<script type="module" src="https://static.cloudflareinsights.com/
 APP_LANGS = ["en", "it", "de", "fr", "es", "pt-BR", "pt-PT"]
 # Time to Renovate 1.3.0 (fi, pl, cs) goes out on 4 January 2027: switch to True then (Renovate pages in fi/pl/cs
 # without the "opens in English" note, and the languages sentence that names them, UI f2d_13).
-RENOVATE_13 = False
+RENOVATE_13 = True
 # Store links: fill in when the apps are live. None → "coming soon" badge.
 APPS = {
  "payday": dict(name="Time to Payday", ios=None, android=None, bg="#0F3A2E", fg="#fff", fg2="#C9DDD2", accent="#A6E08A", on_accent="#0F3A2E", action="#136B4A", letter="P"),
