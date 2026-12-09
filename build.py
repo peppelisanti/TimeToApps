@@ -22,7 +22,7 @@ APP_LANGS = ["en", "it", "de", "fr", "es", "pt-BR", "pt-PT", "tr"]
 RENOVATE_13 = True
 # Store links: fill in when the apps are live. None → "coming soon" badge.
 APPS = {
- "payday": dict(name="Time to Payday", ios=None, android=None, bg="#0F3A2E", fg="#fff", fg2="#C9DDD2", accent="#A6E08A", on_accent="#0F3A2E", action="#136B4A", letter="P"),
+ "payday": dict(name="Time to Payday", ios="https://apps.apple.com/us/app/time-to-payday-budget-planner/id6826845248", android=None, bg="#0F3A2E", fg="#fff", fg2="#C9DDD2", accent="#A6E08A", on_accent="#0F3A2E", action="#136B4A", letter="P"),
  "sub": dict(name="Time to Sub", ios="https://apps.apple.com/us/app/time-to-sub-subscriptions/id6828753467", android=None, bg="#081B24", fg="#fff", fg2="#C3D6DD", accent="#F2986E", on_accent="#0D2E3F", action="#17668A", letter="S"),
  "restructure": dict(name="Time to Renovate", slug="renovate", langs=APP_LANGS + ["nl", "sv", "da", "no"] + (["fi", "pl", "cs"] if RENOVATE_13 else []), aliases=["restructure"], ios="https://apps.apple.com/us/app/time-to-renovate/id6830120549", android=None, bg="#151027", fg="#fff", fg2="#CFC8E8", accent="#F5C451", on_accent="#241C42", action="#4B3BA6", letter="R"),
  "event": dict(name="Time to Event", langs=APP_LANGS + ["nl", "sv", "da", "no", "fi", "pl", "cs"], ios="https://apps.apple.com/us/app/time-to-event-budget-guests/id6831532406", android="https://play.google.com/store/apps/details?id=com.giuseppelisanti.timetoevent", bg="#1B2A4A", fg="#fff", fg2="#C5CEE6", accent="#F26B5B", on_accent="#1B2A4A", action="#C8412F", letter="E"),
