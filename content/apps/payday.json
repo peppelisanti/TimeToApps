@@ -244,15 +244,257 @@
    "Os teus dados ficam no teu dispositivo (e no teu iCloud, se fizeres cópia de segurança). Sem conta e sem ligação ao banco."
   ]
  },
- "slides": {
-  "en": 9,
-  "it": 9,
-  "de": 9,
-  "fr": 9,
-  "es": 9,
-  "pt-BR": 9,
-  "pt-PT": 9,
-  "tr": 9
+ "nl": {
+  "free_title": "ZO WERKT HET",
+  "free": [
+   "Aftellen in dagen tot je volgende betaaldag",
+   "Budget van vandaag: vast voor de hele dag, min wat je vandaag al hebt uitgegeven",
+   "Voeg een uitgave toe in twee tikken, direct vanaf het beginscherm",
+   "Wekelijkse, tweewekelijkse, halfmaandelijkse en maandelijkse salarisperiodes: allemaal gratis",
+   "Weekendregel: valt je betaaldag op zaterdag of zondag, dan schuift hij naar vrijdag of maandag",
+   "Terugkerende en eenmalige uitgaven en extra inkomsten",
+   "Uitgaven per categorie in de huidige periode",
+   "Spaardoel voor elke periode: zet het opzij van je dagbudget en zie op betaaldag hoe het ging",
+   "Elke valuta, plus uitgaven en inkomsten in een andere valuta met hun eigen wisselkoers",
+   "Spaarsimulator: wat je elk salaris opzijzet, kan over de jaren uitgroeien tot…",
+   "Herinneringen de dag ervoor en op de ochtend van je betaaldag",
+   "Siri en Opdrachten: vraag wat je vandaag kunt uitgeven of voeg met je stem een uitgave toe, vanuit Spotlight of met de actieknop",
+   "Widgets voor het beginscherm en het toegangsscherm",
+   "Reservekopie en herstel via iCloud",
+   "Gemaakt voor iedereen: grote tekst, VoiceOver, hoog contrast en grafieken die je kunt beluisteren"
+  ],
+  "pro": [
+   "Spaaroverzicht: grafiek van al je afgesloten periodes en de belangrijkste cijfers",
+   "Categorieën door de tijd: zie waar je meer uitgaf dan gemiddeld",
+   "Volledige geschiedenis: bekijk en bewerk eerdere periodes, voeg oude toe",
+   "Onbeperkt uitgaven en inkomsten per periode",
+   "Eigen salarisperiodes (elke N dagen)",
+   "Jouw spaarjaar: je doelen sinds januari en een jaaroverzicht om te delen",
+   "Uitgebreide simulator: startbedrag, scenario's, fondskosten, kosten per inleg en inflatie, vanaf je gemiddelde of je doel",
+   "Geen advertenties"
+  ],
+  "notes": [
+   "Pro is beschikbaar als jaarabonnement met 1 week gratis proberen, of als eenmalige aankoop voor altijd."
+  ],
+  "privacy": [
+   "Je gegevens blijven op je apparaat (en in je eigen iCloud als je een reservekopie maakt). Geen account, geen koppeling met je bank."
+  ]
+ },
+ "sv": {
+  "free_title": "SÅ FUNKAR DET",
+  "free": [
+   "Nedräkning i dagar till nästa lönedag",
+   "Dagens budget: fast för hela dagen, minus det du redan har spenderat idag",
+   "Lägg till en utgift med två tryck, direkt från hemskärmen",
+   "Löneperioder varje vecka, varannan vecka, två gånger i månaden och varje månad: alla gratis",
+   "Helgregel: hamnar lönedagen på en lördag eller söndag flyttas den till fredag eller måndag",
+   "Återkommande utgifter och engångsutgifter samt extra inkomster",
+   "Utgifter per kategori i den aktuella perioden",
+   "Sparmål för varje period: lägg undan det från dagsbudgeten och se på lönedagen hur det gick",
+   "Valfri valuta, plus utgifter och inkomster i en annan valuta med egen växelkurs",
+   "Sparsimulator: vad det du lägger undan varje lön kan växa till över åren",
+   "Påminnelser dagen före och på morgonen på lönedagen",
+   "Siri och Genvägar: fråga vad du kan spendera idag eller lägg till en utgift med rösten, från Spotlight eller med åtgärdsknappen",
+   "Widgetar för hemskärmen och låsskärmen",
+   "Säkerhetskopiering och återställning via iCloud",
+   "Gjord för alla: stor text, VoiceOver, hög kontrast och diagram som du kan lyssna på"
+  ],
+  "pro": [
+   "Sparöversikt: diagram över alla tidigare perioder och viktiga nyckeltal",
+   "Kategorier över tid: se var du spenderade mer än vanligt",
+   "Hela historiken: bläddra i och redigera tidigare perioder, lägg till gamla",
+   "Obegränsat antal utgifter och inkomster per period",
+   "Egna löneperioder (var N:e dag)",
+   "Ditt sparår: dina mål sedan januari och en årssammanfattning att dela",
+   "Avancerad simulator: startbelopp, scenarier, fondavgifter, avgift per insättning och inflation, utifrån ditt snitt eller ditt mål",
+   "Ingen reklam"
+  ],
+  "notes": [
+   "Pro finns som årsabonnemang med 1 veckas gratis provperiod, eller som ett engångsköp för alltid."
+  ],
+  "privacy": [
+   "Dina uppgifter stannar på enheten (och i din egen iCloud om du väljer att säkerhetskopiera). Inget konto, ingen koppling till banken."
+  ]
+ },
+ "da": {
+  "free_title": "SÅDAN VIRKER DET",
+  "free": [
+   "Nedtælling i dage til næste lønningsdag",
+   "Dagens budget: fast for hele dagen, minus det, du allerede har brugt i dag",
+   "Tilføj en udgift med to tryk, direkte fra hjemmeskærmen",
+   "Lønperioder hver uge, hver 14. dag, to gange om måneden og hver måned: alle gratis",
+   "Weekendregel: falder lønningsdagen på en lørdag eller søndag, flyttes den til fredag eller mandag",
+   "Faste udgifter og engangsudgifter samt ekstra indtægter",
+   "Udgifter pr. kategori i den aktuelle periode",
+   "Sparemål for hver periode: læg det til side fra dagsbudgettet, og se på lønningsdagen, hvordan det gik",
+   "Enhver valuta, plus udgifter og indtægter i en anden valuta med deres egen vekselkurs",
+   "Opsparingssimulator: hvad det, du lægger til side hver lønning, kan vokse til over årene",
+   "Påmindelser dagen før og om morgenen på lønningsdagen",
+   "Siri og Genveje: spørg, hvad du kan bruge i dag, eller tilføj en udgift med stemmen, fra Spotlight eller med handlingsknappen",
+   "Widgets til hjemmeskærmen og låseskærmen",
+   "Sikkerhedskopi og gendannelse via iCloud",
+   "Lavet til alle: stor tekst, VoiceOver, høj kontrast og grafer, du kan lytte til"
+  ],
+  "pro": [
+   "Opsparingsoverblik: graf over alle tidligere perioder og de vigtigste nøgletal",
+   "Kategorier over tid: se, hvor du brugte mere end normalt",
+   "Hele historikken: gennemse og ret tidligere perioder, tilføj gamle",
+   "Ubegrænsede udgifter og indtægter pr. periode",
+   "Egne lønperioder (hver N. dag)",
+   "Dit spareår: dine mål siden januar og et årsoverblik, du kan dele",
+   "Avanceret simulator: startbeløb, scenarier, fondsomkostninger, gebyr pr. indbetaling og inflation, ud fra dit gennemsnit eller dit mål",
+   "Ingen reklamer"
+  ],
+  "notes": [
+   "Pro fås som årsabonnement med 1 uges gratis prøveperiode eller som et engangskøb for altid."
+  ],
+  "privacy": [
+   "Dine data bliver på din enhed (og i din egen iCloud, hvis du vælger at tage en sikkerhedskopi). Ingen konto, ingen forbindelse til banken."
+  ]
+ },
+ "no": {
+  "free_title": "SLIK FUNGERER DET",
+  "free": [
+   "Nedtelling i dager til neste lønningsdag",
+   "Dagens budsjett: fast for hele dagen, minus det du allerede har brukt i dag",
+   "Legg til en utgift med to trykk, rett fra Hjem-skjermen",
+   "Lønnsperioder hver uke, annenhver uke, to ganger i måneden og hver måned: alle gratis",
+   "Helgeregel: faller lønningsdagen på en lørdag eller søndag, flyttes den til fredag eller mandag",
+   "Faste utgifter og engangsutgifter, og ekstra inntekter",
+   "Utgifter per kategori i inneværende periode",
+   "Sparemål for hver periode: sett det til side fra dagsbudsjettet, og se på lønningsdagen hvordan det gikk",
+   "Hvilken som helst valuta, pluss utgifter og inntekter i en annen valuta med egen vekslingskurs",
+   "Sparesimulator: hva det du setter til side hver lønning, kan vokse til over årene",
+   "Påminnelser dagen før og om morgenen på lønningsdagen",
+   "Siri og Snarveier: spør hva du kan bruke i dag, eller legg til en utgift med stemmen, fra Spotlight eller med Handling-knappen",
+   "Widgeter for Hjem-skjermen og låseskjermen",
+   "Sikkerhetskopi og gjenoppretting via iCloud",
+   "Laget for alle: stor tekst, VoiceOver, høy kontrast og grafer du kan lytte til"
+  ],
+  "pro": [
+   "Spareoversikt: graf over alle tidligere perioder og de viktigste nøkkeltallene",
+   "Kategorier over tid: se hvor du brukte mer enn vanlig",
+   "Hele historikken: bla gjennom og rediger tidligere perioder, legg til gamle",
+   "Ubegrenset med utgifter og inntekter per periode",
+   "Egne lønnsperioder (hver N. dag)",
+   "Ditt spareår: målene dine siden januar og en årsoppsummering du kan dele",
+   "Avansert simulator: startbeløp, scenarioer, fondskostnader, gebyr per innskudd og inflasjon, med utgangspunkt i snittet ditt eller målet ditt",
+   "Ingen reklame"
+  ],
+  "notes": [
+   "Pro er tilgjengelig som årsabonnement med 1 ukes gratis prøveperiode, eller som et engangskjøp for alltid."
+  ],
+  "privacy": [
+   "Dataene dine blir på enheten (og i din egen iCloud hvis du velger å ta sikkerhetskopi). Ingen konto, ingen kobling til banken."
+  ]
+ },
+ "fi": {
+  "free_title": "NÄIN SE TOIMII",
+  "free": [
+   "Lähtölaskenta päivinä seuraavaan palkkapäivään",
+   "Tämän päivän budjetti: kiinteä koko päiväksi, miinus se, mitä olet jo tänään käyttänyt",
+   "Lisää kulu kahdella napautuksella suoraan Koti-valikosta",
+   "Palkkajaksot viikoittain, joka toinen viikko, kahdesti kuussa ja kuukausittain: kaikki ilmaisia",
+   "Viikonloppusääntö: jos palkkapäivä osuu lauantaille tai sunnuntaille, se siirtyy perjantaille tai maanantaille",
+   "Toistuvat ja kertaluonteiset kulut sekä lisätulot",
+   "Kulut kategorioittain kuluvassa jaksossa",
+   "Säästötavoite joka jaksolle: varaa se päiväbudjetista ja näe palkkapäivänä, miten kävi",
+   "Mikä tahansa valuutta, ja kulut ja tulot myös muussa valuutassa omalla vaihtokurssillaan",
+   "Säästösimulaattori: mihin joka palkasta sivuun laitettu summa voi kasvaa vuosien mittaan",
+   "Muistutukset palkkapäivää edeltävänä päivänä ja palkkapäivän aamuna",
+   "Siri ja Pikakomennot: kysy, paljonko voit käyttää tänään, tai lisää kulu, myös Spotlightista tai Toimintopainikkeella",
+   "Widgetit Koti-valikkoon ja lukittuun näyttöön",
+   "Varmuuskopiointi ja palautus iCloudin kautta",
+   "Tehty kaikille: suuri teksti, VoiceOver, suuri kontrasti ja kaaviot, joita voi kuunnella"
+  ],
+  "pro": [
+   "Säästökatsaus: kaavio kaikista päättyneistä jaksoista ja tärkeimmät luvut",
+   "Kategoriat ajan mittaan: näe, missä kulutit tavallista enemmän",
+   "Koko historia: selaa ja muokkaa menneitä jaksoja, lisää vanhoja",
+   "Rajattomasti kuluja ja tuloja jaksoa kohden",
+   "Mukautetut palkkajaksot (N päivän välein)",
+   "Säästövuotesi: tavoitteesi tammikuusta lähtien ja jaettava vuosikatsaus",
+   "Laajennettu simulaattori: alkupääoma, skenaariot, rahaston kulut, talletuspalkkiot ja inflaatio, lähtökohtana keskiarvosi tai tavoitteesi",
+   "Ei mainoksia"
+  ],
+  "notes": [
+   "Pro on saatavilla vuositilauksena, jossa on viikon ilmainen kokeilujakso, tai kertaostona, joka on voimassa pysyvästi."
+  ],
+  "privacy": [
+   "Tietosi pysyvät laitteellasi (ja omassa iCloudissasi, jos varmuuskopioit ne). Ei käyttäjätiliä, ei pankkiyhteyttä."
+  ]
+ },
+ "pl": {
+  "free_title": "JAK TO DZIAŁA",
+  "free": [
+   "Odliczanie dni do następnej wypłaty",
+   "Dzisiejszy budżet: stały na cały dzień, pomniejszony o to, co już dziś wydano",
+   "Dodaj wydatek w dwóch stuknięciach, prosto z ekranu początkowego",
+   "Okresy co tydzień, co dwa tygodnie, dwa razy w miesiącu i co miesiąc: wszystkie za darmo",
+   "Zasada weekendowa: jeśli wypłata wypada w sobotę lub niedzielę, przesuwa się na piątek lub poniedziałek",
+   "Wydatki cykliczne i jednorazowe oraz dodatkowe przychody",
+   "Wydatki według kategorii w bieżącym okresie",
+   "Cel oszczędnościowy na każdy okres: odłóż go z budżetu dziennego i w dniu wypłaty zobacz, jak poszło",
+   "Dowolna waluta, a także wydatki i przychody w innej walucie z własnym kursem wymiany",
+   "Symulator oszczędności: zobacz, ile przez lata może urosnąć to, co odkładasz z każdej wypłaty",
+   "Przypomnienia dzień przed wypłatą i rano w dniu wypłaty",
+   "Siri i Skróty: zapytaj, ile możesz dziś wydać, lub dodaj wydatek głosem, ze Spotlight albo przyciskiem czynności",
+   "Widżety na ekran początkowy i ekran blokady",
+   "Kopia zapasowa i przywracanie przez iCloud",
+   "Dla wszystkich: duży tekst, VoiceOver, wysoki kontrast i wykresy, których można posłuchać"
+  ],
+  "pro": [
+   "Podsumowanie oszczędności: wykres wszystkich zamkniętych okresów i kluczowe dane",
+   "Kategorie w czasie: zobacz, gdzie wydajesz więcej niż średnio",
+   "Pełna historia: przeglądaj i edytuj minione okresy, dodawaj starsze",
+   "Bez limitu wydatków i przychodów w okresie",
+   "Własne okresy wypłat (co N dni)",
+   "Twój rok oszczędzania: cele od stycznia i podsumowanie roku do udostępnienia",
+   "Rozszerzony symulator: kwota początkowa, scenariusze, koszty funduszu, opłaty od wpłat i inflacja, na podstawie Twojej średniej lub celu",
+   "Bez reklam"
+  ],
+  "notes": [
+   "Pro jest dostępne jako subskrypcja roczna z tygodniowym bezpłatnym okresem próbnym albo jako jednorazowy zakup na zawsze."
+  ],
+  "privacy": [
+   "Twoje dane zostają na Twoim urządzeniu (i w Twoim iCloud, jeśli tworzysz kopię zapasową). Bez konta, bez łączenia z bankiem."
+  ]
+ },
+ "cs": {
+  "free_title": "JAK TO FUNGUJE",
+  "free": [
+   "Odpočet dní do další výplaty",
+   "Dnešní rozpočet: pevný na celý den, minus to, co už dnes padlo na výdaje",
+   "Přidej výdaj dvěma klepnutími, přímo z plochy",
+   "Výplatní období týdně, každé 2 týdny, dvakrát měsíčně a měsíčně: všechno zdarma",
+   "Pravidlo pro víkend: když výplata připadne na sobotu nebo neděli, posune se na pátek nebo pondělí",
+   "Pravidelné i jednorázové výdaje a další příjmy",
+   "Výdaje podle kategorií v aktuálním období",
+   "Cíl úspor pro každé období: odlož ho z denního rozpočtu a ve výplatní den uvidíš, jak to dopadlo",
+   "Jakákoli měna, navíc výdaje a příjmy v jiné měně s vlastním směnným kurzem",
+   "Simulátor úspor: na kolik může za pár let vyrůst to, co odložíš z každé výplaty",
+   "Připomínky den předem a ráno v den výplaty",
+   "Siri a Zkratky: zeptej se, kolik můžeš dnes utratit, nebo přidej výdaj hlasem, ze Spotlightu nebo akčním tlačítkem",
+   "Widgety na plochu a zamčenou obrazovku",
+   "Záloha a obnovení přes iCloud",
+   "Pro všechny: velké písmo, VoiceOver, vysoký kontrast a grafy, které si můžeš poslechnout"
+  ],
+  "pro": [
+   "Přehled úspor: graf všech uzavřených období a hlavní ukazatele",
+   "Kategorie v čase: uvidíš, kde utrácíš víc než obvykle",
+   "Celá historie: procházej a upravuj minulá období, přidej i starší",
+   "Neomezený počet výdajů a příjmů v každém období",
+   "Vlastní výplatní období (každých N dní)",
+   "Tvůj rok úspor: tvoje cíle od ledna a roční přehled ke sdílení",
+   "Pokročilý simulátor: počáteční částka, scénáře, náklady fondu, poplatky za vklad a inflace, z tvého průměru nebo z tvého cíle",
+   "Bez reklam"
+  ],
+  "notes": [
+   "Pro je k dispozici jako roční předplatné s týdnem zdarma na vyzkoušení, nebo jako jednorázový doživotní nákup."
+  ],
+  "privacy": [
+   "Tvoje data zůstávají v tvém zařízení (a ve tvém iCloudu, pokud si uděláš zálohu). Žádný účet, žádné propojení s bankou."
+  ]
  },
  "tr": {
   "free_title": "NASIL ÇALIŞIR",
@@ -289,5 +531,22 @@
   "privacy": [
    "Verileriniz aygıtınızda kalır (yedeklemeyi seçerseniz kendi iCloud hesabınızda da). Hesap yok, banka bağlantısı yok."
   ]
+ },
+ "slides": {
+  "en": 9,
+  "it": 9,
+  "de": 9,
+  "fr": 9,
+  "es": 9,
+  "pt-BR": 9,
+  "pt-PT": 9,
+  "nl": 9,
+  "sv": 9,
+  "da": 9,
+  "no": 9,
+  "fi": 9,
+  "pl": 9,
+  "cs": 9,
+  "tr": 9
  }
 }
