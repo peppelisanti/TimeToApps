@@ -1,0 +1,45 @@
+<!-- updated: 9 December 2026 -->
+<p><strong>Time to Payday</strong> is designed to be used comfortably by everyone, with the accessibility settings of iPhone and iPad. This page describes what the app supports from version 1.1.0, and what we know is still missing.</p>
+
+  <h2>VoiceOver</h2>
+  <p>Every button and icon has a spoken name, including “Add expense”, “Settings” and the previous and next cycle arrows in the Savings recap. Decorative arrows, dots and bars are skipped, so VoiceOver reads only what matters.</p>
+  <ul>
+    <li>Cards and rows are read as one item instead of piece by piece: for example what you can still spend today together with how much of the day’s budget is spent, each category with its amount and share, and the figures of the Savings recap and the simulator.</li>
+    <li>In the Savings recap, the comparison of each category with the average is spoken in words, such as “12% above average”, not just “+12%”.</li>
+    <li>The bar chart of closed cycles can be explored bar by bar, and you can hear it with Audio Graphs: month, whether you saved or overspent and by how much, plus the average saving.</li>
+    <li>The “Year by year” chart of the simulator and the “Goals this year” chart can be explored in the same way, with the amount of each part and, for goals, “Planned” and “Saved” for each month.</li>
+    <li>In the simulator, the amount you set aside and the other fields say their name and their value.</li>
+  </ul>
+
+  <h2>Larger text</h2>
+  <p>The app follows the text size you choose in Settings, up to the largest accessibility sizes. At those sizes the screens rearrange themselves instead of cutting text: amounts and shares move under the names, rows, statistics and scenarios stack one under the other, and the nine categories of the expense editor go from three to two per row. The axis labels and legends of the charts stop growing at a size where they still fit; VoiceOver and Audio Graphs read every bar and point at any size.</p>
+
+  <h2>Dark mode and contrast</h2>
+  <ul>
+    <li>The whole app and its widgets have a dark appearance, which follows the system setting.</li>
+    <li>With Increase Contrast turned on, secondary text, links, buttons, icons, borders, chart bars and the colours of savings and overspending switch to higher-contrast versions, in both light and dark mode.</li>
+    <li>The tab bar, the toolbars and the sheets are drawn by the system, so they follow Reduce Transparency.</li>
+  </ul>
+
+  <h2>Colour is never the only signal</h2>
+  <p>Changes against the average always carry an arrow (↗ or ↘) and words, not just green or red. In the Savings recap, saved and overspent cycles are told apart by more than colour: the bar goes up or down from the zero line, and the legend says it in words. With Differentiate Without Colour turned on, the “Planned” line of the “Goals this year” chart becomes dashed, so it can be told apart from the “Saved” line without seeing colours.</p>
+
+  <h2>Reduce Motion</h2>
+  <p>With Reduce Motion turned on, the opening animation shows its last frame straight away.</p>
+
+  <h2>Siri and Shortcuts</h2>
+  <p>You can ask how much you can still spend today and add an expense by voice, with Siri or the Shortcuts app, without opening the app. Siri answers out loud with the amount left and the days to payday, and the answer also appears on screen as a card. The widgets show the countdown to payday on the Home Screen and the Lock Screen.</p>
+
+  <h2>How we check it</h2>
+  <p>The tabs, the Savings recap and the simulator go through Apple’s accessibility audit in our automated tests, which looks for missing labels, touch areas that are too small, low contrast and clipped text, and we fix what it finds.</p>
+
+  <h2>Known limits</h2>
+  <ul>
+    <li>In the simulator chart, the parts of the total are told apart by colour; the legend and VoiceOver say which is which.</li>
+    <li>The widgets keep their own layout and do not grow with the largest accessibility text sizes.</li>
+    <li>We have not yet fully tested the app with Voice Control and Switch Control.</li>
+    <li>This page is about the iPhone and iPad app.</li>
+  </ul>
+
+  <h2>Tell us</h2>
+  <p>If something in the app is hard to use with the settings you rely on, write to <a href="mailto:support.timetoapps@gmail.com">support.timetoapps@gmail.com</a>. We read every message and fix what we can in the next versions.</p>
