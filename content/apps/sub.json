@@ -230,15 +230,236 @@
    "* Só se tiveres subscrições numa moeda diferente da principal, a app descarrega as taxas de câmbio oficiais do Banco Central Europeu. Nada sobre ti ou sobre as tuas subscrições é enviado."
   ]
  },
- "slides": {
-  "en": 6,
-  "it": 6,
-  "de": 6,
-  "fr": 6,
-  "es": 6,
-  "pt-BR": 6,
-  "pt-PT": 6,
-  "tr": 6
+ "nl": {
+  "free_title": "ZO WERKT HET",
+  "free": [
+   "Het totaal van deze maand, met wat al is afgeschreven en wat nog komt",
+   "Komende afschrijvingen in één oogopslag: op datum, per categorie of in een kalender",
+   "Een herinnering op de dag van de afschrijving, zodat geen verlenging je verrast",
+   "Gratis proefperiodes: zie wanneer ze aflopen, of markeer \"opzeggen voor het einde\"",
+   "Wekelijkse, maandelijkse, driemaandelijkse, jaarlijkse of eigen betaalperiodes",
+   "Prijswijzigingen: plan een verhoging of verlaging vanaf een bepaalde datum",
+   "Uitgaven per categorie, met het aandeel van elke categorie",
+   "\"Hoe ging het?\": geef na elke verlenging aan hoeveel je het abonnement hebt gebruikt",
+   "Elke valuta, met je eigen wisselkoersen",
+   "Kies op welke dag je maand begint",
+   "Siri en Opdrachten: vraag wat er deze week wordt verlengd of hoeveel je deze maand betaalt",
+   "Widgets voor het beginscherm met je volgende afschrijvingen"
+  ],
+  "pro": [
+   "Geen advertenties",
+   "Jaarprognose en verloop per maand",
+   "Uitgebreide statistieken: eigen periodes en details per categorie",
+   "Gebruiksoverzicht: hoeveel je betaalde voor wat je nauwelijks gebruikte",
+   "Extra herinneringen 1 tot 7 dagen voor de afschrijving",
+   "Actieprijzen: \"19,99 voor 6 maanden, daarna 29,99\""
+  ],
+  "notes": [
+   "De gratis versie kan advertenties tonen; Pro haalt ze weg.",
+   "Pro is er als jaarabonnement met 1 week gratis proberen, of als eenmalige aankoop voor altijd."
+  ],
+  "privacy": [
+   "Je abonnementen blijven op je apparaat.* Geen account, geen koppeling met je bank.",
+   "* Alleen als je abonnementen bijhoudt in een andere valuta dan je hoofdvaluta, downloadt de app de officiële wisselkoersen van de Europese Centrale Bank. Er wordt niets over jou of je abonnementen verstuurd."
+  ]
+ },
+ "sv": {
+  "free_title": "SÅ FUNGERAR DET",
+  "free": [
+   "Månadens totalsumma, med det som redan har dragits och det som återstår",
+   "Kommande dragningar i en överblick: efter datum, per kategori eller i en kalender",
+   "En påminnelse på dragningsdagen, så att ingen förnyelse överraskar dig",
+   "Gratis provperioder: se när de tar slut, eller markera \"säg upp innan den tar slut\"",
+   "Betalning varje vecka, månad, kvartal eller år, eller med ett eget intervall",
+   "Prisändringar: planera en höjning eller sänkning från ett visst datum",
+   "Utgifter per kategori, med varje kategoris andel",
+   "\"Hur gick det?\": ange efter varje förnyelse hur mycket du använde prenumerationen",
+   "Alla valutor, med dina egna växelkurser",
+   "Välj vilken dag din månad börjar",
+   "Siri och Genvägar: fråga vad som förnyas den här veckan eller hur mycket du betalar den här månaden",
+   "Widgetar på hemskärmen med dina nästa dragningar"
+  ],
+  "pro": [
+   "Inga annonser",
+   "Årsprognos och utveckling månad för månad",
+   "Avancerad statistik: egna perioder och detaljer per kategori",
+   "Användningssummering: hur mycket du betalade för det du knappt använde",
+   "Extra påminnelser 1 till 7 dagar före dragningen",
+   "Kampanjpriser: \"99 kr i 6 månader, sedan 149 kr\""
+  ],
+  "notes": [
+   "Gratisversionen kan visa annonser; Pro tar bort dem.",
+   "Pro finns som årsprenumeration med 1 veckas gratis provperiod, eller som ett engångsköp för alltid."
+  ],
+  "privacy": [
+   "Dina prenumerationer stannar på din enhet.* Inget konto, ingen bankkoppling.",
+   "* Bara om du följer prenumerationer i en annan valuta än din huvudvaluta hämtar appen Europeiska centralbankens officiella växelkurser. Inget om dig eller dina prenumerationer skickas."
+  ]
+ },
+ "da": {
+  "free_title": "SÅDAN VIRKER DET",
+  "free": [
+   "Månedens total, med det, der allerede er opkrævet, og det, der mangler",
+   "Kommende opkrævninger på et øjeblik: efter dato, pr. kategori eller i en kalender",
+   "En påmindelse på opkrævningsdagen, så ingen fornyelse kommer bag på dig",
+   "Gratis prøveperioder: se, hvornår de slutter, eller markér \"opsig før udløb\"",
+   "Ugentlig, månedlig, kvartalsvis, årlig eller egen betalingsperiode",
+   "Prisændringer: planlæg en stigning eller et fald fra en bestemt dato",
+   "Udgifter pr. kategori med hver kategoris andel",
+   "\"Hvordan gik det?\": angiv efter hver fornyelse, hvor meget du brugte abonnementet",
+   "Alle valutaer med dine egne vekselkurser",
+   "Vælg, hvilken dag din måned starter",
+   "Siri og Genveje: spørg, hvad der fornyes i denne uge, eller hvor meget du betaler denne måned",
+   "Widgets til hjemmeskærmen med dine næste opkrævninger"
+  ],
+  "pro": [
+   "Ingen annoncer",
+   "Årsprognose og udvikling måned for måned",
+   "Avanceret statistik: egne perioder og detaljer pr. kategori",
+   "Opsummering af brug: hvor meget du betalte for det, du knap brugte",
+   "Ekstra påmindelser 1 til 7 dage før opkrævningen",
+   "Kampagnepriser: \"79 kr. i 6 måneder, derefter 119 kr.\""
+  ],
+  "notes": [
+   "Gratisversionen kan vise annoncer; Pro fjerner dem.",
+   "Pro fås som årligt abonnement med 1 uges gratis prøveperiode eller som et engangskøb for altid."
+  ],
+  "privacy": [
+   "Dine abonnementer bliver på din enhed.* Ingen konto, ingen forbindelse til din bank.",
+   "* Kun hvis du følger abonnementer i en anden valuta end din hovedvaluta, henter appen Den Europæiske Centralbanks officielle vekselkurser. Intet om dig eller dine abonnementer bliver sendt."
+  ]
+ },
+ "no": {
+  "free_title": "SLIK FUNGERER DET",
+  "free": [
+   "Månedens total, med det som allerede er trukket og det som gjenstår",
+   "Kommende trekk på et øyeblikk: etter dato, per kategori eller i en kalender",
+   "En påminnelse på trekkdagen, så ingen fornyelse overrasker deg",
+   "Gratis prøveperioder: se når de slutter, eller merk «si opp før slutt»",
+   "Ukentlig, månedlig, kvartalsvis, årlig eller egen betalingsperiode",
+   "Prisendringer: planlegg en økning eller nedgang fra en bestemt dato",
+   "Utgifter per kategori, med hver kategoris andel",
+   "«Hvordan gikk det?»: si etter hver fornyelse hvor mye du brukte abonnementet",
+   "Alle valutaer, med dine egne valutakurser",
+   "Velg hvilken dag måneden din starter",
+   "Siri og Snarveier: spør hva som fornyes denne uken eller hvor mye du betaler denne måneden",
+   "Widgeter på Hjem-skjermen med de neste trekkene dine"
+  ],
+  "pro": [
+   "Ingen annonser",
+   "Årsprognose og utvikling måned for måned",
+   "Avansert statistikk: egne perioder og detaljer per kategori",
+   "Bruksoppsummering: hvor mye du betalte for det du nesten ikke brukte",
+   "Ekstra påminnelser 1 til 7 dager før trekket",
+   "Kampanjepriser: «99 kr i 6 måneder, deretter 149 kr»"
+  ],
+  "notes": [
+   "Gratisversjonen kan vise annonser; Pro fjerner dem.",
+   "Pro fås som årsabonnement med 1 ukes gratis prøveperiode, eller som et engangskjøp som varer for alltid."
+  ],
+  "privacy": [
+   "Abonnementene dine blir på enheten din.* Ingen konto, ingen kobling til banken.",
+   "* Bare hvis du følger abonnementer i en annen valuta enn hovedvalutaen din, henter appen de offisielle valutakursene fra Den europeiske sentralbanken. Ingenting om deg eller abonnementene dine blir sendt."
+  ]
+ },
+ "fi": {
+  "free_title": "NÄIN SE TOIMII",
+  "free": [
+   "Tämän kuun summa: mitä on jo veloitettu ja mitä on vielä tulossa",
+   "Tulevat veloitukset yhdellä silmäyksellä: päivän, luokan tai kalenterin mukaan",
+   "Muistutus veloituspäivänä, jotta mikään uusiutuminen ei yllätä",
+   "Ilmaiskokeilut: näet, milloin ne päättyvät, tai merkitset \"peruuta ennen päättymistä\"",
+   "Viikoittainen, kuukausittainen, neljännesvuosittainen, vuosittainen tai oma laskutusjakso",
+   "Hinnanmuutokset: ajoita korotus tai alennus tietystä päivästä alkaen",
+   "Menot luokittain ja kunkin luokan osuus",
+   "\"Miten meni?\": arvioi jokaisen uusiutumisen jälkeen, kuinka paljon käytit tilausta",
+   "Mikä tahansa valuutta omilla vaihtokursseillasi",
+   "Valitse, minä päivänä kuukautesi alkaa",
+   "Siri ja Pikakomennot: kysy, mitä uusiutuu tällä viikolla tai paljonko maksat tässä kuussa",
+   "Koti-valikon widgetit, jotka näyttävät seuraavat veloituksesi"
+  ],
+  "pro": [
+   "Ei mainoksia",
+   "Vuosiennuste ja kuukausikohtainen kehitys",
+   "Laajemmat tilastot: omat jaksot ja luokkakohtaiset tiedot",
+   "Käyttöyhteenveto: paljonko maksoit siitä, mitä tuskin käytit",
+   "Lisämuistutukset 1–7 päivää ennen veloitusta",
+   "Kampanjahinnat: \"19,99 € 6 kuukaudelta, sen jälkeen 29,99 €\""
+  ],
+  "notes": [
+   "Ilmaisversio voi näyttää mainoksia; Pro poistaa ne.",
+   "Pro on saatavana vuositilauksena, jossa on 1 viikon ilmainen kokeilu, tai kertaostoksena ikuisesti."
+  ],
+  "privacy": [
+   "Tilauksesi pysyvät laitteellasi.* Ei tiliä, ei pankkiyhteyttä.",
+   "* Vain jos seuraat tilauksia muussa kuin päävaluutassasi, sovellus lataa Euroopan keskuspankin viralliset vaihtokurssit. Sinusta tai tilauksistasi ei lähetetä mitään."
+  ]
+ },
+ "pl": {
+  "free_title": "JAK TO DZIAŁA",
+  "free": [
+   "Suma za bieżący miesiąc: co już pobrano i co jeszcze przed Tobą",
+   "Nadchodzące opłaty w jednym rzucie oka: według daty, kategorii lub w kalendarzu",
+   "Przypomnienie w dniu pobrania opłaty, żeby żadne odnowienie Cię nie zaskoczyło",
+   "Darmowe okresy próbne: sprawdź, kiedy się kończą, albo oznacz „anuluj przed końcem”",
+   "Okresy rozliczeniowe: tygodniowe, miesięczne, kwartalne, roczne lub własne",
+   "Zmiany cen: zaplanuj podwyżkę lub obniżkę od wybranej daty",
+   "Wydatki według kategorii, z udziałem każdej z nich",
+   "„Jak poszło?”: po każdym odnowieniu oceń, jak bardzo korzystałeś z subskrypcji",
+   "Dowolna waluta, z własnymi kursami wymiany",
+   "Wybierz, w którym dniu zaczyna się Twój miesiąc",
+   "Siri i Skróty: zapytaj, co odnawia się w tym tygodniu albo ile płacisz w tym miesiącu",
+   "Widżety na ekranie początkowym z najbliższymi opłatami"
+  ],
+  "pro": [
+   "Bez reklam",
+   "Prognoza roczna i przebieg miesiąc po miesiącu",
+   "Zaawansowane statystyki: własne okresy i szczegóły kategorii",
+   "Podsumowanie użycia: ile zapłaciłeś za to, z czego prawie nie korzystałeś",
+   "Dodatkowe przypomnienia od 1 do 7 dni przed pobraniem opłaty",
+   "Ceny promocyjne: „19,99 zł przez 6 miesięcy, potem 29,99 zł”"
+  ],
+  "notes": [
+   "Wersja darmowa może wyświetlać reklamy; Pro je usuwa.",
+   "Pro jest dostępne jako subskrypcja roczna z 1 tygodniem za darmo albo jako jednorazowy zakup na zawsze."
+  ],
+  "privacy": [
+   "Twoje subskrypcje zostają na Twoim urządzeniu.* Bez konta, bez połączenia z bankiem.",
+   "* Tylko jeśli śledzisz subskrypcje w innej walucie niż główna, aplikacja pobiera oficjalne kursy wymiany Europejskiego Banku Centralnego. Nic o Tobie ani o Twoich subskrypcjach nie jest wysyłane."
+  ]
+ },
+ "cs": {
+  "free_title": "JAK TO FUNGUJE",
+  "free": [
+   "Součet za tento měsíc: co už bylo strženo a co teprve přijde",
+   "Nadcházející platby na první pohled: podle data, podle kategorie nebo v kalendáři",
+   "Připomínka v den platby, aby tě žádné obnovení nepřekvapilo",
+   "Zkušební verze zdarma: uvidíš, kdy končí, nebo si označíš „zrušit před koncem“",
+   "Týdenní, měsíční, čtvrtletní, roční nebo vlastní platební období",
+   "Změny cen: naplánuj zvýšení nebo snížení od zvoleného data",
+   "Výdaje podle kategorií s podílem každé z nich",
+   "„Jak to dopadlo?“: po každém obnovení ohodnoť, jak moc jsi předplatné využíval(a)",
+   "Libovolná měna s vlastními směnnými kurzy",
+   "Zvol, kterým dnem začíná tvůj měsíc",
+   "Siri a Zkratky: zeptej se, co se tento týden obnovuje nebo kolik tento měsíc platíš",
+   "Widgety na ploše s tvými nejbližšími platbami"
+  ],
+  "pro": [
+   "Bez reklam",
+   "Roční předpověď a vývoj po měsících",
+   "Pokročilé statistiky: vlastní období a detail kategorií",
+   "Přehled využití: kolik jsi zaplatil(a) za to, co jsi sotva používal(a)",
+   "Další připomínky 1 až 7 dní před platbou",
+   "Akční ceny: „499 Kč na 6 měsíců, pak 749 Kč“"
+  ],
+  "notes": [
+   "Bezplatná verze může zobrazovat reklamy; Pro je odstraní.",
+   "Pro je k dispozici jako roční předplatné s 1 týdnem zdarma, nebo jako jednorázový doživotní nákup."
+  ],
+  "privacy": [
+   "Tvoje předplatná zůstávají v tvém zařízení.* Žádný účet, žádné propojení s bankou.",
+   "* Pouze pokud eviduješ předplatná v jiné měně, než je ta hlavní, aplikace stáhne oficiální směnné kurzy Evropské centrální banky. Nic o tobě ani o tvých předplatných se neodesílá."
+  ]
  },
  "tr": {
   "free_title": "NASIL ÇALIŞIR",
@@ -272,5 +493,22 @@
    "Abonelikleriniz cihazınızda kalır.* Hesap yok, banka bağlantısı yok.",
    "* Yalnızca ana para biriminizden farklı bir para biriminde abonelik takip ediyorsanız uygulama, Avrupa Merkez Bankası'nın resmi döviz kurlarını indirir. Sizinle veya aboneliklerinizle ilgili hiçbir bilgi gönderilmez."
   ]
+ },
+ "slides": {
+  "en": 6,
+  "it": 6,
+  "de": 6,
+  "fr": 6,
+  "es": 6,
+  "pt-BR": 6,
+  "pt-PT": 6,
+  "nl": 6,
+  "sv": 6,
+  "da": 6,
+  "no": 6,
+  "fi": 6,
+  "pl": 6,
+  "cs": 6,
+  "tr": 6
  }
 }
